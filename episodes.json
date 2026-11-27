@@ -1,5 +1,217 @@
 [
  {
+  "date": "2026-11-28",
+  "title": "Spiral review: AF in septic shock, ARDS with AKI, and the hidden acid-base disorder",
+  "description": "Spiral review for respiratory week: new AF in a ventilated septic patient (2021.2 Q9), fluid responsiveness and RRT in ARDS with AKI with the FACTT trial (2020.2 Q17, 2015.2 Q21), and hidden HAGMA and acute-on-chronic respiratory acidosis (2013.1 Q3). Journal watch on the blinded FISSH trial of Ringer's lactate versus saline in septic shock, then a round-up from adult congenital heart disease to DKA.",
+  "file": "episodes/2026-11-28.mp3",
+  "bytes": 10901243,
+  "seconds": 2725.1,
+  "vtt": "episodes/2026-11-28.vtt",
+  "page": "episodes/2026-11-28.html",
+  "notes": {
+   "resources": [
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th edition, Chapter 31: Cardiac arrhythmias (from p. 1020)",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 37: Acute respiratory distress syndrome, pp. 1451-1478",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 56: Renal replacement therapy, pp. 2266-2281",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 57: Acid-base disorders and hyperlactataemia, pp. 2288-2319",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 47: Acute respiratory failure in COPD, pp. 1931-1958",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 34: Valvular and congenital heart disease and infective endocarditis, pp. 1329-1363",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 86: Implications of solid tumours for intensive care, pp. 3208-3221",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 33: Acute heart failure and pulmonary hypertension, pp. 1258-1310",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 117: Heart transplantation, pp. 4224-4244",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 60: Cerebral protection, pp. 2418-2435",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 68: Diabetic emergencies and glucose control in the ICU, pp. 2691-2713",
+     "url": null
+    },
+    {
+     "group": "Guidelines",
+     "label": "2024 ESC Guidelines for the management of atrial fibrillation (Van Gelder et al.)",
+     "url": "https://doi.org/10.1093/eurheartj/ehae176"
+    },
+    {
+     "group": "Guidelines",
+     "label": "2020 ESC Guidelines for the management of adult congenital heart disease (Baumgartner et al.)",
+     "url": "https://doi.org/10.1093/eurheartj/ehaa554"
+    },
+    {
+     "group": "Guidelines",
+     "label": "2025 ESC Guidelines for the management of myocarditis and pericarditis (Schulz-Menger et al.)",
+     "url": "https://doi.org/10.1093/eurheartj/ehaf192"
+    },
+    {
+     "group": "Guidelines",
+     "label": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (Umpierrez et al.), Diabetes Care 2024",
+     "url": "https://doi.org/10.2337/dci24-0032"
+    },
+    {
+     "group": "Guidelines",
+     "label": "Brain Trauma Foundation Guidelines for the Management of Severe TBI, 4th edition, 2016; SIBICC consensus 2019",
+     "url": null
+    },
+    {
+     "group": "Landmark trials",
+     "label": "FACTT: ARDS Clinical Trials Network. Comparison of two fluid-management strategies in acute lung injury. NEJM 2006 (Landmark Studies in Critical Care, Chapter 16)",
+     "url": "https://doi.org/10.1056/NEJMoa062200"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "STRESS-L: Whitehouse et al. Landiolol and organ failure in patients with septic shock. JAMA 2023",
+     "url": "https://doi.org/10.1001/jama.2023.20134"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "DIABOLO: Faisy et al. Acetazolamide vs placebo on duration of invasive ventilation in COPD. JAMA 2016",
+     "url": "https://doi.org/10.1001/jama.2016.0019"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "Myatra et al. Tidal volume challenge predicts fluid responsiveness during low tidal volume ventilation. Crit Care Med 2017",
+     "url": "https://doi.org/10.1097/CCM.0000000000002183"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2013.1 Q3: Mixed acid-base disorders (your mark 5.5)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2013-paper-1-saqs/question-33"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2021.2 Q9: Atrial fibrillation in the critically ill (your mark 5.5)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2021-paper-2-saqs/question-9"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2020.2 Q17: Fluid responsiveness (your mark 4.5)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2020-paper-2-saqs/question-17"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2015.2 Q21: CVVHF vs SLED vs IHD (your mark 5.5)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2015-paper-2-saqs/question-21"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2025.1 Q15: Metabolic alkalosis; ABG in pregnancy (your mark 6)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2025-paper-1-saqs/question-151"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2015.1 Q3: Acid-base, including acute respiratory acidosis with metabolic alkalosis",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2015-paper-1-saqs/question-32"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2026.1 Q9: Superior vena caval obstruction (College paper, morning)",
+     "url": "https://cicm.org.au/common/Uploaded%20files/Assets/Training%20and%20Education/General%20and%20Paediatric%20Intensive%20Care/Assessments%20and%20Examination/Second%20Part%20Examination/2026/Morning%20Paper%20-%202026.1%20Second%20Part%20Written%20Examination.pdf"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2023.1 Q5: Tiered management of raised ICP in TBI",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2023-paper-1-saqs/question-5"
+    },
+    {
+     "group": "Journal watch",
+     "label": "FISSH: Rochwerg et al. Ringer's lactate versus saline in the fluids in septic shock trial. Lancet Respir Med 2026",
+     "url": "https://doi.org/10.1016/S2213-2600(26)00347-4"
+    },
+    {
+     "group": "Further reading",
+     "label": "Acid-Base Disorders in the Critically Ill Patient. CJASN 2023",
+     "url": "https://doi.org/10.2215/CJN.04500422"
+    },
+    {
+     "group": "Further reading",
+     "label": "Metabolic Alkalosis: A Brief Pathophysiologic Review. CJASN 2020",
+     "url": "https://doi.org/10.2215/CJN.16041219"
+    },
+    {
+     "group": "Further reading",
+     "label": "Treatment strategies for new onset atrial fibrillation in ICU: a systematic scoping review. Crit Care 2021",
+     "url": "https://doi.org/10.1186/s13054-021-03684-5"
+    },
+    {
+     "group": "Further reading",
+     "label": "Prediction of fluid responsiveness. What's new? Ann Intensive Care 2022",
+     "url": "https://doi.org/10.1186/s13613-022-01022-8"
+    },
+    {
+     "group": "Further reading",
+     "label": "Myatra, Monnet, Teboul. Use of 'tidal volume challenge' to improve the reliability of pulse pressure variation. Crit Care 2017",
+     "url": "https://doi.org/10.1186/s13054-017-1637-x"
+    }
+   ],
+   "takeaways": [
+    "AF in ICU: correct precipitants by name (K above 4, magnesium 10 mmol, hypoxia, hypercapnia, CVC tip, catecholamines); amiodarone 300 mg over 20 to 60 min then 900 mg over 24 h; cardiovert without prior anticoagulation only under 48 h (24 h in ESC 2024), otherwise 3 weeks before or TOE, and 4 weeks after.",
+    "STRESS-L (JAMA 2023): landiolol for tachycardia in septic shock was stopped early for possible harm; 28-day mortality 37.1% vs 25.4% (not significant).",
+    "Pulse pressure variation above 12 to 13% only works with controlled ventilation, sinus rhythm and tidal volume of at least 8 mL/kg; at 6 mL/kg use a tidal volume challenge (rise of more than 3.5 points from 6 to 8 mL/kg), end-expiratory occlusion (CO up more than 5%) or PLR judged on real-time CO (up 10% or more).",
+    "FACTT (NEJM 2006, n=1000): conservative fluid after shock resolved gave ventilator-free days 14.6 vs 12.1 with dialysis 10% vs 14% (p=0.06); 60-day mortality 25.5% vs 28.4% (NS).",
+    "2013.1 Q3.3: anion gap 145 minus 96 minus 25 = 24 with unchanged bicarbonate means HAGMA plus metabolic alkalosis behind a normal pH; Q3.4: expected HCO3 29 acute, 44 chronic, measured 34, so acute-on-chronic respiratory acidosis.",
+    "Ventilating a chronic CO2 retainer from 90 to 40 mmHg with HCO3 34 gives pH about 7.55: target pH 7.35 to 7.40, not PaCO2 40; DIABOLO acetazolamide did not shorten ventilation (136.5 vs 163 h, p=0.17).",
+    "FISSH (Lancet Respir Med 2026, n=1113, blinded): 30-day in-hospital mortality 33.6% Ringer's lactate vs 33.0% saline, RR 1.02 (0.86 to 1.21).",
+    "DKA 2024 consensus: glucose 11.1 or more or known diabetes, ketones 3.0 or more, pH below 7.3 or HCO3 below 18; hold insulin if K below 3.5; add dextrose at glucose about 14; Brain Trauma Foundation treats ICP above 22 mmHg."
+   ],
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Introduction"
+    },
+    {
+     "start": 62.16,
+     "title": "Spiral review: AF in septic shock, ARDS with AKI, hidden acid-base disorders"
+    },
+    {
+     "start": 1575.1,
+     "title": "Journal watch: FISSH, Ringer's lactate versus saline in septic shock"
+    },
+    {
+     "start": 1992.96,
+     "title": "Syllabus round-up"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-11-25",
   "title": "Deep dive: the ventilated patient who suddenly can't breathe",
   "description": "A deep dive on the distressed ventilated patient: a four-stage structure, machine versus tube versus patient, the six dyssynchronies on the waveforms, and the tracheostomy emergency. Then ACURASYS, ROSE and TracMan, and exam practice on surgical emphysema from the 2009 second sitting.",
