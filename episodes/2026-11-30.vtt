@@ -1,0 +1,1693 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.829
+<v Tutor>Welcome to Part Two Daily.
+
+2
+00:00:01.829 --> 00:00:07.584
+<v Tutor>It's Monday the thirtieth of November, and this is the primer for week eight: sepsis and infection.
+
+3
+00:00:07.584 --> 00:00:13.339
+<v Tutor>Infection is the background noise of every intensive care unit, and the College treats it that way.
+
+4
+00:00:13.339 --> 00:00:15.706
+<v Tutor>It rarely asks you to define sepsis.
+
+5
+00:00:15.706 --> 00:00:23.129
+<v Tutor>It asks you to recognise a specific organism, choose a specific drug, and do the right thing in the right order in the first hour.
+
+6
+00:00:23.129 --> 00:00:24.904
+<v Tutor>Here's the running order.
+
+7
+00:00:24.904 --> 00:00:30.175
+<v Tutor>First, a short look back at one answer that needs repair, because it's on your plan today.
+
+8
+00:00:30.175 --> 00:00:43.138
+<v Tutor>Then the week itself: how the College asks infection, Sepsis-3, the 2026 Surviving Sepsis Campaign guideline, antimicrobial principles, and necrotising soft tissue infection, with the story of the first patient ever given penicillin.
+
+9
+00:00:43.138 --> 00:00:45.935
+<v Tutor>Then two landmark trials, ADRENAL and Kumar.
+
+10
+00:00:45.935 --> 00:00:49.485
+<v Tutor>Then an examiner and a candidate on necrotising fasciitis.
+
+11
+00:00:49.485 --> 00:00:55.240
+<v Tutor>And finally a round-up of six syllabus items, from selective decontamination to tetanus and dengue.
+
+12
+00:00:56.640 --> 00:01:04.363
+<v Tutor>There were no marked answers in the last seven days, so this segment goes back to the one that has cost you most and is on today's plan.
+
+13
+00:01:04.363 --> 00:01:09.672
+<v Tutor>That's the 2025 first sitting, question twenty-one, on hypophosphataemia and hypocalcaemia.
+
+14
+00:01:09.672 --> 00:01:15.196
+<v Tutor>You scored three and a half on the fourteenth of October and two and a half on the seventeenth.
+
+15
+00:01:15.196 --> 00:01:22.758
+<v Tutor>The pass rate for that question was fifty-seven percent, and the College noted the highest mark was five, so this is a hard question.
+
+16
+00:01:22.758 --> 00:01:25.440
+<v Tutor>But your marks went on two fixable things.
+
+17
+00:01:25.840 --> 00:01:27.538
+<v Tutor>First, factual errors.
+
+18
+00:01:27.538 --> 00:01:31.555
+<v Tutor>On the seventeenth you called the first patient hypercalcaemic.
+
+19
+00:01:31.555 --> 00:01:36.591
+<v Tutor>The ionised calcium was 1.31 millimoles per litre and the corrected calcium 2.32.
+
+20
+00:01:36.591 --> 00:01:37.949
+<v Tutor>Both are normal.
+
+21
+00:01:37.949 --> 00:01:48.757
+<v Tutor>The abnormality that matters is a phosphate below 0.1 millimoles per litre, with an albumin of 14 grams per litre, a creatinine of 29 micromoles per litre and a creatine kinase of 15.
+
+22
+00:01:48.757 --> 00:01:52.379
+<v Tutor>That pattern is a malnourished, low muscle mass patient.
+
+23
+00:01:52.379 --> 00:01:55.151
+<v Tutor>Here's the first question of the episode.
+
+24
+00:01:55.151 --> 00:01:59.169
+<v Tutor>Why does that phosphate explain the congestive cardiac failure?
+
+25
+00:01:59.169 --> 00:02:00.640
+<v Tutor>Pause, and answer.
+
+26
+00:02:06.040 --> 00:02:10.201
+<v Tutor>Severe hypophosphataemia depletes ATP and 2,3-diphosphoglycerate.
+
+27
+00:02:10.201 --> 00:02:13.107
+<v Tutor>The myocardium and the diaphragm both fail.
+
+28
+00:02:13.107 --> 00:02:17.724
+<v Tutor>Contractility falls, and respiratory muscle weakness adds to the hypoxia.
+
+29
+00:02:17.724 --> 00:02:27.356
+<v Tutor>With a recently normal echo and a troponin that's barely raised, the phosphate is the cause, and refeeding is the likeliest mechanism two days into an admission.
+
+30
+00:02:27.356 --> 00:02:29.522
+<v Tutor>The second fix is in part two.
+
+31
+00:02:29.522 --> 00:02:42.175
+<v Tutor>The examiners said many candidates failed to identify severe hypocalcaemia, an ionised calcium of 0.61, with renal dysfunction, and that answers on causes of seizures not linked to the biochemistry earned no marks.
+
+32
+00:02:42.175 --> 00:02:45.595
+<v Tutor>So the rule for today is the one in your coach note.
+
+33
+00:02:45.595 --> 00:02:48.673
+<v Tutor>Before any prose, put the numbers on the page.
+
+34
+00:02:48.673 --> 00:02:50.155
+<v Tutor>Corrected calcium.
+
+35
+00:02:50.155 --> 00:02:51.523
+<v Tutor>Ionised calcium.
+
+36
+00:02:51.523 --> 00:02:52.549
+<v Tutor>Magnesium.
+
+37
+00:02:52.549 --> 00:02:56.253
+<v Tutor>Then say what each abnormal value means for this patient.
+
+38
+00:02:56.253 --> 00:03:01.440
+<v Tutor>That habit is worth two or three marks on every biochemistry question in the paper.
+
+39
+00:03:02.840 --> 00:03:04.957
+<v Tutor>Picture a Friday night referral.
+
+40
+00:03:04.957 --> 00:03:12.157
+<v Tutor>A forty-year-old with a swollen, exquisitely painful thigh, a blood pressure of 80 over 50, and skin that looks only mildly red.
+
+41
+00:03:12.157 --> 00:03:14.168
+<v Tutor>The registrar says cellulitis.
+
+42
+00:03:14.168 --> 00:03:20.150
+<v Tutor>Your job, in the next sixty minutes, is to decide whether this is something that needs a surgeon tonight.
+
+43
+00:03:20.150 --> 00:03:25.920
+<v Tutor>That's this week in a sentence: recognising infection that kills fast, and acting in the right order.
+
+44
+00:03:26.320 --> 00:03:28.713
+<v Tutor>First, how the College asks it.
+
+45
+00:03:28.713 --> 00:03:44.973
+<v Tutor>Across the past papers, the most frequent theme in this block is necrotising fasciitis, examined six times between 2009 and 2021, usually as 'discuss the diagnosis and early management' or 'describe the management priorities in the first twenty-four hours'.
+
+46
+00:03:44.973 --> 00:03:52.643
+<v Tutor>Close behind is the identification of organisms, the 'name that microbe' style, also six times between 2008 and 2022.
+
+47
+00:03:52.643 --> 00:03:57.000
+<v Tutor>Then come the acronym organisms, ESCAPPM and HACEK, four times.
+
+48
+00:03:57.000 --> 00:03:59.147
+<v Tutor>Cytomegalovirus four times.
+
+49
+00:03:59.147 --> 00:04:01.847
+<v Tutor>Clostridioides difficile four times.
+
+50
+00:04:01.847 --> 00:04:04.118
+<v Tutor>Antibiotic choice four times.
+
+51
+00:04:04.118 --> 00:04:10.131
+<v Tutor>And corticosteroids in septic shock three times, most recently in the 2019 second sitting.
+
+52
+00:04:10.131 --> 00:04:11.910
+<v Tutor>Notice what's absent.
+
+53
+00:04:11.910 --> 00:04:16.083
+<v Tutor>Almost nobody gets asked to recite the definition of sepsis.
+
+54
+00:04:16.083 --> 00:04:22.280
+<v Tutor>The marks are in specifics: the organism, the drug, the dose, the threshold and the sequence.
+
+55
+00:04:22.680 --> 00:04:24.103
+<v Tutor>Now the framework.
+
+56
+00:04:24.103 --> 00:04:31.819
+<v Tutor>Oh's Intensive Care Manual, ninth edition, chapter fifteen, Sepsis and septic shock, starts with Sepsis-3, published in JAMA in 2016.
+
+57
+00:04:31.819 --> 00:04:37.565
+<v Tutor>Sepsis is life-threatening organ dysfunction caused by a dysregulated host response to infection.
+
+58
+00:04:37.565 --> 00:04:47.798
+<v Tutor>Organ dysfunction is operationalised as an acute rise in the Sequential Organ Failure Assessment score of two points or more, which carries a hospital mortality above ten percent.
+
+59
+00:04:47.798 --> 00:04:55.678
+<v Tutor>Septic shock is the subset with circulatory and cellular or metabolic abnormalities profound enough to substantially increase mortality.
+
+60
+00:04:55.678 --> 00:04:57.593
+<v Tutor>Here's the second question.
+
+61
+00:04:57.593 --> 00:05:01.697
+<v Tutor>What are the two clinical criteria for septic shock under Sepsis-3?
+
+62
+00:05:01.697 --> 00:05:03.120
+<v Tutor>Pause, and answer.
+
+63
+00:05:08.520 --> 00:05:19.465
+<v Tutor>A vasopressor requirement to maintain a mean arterial pressure of 65 millimetres of mercury or more, and a serum lactate above 2 millimoles per litre, despite adequate volume resuscitation.
+
+64
+00:05:19.465 --> 00:05:23.077
+<v Tutor>Hospital mortality in that group was above forty percent.
+
+65
+00:05:23.077 --> 00:05:24.854
+<v Tutor>Two points for the exam.
+
+66
+00:05:24.854 --> 00:05:29.855
+<v Tutor>Say 'despite adequate fluid resuscitation', because that's part of the definition.
+
+67
+00:05:29.855 --> 00:05:39.800
+<v Tutor>And know that the quick SOFA score, respiratory rate of 22 or more, altered mentation, and systolic pressure of 100 or less, was a prognostic tool, never a diagnostic one.
+
+68
+00:05:40.200 --> 00:05:42.852
+<v Tutor>That leads to the governing guideline.
+
+69
+00:05:42.852 --> 00:05:52.363
+<v Tutor>The Surviving Sepsis Campaign international guidelines for management of sepsis and septic shock 2026 were published in Critical Care Medicine in March 2026.
+
+70
+00:05:52.363 --> 00:05:55.245
+<v Tutor>This is the fifth edition, replacing 2021.
+
+71
+00:05:55.245 --> 00:06:00.260
+<v Tutor>There are 129 recommendations, and 46 of them are new or substantively revised.
+
+72
+00:06:00.260 --> 00:06:03.488
+<v Tutor>Here are the changes worth quoting in an answer.
+
+73
+00:06:03.488 --> 00:06:08.848
+<v Tutor>On screening, the guideline now recommends NEWS, NEWS2, MEWS or SIRS over quick SOFA.
+
+74
+00:06:08.848 --> 00:06:14.094
+<v Tutor>That's a strong recommendation, and it finishes off quick SOFA as a screening tool.
+
+75
+00:06:14.094 --> 00:06:19.339
+<v Tutor>On antimicrobials, for septic shock give them immediately, ideally within one hour.
+
+76
+00:06:19.339 --> 00:06:27.640
+<v Tutor>For probable sepsis without shock, early administration is still recommended, but the urgency is graded by the probability of infection.
+
+77
+00:06:27.640 --> 00:06:34.153
+<v Tutor>The 2021 edition put this as within three hours if concern persisted, and you can still use that framing.
+
+78
+00:06:34.153 --> 00:06:36.978
+<v Tutor>Two new antimicrobial stewardship points.
+
+79
+00:06:36.978 --> 00:06:45.163
+<v Tutor>The guideline recommends against routine empiric anaerobic cover in low-risk adults, and suggests against routine empiric antifungals.
+
+80
+00:06:45.163 --> 00:06:54.040
+<v Tutor>And prolonged infusion of beta-lactams for maintenance, after an initial loading dose, is now a strong recommendation, upgraded from a suggestion.
+
+81
+00:06:54.220 --> 00:06:57.900
+<v Tutor>That's the BLING three effect, which we covered a fortnight ago.
+
+82
+00:06:58.300 --> 00:06:59.729
+<v Tutor>On haemodynamics.
+
+83
+00:06:59.729 --> 00:07:13.445
+<v Tutor>An initial mean arterial pressure target of 65 millimetres of mercury over higher targets is a strong recommendation, managed as a range, and the guideline gives 60 to 65 for adults aged 65 and over, reflecting the sixty-five trial.
+
+84
+00:07:13.445 --> 00:07:19.161
+<v Tutor>Balanced crystalloids over 0.9 percent saline for initial resuscitation is now a suggestion.
+
+85
+00:07:19.161 --> 00:07:26.476
+<v Tutor>Noradrenaline remains first-line, though the wording is now 'suggest noradrenaline over vasopressin or angiotensin two'.
+
+86
+00:07:26.476 --> 00:07:32.991
+<v Tutor>Adding adrenaline when the pressure is still inadequate on noradrenaline plus vasopressin is a suggestion.
+
+87
+00:07:32.991 --> 00:07:36.821
+<v Tutor>Corticosteroids are suggested for adults with septic shock.
+
+88
+00:07:36.821 --> 00:07:40.935
+<v Tutor>And the guideline suggests against blood purification therapies.
+
+89
+00:07:40.935 --> 00:07:50.080
+<v Tutor>Selective decontamination of the digestive tract is suggested only in units with low antimicrobial resistance, which we'll come back to in the round-up.
+
+90
+00:07:50.080 --> 00:07:51.394
+<v Tutor>One more thing.
+
+91
+00:07:51.394 --> 00:07:57.795
+<v Tutor>The 2021 edition suggested at least 30 millilitres per kilogram of crystalloid in the first three hours.
+
+92
+00:07:57.795 --> 00:08:08.940
+<v Tutor>Examiners still recognise that number, but the modern answer is to give fluid to those who are fluid responsive, reassess often, and start active fluid removal once the patient is stable.
+
+93
+00:08:09.340 --> 00:08:14.114
+<v Tutor>So what does a ten-mark answer on septic shock management look like?
+
+94
+00:08:14.114 --> 00:08:15.935
+<v Tutor>Structure it by time.
+
+95
+00:08:15.935 --> 00:08:27.179
+<v Tutor>Immediate: airway, oxygen, access, two sets of blood cultures before antibiotics as long as that doesn't delay them, lactate, and empirical antimicrobials within the hour.
+
+96
+00:08:27.179 --> 00:08:36.978
+<v Tutor>Resuscitation: balanced crystalloid in boluses with reassessment, noradrenaline to a mean arterial pressure of 65, arterial line and central access.
+
+97
+00:08:36.978 --> 00:08:43.322
+<v Tutor>Source control: imaging, drainage, surgery, line removal, ideally within six to twelve hours.
+
+98
+00:08:43.322 --> 00:08:52.869
+<v Tutor>Then adjuncts: hydrocortisone 200 milligrams a day if vasopressor requirements are rising, glucose control, lung protection, thromboprophylaxis.
+
+99
+00:08:52.869 --> 00:08:59.967
+<v Tutor>And reassessment: lactate clearance, capillary refill, de-escalation at forty-eight to seventy-two hours.
+
+100
+00:08:59.967 --> 00:09:05.620
+<v Tutor>If the question says 'outline', a table with these five rows earns the marks fast.
+
+101
+00:09:06.020 --> 00:09:12.837
+<v Tutor>Now antimicrobial principles, Oh's chapter twenty, Principles of antimicrobial use in the intensive care unit.
+
+102
+00:09:12.837 --> 00:09:19.769
+<v Tutor>Pharmacokinetics in critical illness was asked in 2009, 2015 and in the 2026 second sitting, so expect it again.
+
+103
+00:09:19.769 --> 00:09:22.138
+<v Tutor>Three changes drive under-dosing.
+
+104
+00:09:22.138 --> 00:09:31.497
+<v Tutor>One, volume of distribution rises for hydrophilic drugs, the beta-lactams, aminoglycosides and glycopeptides, because of capillary leak and fluid loading.
+
+105
+00:09:31.497 --> 00:09:39.989
+<v Tutor>Two, augmented renal clearance, a creatinine clearance above 130 millilitres per minute, common in young trauma, burns and sepsis patients.
+
+106
+00:09:39.989 --> 00:09:47.961
+<v Tutor>Three, hypoalbuminaemia raises the free fraction of highly bound drugs such as ceftriaxone and flucloxacillin, so more is cleared.
+
+107
+00:09:47.961 --> 00:09:51.370
+<v Tutor>Then extracorporeal circuits add their own effects.
+
+108
+00:09:51.370 --> 00:09:53.680
+<v Tutor>The kill characteristics follow.
+
+109
+00:09:53.680 --> 00:10:02.808
+<v Tutor>Beta-lactams are time-dependent: the target is the fraction of the dosing interval that the free drug sits above the minimum inhibitory concentration.
+
+110
+00:10:02.808 --> 00:10:12.860
+<v Tutor>Classical targets are about 40 percent for carbapenems, 50 for penicillins, and 60 to 70 for cephalosporins, and in the critically ill many units aim for 100 percent.
+
+111
+00:10:13.040 --> 00:10:21.648
+<v Tutor>Aminoglycosides are concentration-dependent: a peak to minimum inhibitory concentration ratio of 8 to 10, which is why we give one large daily dose.
+
+112
+00:10:21.648 --> 00:10:27.828
+<v Tutor>Vancomycin is driven by the area under the curve, with a target of 400 to 600 milligram hours per litre.
+
+113
+00:10:27.828 --> 00:10:29.704
+<v Tutor>Here's the third question.
+
+114
+00:10:29.704 --> 00:10:37.429
+<v Tutor>You have a 25-year-old with burns and a creatinine clearance of 180 millilitres per minute on standard dose piperacillin-tazobactam.
+
+115
+00:10:37.429 --> 00:10:39.525
+<v Tutor>What two things do you change?
+
+116
+00:10:39.525 --> 00:10:40.960
+<v Tutor>Pause, and answer.
+
+117
+00:10:46.360 --> 00:10:52.422
+<v Tutor>Give a loading dose, and then a prolonged or continuous infusion, guided by therapeutic drug monitoring where available.
+
+118
+00:10:52.422 --> 00:10:54.600
+<v Tutor>A higher daily dose may be needed too.
+
+119
+00:10:54.600 --> 00:10:56.400
+<v Tutor>And that answer has a history.
+
+120
+00:10:56.800 --> 00:10:58.151
+<v Tutor>Here's the story.
+
+121
+00:10:58.151 --> 00:11:04.151
+<v Tutor>In September 1940 a reserve constable of the Oxford police, Albert Alexander, sustained a facial wound.
+
+122
+00:11:04.151 --> 00:11:08.313
+<v Tutor>The legend says he scratched himself on a rose thorn while gardening.
+
+123
+00:11:08.313 --> 00:11:18.853
+<v Tutor>His family and the historian Eric Sidebottom later gave a less romantic account: he was hurt when a bomb hit his police station during an air raid, and a plaque in his memory now says so.
+
+124
+00:11:18.853 --> 00:11:27.718
+<v Tutor>Either way, the wound became infected with streptococci and staphylococci, and by early 1941 he had abscesses across his face and scalp and had lost an eye.
+
+125
+00:11:27.718 --> 00:11:36.907
+<v Tutor>On the twelfth of February 1941, at the Radcliffe Infirmary, Howard Florey's team gave him the first therapeutic dose of penicillin, 160 milligrams intravenously.
+
+126
+00:11:36.907 --> 00:11:38.799
+<v Tutor>Within a day he was better.
+
+127
+00:11:38.799 --> 00:11:41.285
+<v Tutor>His fever settled and he began to eat.
+
+128
+00:11:41.285 --> 00:11:47.663
+<v Tutor>But penicillin was being brewed in bedpans and milk churns in an Oxford laboratory, and there was almost none.
+
+129
+00:11:47.663 --> 00:11:52.906
+<v Tutor>So the team collected his urine and extracted the penicillin from it to give back to him.
+
+130
+00:11:52.906 --> 00:11:55.068
+<v Tutor>Think about what that tells you.
+
+131
+00:11:55.068 --> 00:12:00.690
+<v Tutor>Penicillin is cleared by the kidney so fast that it was quicker to recycle it than to make more.
+
+132
+00:12:00.690 --> 00:12:02.960
+<v Tutor>By the fifth day they had run out.
+
+133
+00:12:03.140 --> 00:12:07.224
+<v Tutor>He relapsed and died on the fifteenth of March 1941, aged forty-three.
+
+134
+00:12:07.224 --> 00:12:08.690
+<v Tutor>The drug had worked.
+
+135
+00:12:08.690 --> 00:12:10.575
+<v Tutor>The dose and supply had not.
+
+136
+00:12:10.575 --> 00:12:15.026
+<v Tutor>That's the same lesson the College tests in pharmacokinetics questions today.
+
+137
+00:12:15.026 --> 00:12:22.776
+<v Tutor>A short half-life, rapid renal clearance and a time-dependent drug mean intermittent boluses leave long gaps below the target concentration.
+
+138
+00:12:22.776 --> 00:12:26.860
+<v Tutor>Prolonged infusion is the modern answer to Albert Alexander's problem.
+
+139
+00:12:27.260 --> 00:12:28.887
+<v Tutor>Now the organisms.
+
+140
+00:12:28.887 --> 00:12:32.078
+<v Tutor>Two acronyms have been examined four times.
+
+141
+00:12:32.078 --> 00:12:45.282
+<v Tutor>ESCAPPM names the Gram-negatives with chromosomal AmpC beta-lactamase: Enterobacter, Serratia, Citrobacter freundii, Acinetobacter and Aeromonas, Proteus other than mirabilis, Providencia and Morganella.
+
+142
+00:12:45.282 --> 00:12:47.159
+<v Tutor>Here's why it matters.
+
+143
+00:12:47.159 --> 00:12:56.358
+<v Tutor>A third-generation cephalosporin can induce or select for de-repressed AmpC, so the organism may look sensitive and then fail on treatment.
+
+144
+00:12:56.358 --> 00:13:00.050
+<v Tutor>Use cefepime or a carbapenem for serious infection.
+
+145
+00:13:00.050 --> 00:13:11.626
+<v Tutor>HACEK names the fastidious Gram-negative causes of culture-negative endocarditis: Haemophilus, Aggregatibacter, Cardiobacterium hominis, Eikenella corrodens and Kingella kingae.
+
+146
+00:13:11.626 --> 00:13:13.941
+<v Tutor>Ceftriaxone is the treatment.
+
+147
+00:13:13.941 --> 00:13:19.761
+<v Tutor>For the 'name that microbe' questions, the stem gives you an exposure and a syndrome.
+
+148
+00:13:19.761 --> 00:13:25.142
+<v Tutor>An abattoir worker with pneumonia and hepatitis is Q fever, Coxiella burnetii.
+
+149
+00:13:25.142 --> 00:13:31.462
+<v Tutor>A wet-season diabetic from the Top End with pneumonia and a prostatic abscess is melioidosis.
+
+150
+00:13:31.462 --> 00:13:37.783
+<v Tutor>A fisherman with a wound and haemorrhagic bullae after handling seafood is Vibrio vulnificus.
+
+151
+00:13:37.783 --> 00:13:45.980
+<v Tutor>The College laid out its answer to the abattoir question as cause, investigation and specific treatment, so use that table.
+
+152
+00:13:46.380 --> 00:13:49.203
+<v Tutor>Clostridioides difficile, four times.
+
+153
+00:13:49.203 --> 00:13:56.230
+<v Tutor>Severe disease is defined by a white cell count above 15 or a creatinine above 133 micromoles per litre.
+
+154
+00:13:56.230 --> 00:14:00.183
+<v Tutor>Fulminant disease adds hypotension, ileus or megacolon.
+
+155
+00:14:00.183 --> 00:14:05.327
+<v Tutor>Treat with oral vancomycin 125 milligrams four times a day or fidaxomicin.
+
+156
+00:14:05.327 --> 00:14:16.872
+<v Tutor>In fulminant disease give oral vancomycin 500 milligrams four times a day, intravenous metronidazole, and rectal vancomycin if there's ileus, and get an early surgical opinion.
+
+157
+00:14:16.872 --> 00:14:23.020
+<v Tutor>Colectomy or a defunctioning loop ileostomy with colonic lavage are the operative options.
+
+158
+00:14:23.420 --> 00:14:28.343
+<v Tutor>Cytomegalovirus, also four times, most recently in the 2024 second sitting.
+
+159
+00:14:28.343 --> 00:14:31.131
+<v Tutor>Two different patients get asked about.
+
+160
+00:14:31.131 --> 00:14:39.258
+<v Tutor>The first is the transplant or haematology patient with true opportunistic disease: pneumonitis, colitis, hepatitis or retinitis.
+
+161
+00:14:39.258 --> 00:14:51.241
+<v Tutor>Diagnose it with a quantitative PCR viral load in blood, and confirm tissue-invasive disease with bronchoalveolar lavage or biopsy, because a viral load alone doesn't prove the lung is involved.
+
+162
+00:14:51.241 --> 00:14:59.545
+<v Tutor>Treat with intravenous ganciclovir, 5 milligrams per kilogram twelve-hourly, adjusted for renal function, and watch for neutropenia.
+
+163
+00:14:59.545 --> 00:15:07.197
+<v Tutor>Foscarnet is the alternative if there's resistance or marrow failure, at the cost of nephrotoxicity and electrolyte loss.
+
+164
+00:15:07.197 --> 00:15:14.138
+<v Tutor>The second patient is the immunocompetent, seropositive, long-stay ICU patient in whom the virus reactivates.
+
+165
+00:15:14.138 --> 00:15:24.993
+<v Tutor>Reactivation is common and is associated with longer ventilation and higher mortality, but trials of prophylactic or pre-emptive ganciclovir haven't shown it changes outcomes.
+
+166
+00:15:24.993 --> 00:15:31.340
+<v Tutor>So the exam answer is: association, not proven causation, and no routine treatment outside a trial.
+
+167
+00:15:31.740 --> 00:15:34.588
+<v Tutor>And steroids in septic shock, three times.
+
+168
+00:15:34.588 --> 00:15:40.171
+<v Tutor>The College has asked you to critically evaluate them, so you need the arc, not one trial.
+
+169
+00:15:40.171 --> 00:15:52.247
+<v Tutor>In 2002, Annane's French trial used hydrocortisone 50 milligrams six-hourly plus fludrocortisone 50 micrograms daily for seven days, and reported benefit in patients who failed a short corticotropin test.
+
+170
+00:15:52.247 --> 00:16:02.956
+<v Tutor>In 2008, CORTICUS, in a lower-risk population, showed faster shock reversal but no mortality benefit, and it effectively ended the use of the corticotropin test to select patients.
+
+171
+00:16:02.956 --> 00:16:09.393
+<v Tutor>In 2018, ADRENAL and APROCCHSS were published side by side, and we'll take ADRENAL in detail in a moment.
+
+172
+00:16:09.393 --> 00:16:19.020
+<v Tutor>The honest synthesis: steroids reliably shorten shock, have an uncertain effect on mortality, and are best given to patients on rising or high-dose vasopressors.
+
+173
+00:16:19.420 --> 00:16:21.503
+<v Tutor>Now the centre of the week.
+
+174
+00:16:21.503 --> 00:16:25.252
+<v Tutor>Oh's chapter twenty-two, Severe soft-tissue infections.
+
+175
+00:16:25.252 --> 00:16:37.569
+<v Tutor>Necrotising soft tissue infection is a spreading infection of the fascia and subcutaneous tissue, with thrombosis of the perforating vessels, so the skin dies from below and antibiotics can't get in.
+
+176
+00:16:37.569 --> 00:16:49.411
+<v Tutor>The classification examiners like: type one is polymicrobial, mixed aerobes and anaerobes, typically in diabetes, after abdominal or perineal surgery, and Fournier's gangrene of the perineum.
+
+177
+00:16:49.411 --> 00:16:59.705
+<v Tutor>Type two is monomicrobial, usually group A streptococcus, sometimes with Staphylococcus aureus, often in young and previously well people after trivial or no trauma.
+
+178
+00:16:59.705 --> 00:17:04.644
+<v Tutor>Some classifications add a type three for Vibrio and clostridial infection.
+
+179
+00:17:04.644 --> 00:17:13.510
+<v Tutor>The clinical clues are pain out of proportion to the signs, tense woody oedema beyond the erythema, rapid progression, and systemic toxicity.
+
+180
+00:17:13.510 --> 00:17:19.342
+<v Tutor>The late signs, bullae, crepitus, skin anaesthesia and frank necrosis, mean you're behind.
+
+181
+00:17:19.342 --> 00:17:29.458
+<v Tutor>The LRINEC score, the Laboratory Risk Indicator for Necrotising Fasciitis, uses C-reactive protein, white cell count, haemoglobin, sodium, creatinine and glucose.
+
+182
+00:17:29.458 --> 00:17:33.980
+<v Tutor>A score of 6 or more raises suspicion and 8 or more makes it likely.
+
+183
+00:17:34.160 --> 00:17:39.392
+<v Tutor>But its sensitivity in later cohorts is poor, so a low score never rules the diagnosis out.
+
+184
+00:17:39.392 --> 00:17:44.730
+<v Tutor>Imaging may show gas or fluid tracking along fascial planes, but it must never delay surgery.
+
+185
+00:17:44.730 --> 00:17:46.897
+<v Tutor>The diagnosis is made in theatre.
+
+186
+00:17:46.897 --> 00:17:53.080
+<v Tutor>Grey, swollen fascia, a positive finger test where tissue separates easily, no bleeding, and dishwater fluid.
+
+187
+00:17:53.480 --> 00:17:55.414
+<v Tutor>Here's the fourth question.
+
+188
+00:17:55.414 --> 00:18:00.662
+<v Tutor>Why do we add clindamycin to penicillin in group A streptococcal necrotising fasciitis?
+
+189
+00:18:00.662 --> 00:18:02.044
+<v Tutor>Give two reasons.
+
+190
+00:18:02.044 --> 00:18:03.480
+<v Tutor>Pause, and answer.
+
+191
+00:18:08.880 --> 00:18:10.820
+<v Tutor>First, the Eagle effect.
+
+192
+00:18:10.820 --> 00:18:18.760
+<v Tutor>In a dense, stationary-phase infection, bacteria express fewer penicillin-binding proteins, so beta-lactams work less well.
+
+193
+00:18:18.760 --> 00:18:24.215
+<v Tutor>Clindamycin is a protein synthesis inhibitor and works regardless of growth phase.
+
+194
+00:18:24.215 --> 00:18:26.275
+<v Tutor>Second, toxin suppression.
+
+195
+00:18:26.275 --> 00:18:33.367
+<v Tutor>Clindamycin stops production of the streptococcal pyrogenic exotoxins and M protein, which drive toxic shock.
+
+196
+00:18:33.367 --> 00:18:38.822
+<v Tutor>A third reason, if you have room, is that it modulates the host cytokine response.
+
+197
+00:18:38.822 --> 00:18:43.731
+<v Tutor>So the definitive regimen is high-dose benzylpenicillin plus clindamycin.
+
+198
+00:18:43.731 --> 00:18:54.520
+<v Tutor>Empirically, before microbiology, use broad cover, for example meropenem plus clindamycin, with vancomycin if MRSA is a risk, as Australian Therapeutic Guidelines advise.
+
+199
+00:18:54.920 --> 00:18:58.220
+<v Tutor>Streptococcal toxic shock syndrome travels with it.
+
+200
+00:18:58.220 --> 00:19:17.234
+<v Tutor>The case definition is hypotension, a systolic pressure of 90 or less, plus two or more of the following: renal impairment, coagulopathy with platelets of 100 or less or disseminated intravascular coagulation, liver involvement, acute respiratory distress syndrome, a generalised erythematous macular rash, and soft tissue necrosis.
+
+201
+00:19:17.234 --> 00:19:22.099
+<v Tutor>In toxic shock, intravenous immunoglobulin is used to neutralise superantigens.
+
+202
+00:19:22.099 --> 00:19:28.362
+<v Tutor>A common regimen is 1 gram per kilogram on day one, then half a gram per kilogram on days two and three.
+
+203
+00:19:28.362 --> 00:19:29.984
+<v Tutor>The evidence is weak.
+
+204
+00:19:29.984 --> 00:19:40.442
+<v Tutor>The Danish INSTINCT trial in necrotising soft tissue infection showed no benefit on physical function, but it was small, and most units still give it in streptococcal toxic shock.
+
+205
+00:19:40.442 --> 00:19:44.972
+<v Tutor>Hyperbaric oxygen is an adjunct only, and never if it delays debridement.
+
+206
+00:19:44.972 --> 00:19:50.620
+<v Tutor>And invasive group A streptococcal disease is notifiable in Australia, so tell public health.
+
+207
+00:19:50.620 --> 00:19:53.640
+<v Tutor>Close household contacts may need prophylaxis.
+
+208
+00:19:54.040 --> 00:20:00.010
+<v Tutor>Know the contrast with staphylococcal toxic shock, asked in 2007 and again in the 2024 first sitting.
+
+209
+00:20:00.010 --> 00:20:05.049
+<v Tutor>The staphylococcal form is driven by toxic shock syndrome toxin one or enterotoxins.
+
+210
+00:20:05.049 --> 00:20:11.457
+<v Tutor>Classically it's tampon-associated, but now just as often it follows surgical wounds, burns or nasal packing.
+
+211
+00:20:11.457 --> 00:20:16.222
+<v Tutor>The rash is diffuse and desquamates on the palms and soles a week or two later.
+
+212
+00:20:16.222 --> 00:20:21.535
+<v Tutor>Blood cultures are usually negative, because it's a toxin disease from a colonised focus.
+
+213
+00:20:21.535 --> 00:20:27.724
+<v Tutor>In streptococcal toxic shock, there's usually a painful deep soft tissue focus and bacteraemia is common.
+
+214
+00:20:27.724 --> 00:20:34.680
+<v Tutor>Management is the same skeleton for both: remove the focus, which means the tampon, the packing or the infected tissue.
+
+215
+00:20:34.680 --> 00:20:37.309
+<v Tutor>Give a cell wall agent plus clindamycin.
+
+216
+00:20:37.309 --> 00:20:39.062
+<v Tutor>Consider immunoglobulin.
+
+217
+00:20:39.062 --> 00:20:40.760
+<v Tutor>And support the organs.
+
+218
+00:20:41.160 --> 00:20:43.328
+<v Tutor>Where candidates lose marks.
+
+219
+00:20:43.328 --> 00:20:50.434
+<v Tutor>On the 2016 second sitting version of this question the pass rate was ninety-four percent, so the bar is high.
+
+220
+00:20:50.434 --> 00:20:56.757
+<v Tutor>The examiners said many answers 'contained lists of facts with very little clinical perspective'.
+
+221
+00:20:56.757 --> 00:21:06.753
+<v Tutor>So order your answer the way you'd run the case: suspect, resuscitate, call the surgeon, antibiotics, back to theatre within twenty-four hours, then adjuncts.
+
+222
+00:21:06.753 --> 00:21:08.801
+<v Tutor>Three numbers to remember.
+
+223
+00:21:08.801 --> 00:21:11.691
+<v Tutor>One hour to antibiotics in septic shock.
+
+224
+00:21:11.691 --> 00:21:16.147
+<v Tutor>A LRINEC of 6 raises suspicion, but a low score rules nothing out.
+
+225
+00:21:16.147 --> 00:21:19.640
+<v Tutor>And a re-look in theatre within twenty-four hours.
+
+226
+00:21:21.040 --> 00:21:22.503
+<v Tutor>Two trials this week.
+
+227
+00:21:22.503 --> 00:21:25.279
+<v Tutor>One asks whether steroids help in septic shock.
+
+228
+00:21:25.279 --> 00:21:27.600
+<v Tutor>The other asks how much an hour costs.
+
+229
+00:21:28.000 --> 00:21:39.134
+<v Tutor>ADRENAL, from the Australian and New Zealand Intensive Care Society Clinical Trials Group, published in the New England Journal of Medicine in 2018 by Venkatesh and colleagues.
+
+230
+00:21:39.134 --> 00:21:47.727
+<v Tutor>Three thousand eight hundred ventilated adults with septic shock on vasopressors or inotropes for at least four hours were randomised.
+
+231
+00:21:47.727 --> 00:21:57.106
+<v Tutor>The intervention was hydrocortisone 200 milligrams a day as a continuous infusion, against placebo, for seven days or until death or ICU discharge.
+
+232
+00:21:57.106 --> 00:22:07.212
+<v Tutor>The primary outcome was ninety-day mortality: 27.9 percent with hydrocortisone, against 28.8 percent with placebo, an odds ratio of 0.95 and a p value of 0.50.
+
+233
+00:22:07.212 --> 00:22:08.543
+<v Tutor>No difference.
+
+234
+00:22:08.543 --> 00:22:11.024
+<v Tutor>But the secondary outcomes moved.
+
+235
+00:22:11.024 --> 00:22:15.260
+<v Tutor>Shock resolved faster, at a median of three days against four.
+
+236
+00:22:15.260 --> 00:22:20.585
+<v Tutor>The first episode of mechanical ventilation was shorter, six days against seven.
+
+237
+00:22:20.585 --> 00:22:24.458
+<v Tutor>Fewer patients were transfused, 37 against 41.7 percent.
+
+238
+00:22:24.458 --> 00:22:34.200
+<v Tutor>Adverse events were more frequent with hydrocortisone, 1.1 against 0.3 percent, mostly myopathy, but there was no excess in new bacteraemia or fungaemia.
+
+239
+00:22:34.380 --> 00:22:48.941
+<v Tutor>The main criticisms: there was no fludrocortisone; the placebo mortality was lower than expected; and APROCCHSS, published in the same issue, used hydrocortisone plus fludrocortisone and did show lower ninety-day mortality.
+
+240
+00:22:48.941 --> 00:22:52.408
+<v Tutor>So the two trials pull in different directions.
+
+241
+00:22:52.408 --> 00:23:00.854
+<v Tutor>What it changed: hydrocortisone is now standard for persistent shock to get people off vasopressors faster, not to save lives.
+
+242
+00:23:00.854 --> 00:23:13.020
+<v Tutor>In an answer, say: 'ADRENAL, 3,800 patients, showed hydrocortisone 200 milligrams a day did not reduce ninety-day mortality, but it hastened shock resolution and shortened ventilation.'
+
+243
+00:23:13.420 --> 00:23:15.197
+<v Tutor>Here's the fifth question.
+
+244
+00:23:15.197 --> 00:23:19.221
+<v Tutor>In ADRENAL, what was the median time to shock resolution in each arm?
+
+245
+00:23:19.221 --> 00:23:20.580
+<v Tutor>Pause, and answer.
+
+246
+00:23:25.980 --> 00:23:29.389
+<v Tutor>Three days with hydrocortisone, four with placebo.
+
+247
+00:23:29.389 --> 00:23:32.740
+<v Tutor>That one-day gain is the honest reason we use it.
+
+248
+00:23:33.140 --> 00:23:36.935
+<v Tutor>Now Kumar and colleagues, Critical Care Medicine 2006.
+
+249
+00:23:36.935 --> 00:23:44.952
+<v Tutor>This was a retrospective cohort of 2,154 adults with septic shock across Canadian and American hospitals from 1989 to 2004.
+
+250
+00:23:44.952 --> 00:23:52.908
+<v Tutor>It asked how long after the onset of hypotension effective antimicrobials were given, and what that delay did to survival.
+
+251
+00:23:52.908 --> 00:23:59.334
+<v Tutor>Only 14.5 percent of patients received effective antimicrobials in the first hour of hypotension.
+
+252
+00:23:59.334 --> 00:24:01.721
+<v Tutor>The median delay was six hours.
+
+253
+00:24:01.721 --> 00:24:04.231
+<v Tutor>Overall mortality was 56 percent.
+
+254
+00:24:04.231 --> 00:24:12.370
+<v Tutor>Survival when effective therapy started within thirty minutes was 82.7 percent, and about four in five within the first hour.
+
+255
+00:24:12.370 --> 00:24:19.470
+<v Tutor>Over the first six hours, each hour of delay was associated with an average fall in survival of 7.6 percent.
+
+256
+00:24:19.470 --> 00:24:36.300
+<v Tutor>The criticisms: it's observational, so sicker patients and harder diagnoses may have been treated later; 'effective' was judged retrospectively; and later work, including the large New York State cohort, suggests the effect is real but smaller and strongest in shock.
+
+257
+00:24:36.300 --> 00:24:46.460
+<v Tutor>What it changed: the one-hour target in every Surviving Sepsis edition since, and the 2026 wording of 'immediately, ideally within one hour' for septic shock.
+
+258
+00:24:46.640 --> 00:24:58.640
+<v Tutor>In an answer, say: 'Kumar 2006 showed each hour of delay to effective antimicrobials after hypotension was associated with a 7.6 percent fall in survival.'
+
+259
+00:25:00.040 --> 00:25:03.575
+<v Examiner>This is from the 2016 second sitting, question two.
+
+260
+00:25:03.575 --> 00:25:12.142
+<v Examiner>'Discuss the diagnosis and early management of necrotising fasciitis associated with Group A Streptococcal (GAS) infection.' Ten marks.
+
+261
+00:25:12.142 --> 00:25:13.280
+<v Examiner>Off you go.
+
+262
+00:25:13.780 --> 00:25:14.920
+<v Candidate>Thank you.
+
+263
+00:25:14.920 --> 00:25:21.444
+<v Candidate>Necrotising fasciitis is a rapidly progressive infection of the fascia and subcutaneous tissue.
+
+264
+00:25:21.444 --> 00:25:29.868
+<v Candidate>Group A strep causes type two disease, often in young, previously well patients, sometimes after trivial trauma or varicella.
+
+265
+00:25:29.868 --> 00:25:33.478
+<v Candidate>I'll go through diagnosis, then early management.
+
+266
+00:25:33.478 --> 00:25:36.202
+<v Candidate>For diagnosis, it's clinical first.
+
+267
+00:25:36.202 --> 00:25:42.663
+<v Candidate>History: rapid onset of severe pain out of proportion to the signs, fever, and systemic upset.
+
+268
+00:25:42.663 --> 00:25:48.236
+<v Candidate>Risk factors include diabetes, alcohol, intravenous drug use and recent surgery.
+
+269
+00:25:48.236 --> 00:25:56.344
+<v Candidate>On examination: tense oedema extending beyond the erythema, tenderness, and later bullae, skin necrosis and anaesthesia.
+
+270
+00:25:56.344 --> 00:26:02.488
+<v Candidate>Then systemic features: tachycardia, hypotension, and signs of streptococcal toxic shock.
+
+271
+00:26:02.488 --> 00:26:14.395
+<v Candidate>Investigations: full blood count, C-reactive protein, sodium, creatinine and glucose, which make up the LRINEC score, plus lactate, creatine kinase, coagulation and liver function.
+
+272
+00:26:14.395 --> 00:26:17.056
+<v Candidate>Blood cultures before antibiotics.
+
+273
+00:26:17.056 --> 00:26:20.349
+<v Candidate>Imaging with CT if it doesn't delay surgery.
+
+274
+00:26:20.349 --> 00:26:27.380
+<v Candidate>But the definitive diagnosis is surgical exploration with tissue for Gram stain, culture and histology.
+
+275
+00:26:27.780 --> 00:26:29.132
+<v Candidate>For management.
+
+276
+00:26:29.132 --> 00:26:34.481
+<v Candidate>Resuscitation with crystalloid and noradrenaline to a mean arterial pressure of 65.
+
+277
+00:26:34.481 --> 00:26:41.594
+<v Candidate>Immediate empirical antibiotics, meropenem and vancomycin, then benzylpenicillin once group A strep is confirmed.
+
+278
+00:26:41.594 --> 00:26:47.883
+<v Candidate>Urgent surgical debridement, ideally within hours, with a planned re-look within twenty-four hours.
+
+279
+00:26:47.883 --> 00:26:53.820
+<v Candidate>Admission to intensive care for organ support, including renal replacement therapy if needed.
+
+280
+00:26:54.320 --> 00:26:55.063
+<v Examiner>Thank you.
+
+281
+00:26:55.063 --> 00:26:57.872
+<v Examiner>You've said meropenem and vancomycin, then benzylpenicillin.
+
+282
+00:26:57.872 --> 00:26:59.400
+<v Examiner>Anything else in the regimen?
+
+283
+00:26:59.900 --> 00:27:00.932
+<v Candidate>Yes, sorry.
+
+284
+00:27:00.932 --> 00:27:02.889
+<v Candidate>Clindamycin, from the start.
+
+285
+00:27:02.889 --> 00:27:07.562
+<v Candidate>It suppresses toxin production and avoids the Eagle effect in a high inoculum.
+
+286
+00:27:07.562 --> 00:27:11.420
+<v Candidate>So the definitive regimen is benzylpenicillin plus clindamycin.
+
+287
+00:27:11.920 --> 00:27:12.679
+<v Examiner>Good.
+
+288
+00:27:12.679 --> 00:27:21.199
+<v Examiner>Now your patient has a blood pressure of 75 over 40 on noradrenaline, a creatinine of 240 and platelets of 60, with a widespread red rash.
+
+289
+00:27:21.199 --> 00:27:24.000
+<v Examiner>What's going on, and what would you add?
+
+290
+00:27:24.500 --> 00:27:31.294
+<v Candidate>That's streptococcal toxic shock syndrome: hypotension plus renal impairment, coagulopathy and a rash.
+
+291
+00:27:31.294 --> 00:27:38.335
+<v Candidate>I'd add intravenous immunoglobulin, about 1 gram per kilogram on day one, to neutralise the superantigens.
+
+292
+00:27:38.335 --> 00:27:44.820
+<v Candidate>I'd also add vasopressin as a second vasopressor, and hydrocortisone if requirements keep rising.
+
+293
+00:27:45.320 --> 00:27:46.280
+<v Examiner>And beyond this patient?
+
+294
+00:27:46.780 --> 00:27:51.107
+<v Candidate>Beyond the patient… contact precautions, and I'd notify public health.
+
+295
+00:27:51.107 --> 00:27:56.432
+<v Candidate>Invasive group A strep is notifiable, and close household contacts may need prophylaxis.
+
+296
+00:27:56.432 --> 00:28:00.980
+<v Candidate>Hyperbaric oxygen only as an adjunct, and only if it never delays theatre.
+
+297
+00:28:01.480 --> 00:28:02.869
+<v Examiner>Two more probes.
+
+298
+00:28:02.869 --> 00:28:09.176
+<v Examiner>The surgical registrar wants a CT before taking the patient to theatre, and the LRINEC score is four.
+
+299
+00:28:09.176 --> 00:28:10.680
+<v Examiner>Are you reassured?
+
+300
+00:28:11.180 --> 00:28:11.854
+<v Candidate>No.
+
+301
+00:28:11.854 --> 00:28:15.713
+<v Candidate>A LRINEC of four doesn't exclude necrotising fasciitis.
+
+302
+00:28:15.713 --> 00:28:20.552
+<v Candidate>Later studies found its sensitivity is too low to use it as a rule-out.
+
+303
+00:28:20.552 --> 00:28:28.209
+<v Candidate>If the clinical picture fits, with pain out of proportion, rapid spread and shock, imaging mustn't delay exploration.
+
+304
+00:28:28.209 --> 00:28:36.969
+<v Candidate>I'd ask for a consultant surgeon to see the patient now, and if there's doubt, an exploratory incision in theatre answers the question.
+
+305
+00:28:36.969 --> 00:28:45.300
+<v Candidate>If the patient is stable enough and the scanner is immediately available, CT can map the extent, but it doesn't replace surgery.
+
+306
+00:28:45.800 --> 00:29:01.280
+<v Examiner>And if this were the 2016 first sitting version, a 38-year-old with type 1 diabetes, a blood pressure of 80 over 60, a heart rate of 140, a temperature of 40.2 degrees and a necrotic medial thigh, what changes in your first twenty-four hours?
+
+307
+00:29:01.780 --> 00:29:12.351
+<v Candidate>The same priorities, but with diabetes I'd expect type one, polymicrobial disease, so I'd keep broad cover until the cultures are back: meropenem, vancomycin and clindamycin.
+
+308
+00:29:12.351 --> 00:29:18.799
+<v Candidate>I'd also add glucose and ketone management, because sepsis can tip a type 1 diabetic into ketoacidosis.
+
+309
+00:29:18.799 --> 00:29:23.620
+<v Candidate>And I'd plan the re-look and early plastics involvement for wound coverage.
+
+310
+00:29:24.120 --> 00:29:25.733
+<v Examiner>Here's the marking.
+
+311
+00:29:25.733 --> 00:29:35.293
+<v Examiner>You'd earn most of the diagnosis marks: pain out of proportion, oedema beyond the erythema, the late signs, and that surgical exploration is diagnostic.
+
+312
+00:29:35.293 --> 00:29:39.536
+<v Examiner>You'd earn the surgical marks: early debridement and a re-look.
+
+313
+00:29:39.536 --> 00:29:45.630
+<v Examiner>You lost marks on antibiotics in the first pass because clindamycin was missing until I asked.
+
+314
+00:29:45.630 --> 00:29:47.841
+<v Examiner>In the real exam I can't ask.
+
+315
+00:29:47.841 --> 00:29:51.367
+<v Examiner>You named IVIG and notification only when prompted.
+
+316
+00:29:51.367 --> 00:29:59.313
+<v Examiner>And the College answer started with clinical perspective: what this patient looks like at the bedside, and how fast it moves.
+
+317
+00:29:59.313 --> 00:30:01.225
+<v Examiner>Around seven out of ten.
+
+318
+00:30:01.225 --> 00:30:06.364
+<v Examiner>The one fix: write the antibiotic regimen as a single line with the rationale.
+
+319
+00:30:06.364 --> 00:30:17.418
+<v Examiner>'Benzylpenicillin plus clindamycin: clindamycin for toxin suppression and the Eagle effect.' Then put IVIG and public health in their own short line, so they're never forgotten.
+
+320
+00:30:17.418 --> 00:30:19.569
+<v Examiner>One more thing on structure.
+
+321
+00:30:19.569 --> 00:30:29.249
+<v Examiner>This question has two halves, diagnosis and early management, and no mark split is given, so assume they carry similar weight and give them similar space.
+
+322
+00:30:29.249 --> 00:30:30.504
+<v Examiner>Use headings.
+
+323
+00:30:30.504 --> 00:30:34.387
+<v Examiner>Under diagnosis: clinical, laboratory, imaging, surgical.
+
+324
+00:30:34.387 --> 00:30:40.960
+<v Examiner>Under management: resuscitation, antimicrobials, surgery, adjuncts, and systems such as public health.
+
+325
+00:30:41.140 --> 00:30:45.020
+<v Examiner>Five minutes of planning on the page will earn you more than five more minutes of writing.
+
+326
+00:30:45.920 --> 00:30:49.060
+<v Tutor>Here's the sixth question, the last in this section.
+
+327
+00:30:49.060 --> 00:30:55.079
+<v Tutor>Name the four parts of early management that should appear in every necrotising fasciitis answer, in order.
+
+328
+00:30:55.079 --> 00:30:56.440
+<v Tutor>Pause, and answer.
+
+329
+00:31:01.840 --> 00:31:02.989
+<v Tutor>Resuscitate.
+
+330
+00:31:02.989 --> 00:31:08.963
+<v Tutor>Immediate antibiotics, penicillin plus clindamycin, with broad cover until microbiology is back.
+
+331
+00:31:08.963 --> 00:31:12.582
+<v Tutor>Urgent surgery with a re-look within twenty-four hours.
+
+332
+00:31:12.582 --> 00:31:19.360
+<v Tutor>Then adjuncts and system issues: intensive care support, IVIG for toxic shock, and public health notification.
+
+333
+00:31:20.760 --> 00:31:26.360
+<v Tutor>Now the round-up: six items from this week's block, each at the level an examiner wants.
+
+334
+00:31:26.760 --> 00:31:33.436
+<v Tutor>First, principles of infection control, including selective decontamination of the digestive tract.
+
+335
+00:31:33.436 --> 00:31:37.367
+<v Tutor>Oh's chapter eighteen, Healthcare-associated infection.
+
+336
+00:31:37.367 --> 00:31:39.364
+<v Tutor>The core is unglamorous.
+
+337
+00:31:39.364 --> 00:31:43.669
+<v Tutor>Hand hygiene at the World Health Organization's five moments.
+
+338
+00:31:43.669 --> 00:31:47.288
+<v Tutor>Contact precautions for multi-resistant organisms.
+
+339
+00:31:47.288 --> 00:31:53.278
+<v Tutor>Line insertion and maintenance bundles, which drove the fall in central line infections.
+
+340
+00:31:53.278 --> 00:32:03.075
+<v Tutor>And ventilator bundles: head of bed up 30 to 45 degrees, subglottic secretion drainage, daily sedation interruption and spontaneous breathing trials.
+
+341
+00:32:03.075 --> 00:32:14.868
+<v Tutor>Selective decontamination applies non-absorbable antibiotics, typically colistin, tobramycin and amphotericin B, to the oropharynx and gut, with four days of intravenous cefotaxime.
+
+342
+00:32:14.868 --> 00:32:20.608
+<v Tutor>The Australian and New Zealand trial to quote is SuDDICU, published in JAMA in 2022.
+
+343
+00:32:20.608 --> 00:32:25.600
+<v Tutor>It was a cluster crossover trial of 5,982 ventilated adults in 19 units.
+
+344
+00:32:25.600 --> 00:32:38.578
+<v Tutor>In-hospital mortality was 27.0 percent with selective decontamination against 29.1 percent with standard care, an odds ratio of 0.91, with a confidence interval of 0.82 to 1.02, and a p value of 0.12.
+
+345
+00:32:38.578 --> 00:32:40.824
+<v Tutor>So no significant reduction.
+
+346
+00:32:40.824 --> 00:32:46.440
+<v Tutor>The 2026 Surviving Sepsis guideline suggests it only in units with low resistance.
+
+347
+00:32:46.620 --> 00:32:51.958
+<v Tutor>The trade-off examiners want named is the ecological risk of selecting resistance.
+
+348
+00:32:51.958 --> 00:32:58.304
+<v Tutor>The College asked about strategies to prevent transmission of resistant organisms in 2011 and 2020.
+
+349
+00:32:58.304 --> 00:33:17.342
+<v Tutor>A good answer to that question has layers: administrative controls, such as surveillance, screening on admission, cohorting and antimicrobial stewardship; environmental controls, such as cleaning, single rooms and dedicated equipment; and personal controls, such as hand hygiene and personal protective equipment.
+
+350
+00:33:17.342 --> 00:33:20.960
+<v Tutor>Then give the evidence for each layer and its limits.
+
+351
+00:33:20.960 --> 00:33:34.660
+<v Tutor>Vancomycin-resistant enterococcus was asked three times, in 2007 and twice in 2012, so name it as the classic example where colonisation far outnumbers infection, and where screening and isolation policies are argued about.
+
+352
+00:33:35.060 --> 00:33:39.506
+<v Tutor>Second, tetanus, asked in 2013, 2017 and the 2025 second sitting.
+
+353
+00:33:39.506 --> 00:33:43.525
+<v Tutor>Oh's covers it in chapter twenty-one, Tropical infections.
+
+354
+00:33:43.525 --> 00:33:46.449
+<v Tutor>Clostridium tetani spores enter a wound.
+
+355
+00:33:46.449 --> 00:33:56.315
+<v Tutor>The toxin, tetanospasmin, travels retrogradely up motor neurons and blocks the release of the inhibitory transmitters glycine and GABA in the spinal cord.
+
+356
+00:33:56.315 --> 00:34:08.313
+<v Tutor>The result is rigidity, trismus, risus sardonicus, opisthotonus and painful spasms, and in severe disease autonomic storms with labile blood pressure, tachycardia and sudden cardiac arrest.
+
+357
+00:34:08.313 --> 00:34:10.384
+<v Tutor>Management has four parts.
+
+358
+00:34:10.384 --> 00:34:14.403
+<v Tutor>Stop more toxin: debride the wound and give metronidazole.
+
+359
+00:34:14.403 --> 00:34:18.240
+<v Tutor>Neutralise unbound toxin: human tetanus immunoglobulin.
+
+360
+00:34:18.240 --> 00:34:26.340
+<v Tutor>Control spasms: benzodiazepines, magnesium and, if needed, neuromuscular blockade with ventilation and an early tracheostomy.
+
+361
+00:34:26.340 --> 00:34:33.161
+<v Tutor>Manage autonomic instability: magnesium, short-acting agents, and avoid long-acting beta-blockers alone.
+
+362
+00:34:33.161 --> 00:34:37.851
+<v Tutor>A trial worth naming is Thwaites in the Lancet in 2006, from Vietnam.
+
+363
+00:34:37.851 --> 00:34:46.864
+<v Tutor>Magnesium did not reduce the need for ventilation, but it reduced the need for other drugs to control spasms and cardiovascular instability.
+
+364
+00:34:46.864 --> 00:34:51.980
+<v Tutor>And remember: the disease doesn't confer immunity, so vaccinate on recovery.
+
+365
+00:34:52.160 --> 00:34:54.893
+<v Tutor>Two practical points examiners reward.
+
+366
+00:34:54.893 --> 00:35:00.477
+<v Tutor>Keep the patient in a quiet, darkened room, because noise and handling trigger spasms.
+
+367
+00:35:00.477 --> 00:35:08.736
+<v Tutor>And expect a long stay, often three to four weeks, so plan for nutrition, thromboprophylaxis, pressure care and early tracheostomy.
+
+368
+00:35:08.736 --> 00:35:18.360
+<v Tutor>The severity grading most often quoted is Ablett's, from grade one, mild trismus without spasms, to grade four, severe disease with autonomic instability.
+
+369
+00:35:18.760 --> 00:35:20.728
+<v Tutor>Third, cerebral malaria.
+
+370
+00:35:20.728 --> 00:35:27.248
+<v Tutor>Plasmodium falciparum causes it, with parasitised red cells sequestering in cerebral microvessels.
+
+371
+00:35:27.248 --> 00:35:34.629
+<v Tutor>In a returned traveller with fever, think malaria first, and send thick and thin films and a rapid antigen test.
+
+372
+00:35:34.629 --> 00:35:49.022
+<v Tutor>Severe malaria includes impaired consciousness, repeated convulsions, acidosis, hypoglycaemia, severe anaemia, acute kidney injury, jaundice, pulmonary oedema, shock, abnormal bleeding, and hyperparasitaemia above ten percent.
+
+373
+00:35:49.022 --> 00:36:00.339
+<v Tutor>The treatment is intravenous artesunate, 2.4 milligrams per kilogram at zero, twelve and twenty-four hours and then daily, switching to oral combination therapy once tolerated.
+
+374
+00:36:00.339 --> 00:36:08.397
+<v Tutor>The trial to quote is SEAQUAMAT, which found artesunate reduced mortality in adults by about a third compared with quinine.
+
+375
+00:36:08.397 --> 00:36:17.808
+<v Tutor>Check glucose often, avoid steroids, which worsened outcomes in cerebral malaria, and watch for delayed haemolysis in the weeks after artesunate.
+
+376
+00:36:17.808 --> 00:36:21.129
+<v Tutor>Exchange transfusion is no longer recommended.
+
+377
+00:36:21.129 --> 00:36:22.236
+<v Tutor>Two traps.
+
+378
+00:36:22.236 --> 00:36:33.000
+<v Tutor>Fluid: severe malaria in adults is prone to pulmonary oedema and acute respiratory distress syndrome, so resuscitate carefully and don't give liberal fluid by default.
+
+379
+00:36:33.180 --> 00:36:44.338
+<v Tutor>And co-infection: bacteraemia, particularly from Gram-negative organisms, is common in severe malaria, so give empirical antibiotics to a shocked patient while the films are being read.
+
+380
+00:36:44.338 --> 00:36:47.980
+<v Tutor>The College asked about malaria in 2009, 2011 and 2022.
+
+381
+00:36:48.380 --> 00:36:53.193
+<v Tutor>Fourth, melioidosis, beyond the textbooks but very much an Australian exam topic.
+
+382
+00:36:53.193 --> 00:37:02.603
+<v Tutor>Burkholderia pseudomallei lives in soil and surface water across northern Australia and Southeast Asia, and cases peak in the wet season, especially after heavy rain.
+
+383
+00:37:02.603 --> 00:37:09.580
+<v Tutor>The risk factors are diabetes, hazardous alcohol use, chronic kidney disease, chronic lung disease and immunosuppression.
+
+384
+00:37:09.580 --> 00:37:14.393
+<v Tutor>Pneumonia is the commonest presentation, often with bacteraemia and septic shock.
+
+385
+00:37:14.393 --> 00:37:17.692
+<v Tutor>Look for abscesses in the prostate, spleen and liver.
+
+386
+00:37:17.692 --> 00:37:19.477
+<v Tutor>Treatment has two phases.
+
+387
+00:37:19.477 --> 00:37:26.670
+<v Tutor>The intensive phase is meropenem, or ceftazidime, for at least two weeks, longer with deep abscesses or neurological disease.
+
+388
+00:37:26.670 --> 00:37:31.645
+<v Tutor>The eradication phase is oral trimethoprim-sulfamethoxazole for three to six months.
+
+389
+00:37:31.645 --> 00:37:36.891
+<v Tutor>Ceftriaxone doesn't work, so it fails as empirical cover in a wet-season Top End patient.
+
+390
+00:37:36.891 --> 00:37:40.839
+<v Tutor>The Darwin protocols have shaped Australian practice for decades.
+
+391
+00:37:40.839 --> 00:37:48.572
+<v Tutor>If you're asked about the microbiology, say Burkholderia is a Gram-negative bacillus with a bipolar, safety-pin appearance on staining.
+
+392
+00:37:48.572 --> 00:37:54.900
+<v Tutor>Warn the laboratory, because it's a hazard to laboratory staff and can be misidentified on automated systems.
+
+393
+00:37:55.080 --> 00:37:59.240
+<v Tutor>Relapse is the main long-term risk if the eradication phase is cut short.
+
+394
+00:37:59.640 --> 00:38:04.159
+<v Tutor>Fifth, dengue shock syndrome, one of the predicted questions for this week.
+
+395
+00:38:04.159 --> 00:38:07.643
+<v Tutor>Dengue has three phases: febrile, critical and recovery.
+
+396
+00:38:07.643 --> 00:38:16.190
+<v Tutor>The danger comes in the critical phase, around defervescence on days three to seven, when plasma leak causes haemoconcentration, effusions and shock.
+
+397
+00:38:16.190 --> 00:38:20.763
+<v Tutor>The patient looks better because the fever has gone, just as they get worse.
+
+398
+00:38:20.763 --> 00:38:34.265
+<v Tutor>The World Health Organization warning signs are abdominal pain, persistent vomiting, clinical fluid accumulation, mucosal bleeding, lethargy or restlessness, liver enlargement, and a rising haematocrit with a rapidly falling platelet count.
+
+399
+00:38:34.265 --> 00:38:38.784
+<v Tutor>Treat shock with crystalloid boluses titrated to perfusion and haematocrit.
+
+400
+00:38:38.784 --> 00:38:44.936
+<v Tutor>Reduce the rate as the leak ends, because fluid overload in the recovery phase is a major cause of death.
+
+401
+00:38:44.936 --> 00:38:47.930
+<v Tutor>Prophylactic platelet transfusion doesn't help.
+
+402
+00:38:47.930 --> 00:38:54.354
+<v Tutor>The ADEPT trial in adults with platelets of 20 or less found no reduction in bleeding and more adverse events.
+
+403
+00:38:54.354 --> 00:38:57.022
+<v Tutor>Transfuse for bleeding, not for a number.
+
+404
+00:38:57.022 --> 00:39:03.010
+<v Tutor>Watch for the other complications too: severe bleeding, myocarditis, liver failure and encephalopathy.
+
+405
+00:39:03.010 --> 00:39:06.440
+<v Tutor>Avoid intramuscular injections and non-steroidal drugs.
+
+406
+00:39:06.620 --> 00:39:15.580
+<v Tutor>And in a returned traveller with fever from Bali or Southeast Asia, remember dengue and malaria can coexist with other things, so send malaria films too.
+
+407
+00:39:15.980 --> 00:39:17.333
+<v Tutor>Sixth, urosepsis.
+
+408
+00:39:17.333 --> 00:39:19.877
+<v Tutor>Escherichia coli is the usual organism.
+
+409
+00:39:19.877 --> 00:39:22.421
+<v Tutor>The examiners' point is source control.
+
+410
+00:39:22.421 --> 00:39:30.649
+<v Tutor>An obstructed, infected kidney is a surgical emergency and needs decompression by nephrostomy or ureteric stent, because antibiotics alone fail.
+
+411
+00:39:30.649 --> 00:39:34.167
+<v Tutor>In diabetes, look for emphysematous pyelonephritis on CT.
+
+412
+00:39:34.167 --> 00:39:39.742
+<v Tutor>Empirical therapy in Australia often includes a single high dose of gentamicin with ampicillin.
+
+413
+00:39:39.742 --> 00:39:49.539
+<v Tutor>Watch out for extended-spectrum beta-lactamase producers if there's prior resistance, recent antibiotics, or travel to South or Southeast Asia, which calls for a carbapenem.
+
+414
+00:39:49.539 --> 00:39:56.468
+<v Tutor>Culture the urine and the blood, image early, and treat for seven to fourteen days, depending on source and bacteraemia.
+
+415
+00:39:56.468 --> 00:39:58.633
+<v Tutor>Two other things examiners like.
+
+416
+00:39:58.633 --> 00:40:04.966
+<v Tutor>First, in a man with recurrent or bacteraemic urinary infection, think of prostatitis or a prostatic abscess.
+
+417
+00:40:04.966 --> 00:40:10.379
+<v Tutor>Second, a patient with a long-term catheter will have bacteria in the urine whatever you do.
+
+418
+00:40:10.379 --> 00:40:16.820
+<v Tutor>So before you blame the urine, change the catheter, culture from the new one, and look hard for another source.
+
+419
+00:40:17.220 --> 00:40:19.428
+<v Tutor>That's the primer for week eight.
+
+420
+00:40:19.428 --> 00:40:22.390
+<v Tutor>Here's one thing to do before the next episode.
+
+421
+00:40:22.390 --> 00:40:31.331
+<v Tutor>On today's necrotising fasciitis question, write your antibiotic line first: benzylpenicillin plus clindamycin, with the reasons, then IVIG and public health.
+
+422
+00:40:31.331 --> 00:40:36.447
+<v Tutor>Then on the calcium question, put every number on the page before you write a sentence.
+
+423
+00:40:36.447 --> 00:40:37.740
+<v Tutor>Good luck today.

@@ -1,5 +1,150 @@
 [
  {
+  "date": "2026-11-30",
+  "title": "Week 8 primer: sepsis, antimicrobials and necrotising fasciitis",
+  "description": "Week eight opens on sepsis and infection: how the College asks it, Sepsis-3 and the 2026 Surviving Sepsis Campaign guideline, antimicrobial pharmacokinetics with the story of Albert Alexander, and necrotising fasciitis with streptococcal toxic shock. ADRENAL and Kumar 2006, exam practice on 2016.2 Q2, and a round-up from selective decontamination to tetanus, cerebral malaria, melioidosis, dengue and urosepsis.",
+  "file": "episodes/2026-11-30.mp3",
+  "bytes": 9751927,
+  "seconds": 2437.7,
+  "vtt": "episodes/2026-11-30.vtt",
+  "page": "episodes/2026-11-30.html",
+  "notes": {
+   "resources": [
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th ed. Ch 15: Sepsis and septic shock, pp 439-453",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th ed. Ch 20: Principles of antimicrobial use in the intensive care unit, pp 576-593",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th ed. Ch 22: Severe soft-tissue infections, pp 648-663",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th ed. Ch 18: Healthcare-associated infection, pp 520-536",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th ed. Ch 21: Tropical infections, pp 603-636",
+     "url": null
+    },
+    {
+     "group": "Guidelines",
+     "label": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026 (Crit Care Med, March 2026)",
+     "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "ADRENAL: Venkatesh et al. Adjunctive Glucocorticoid Therapy in Patients with Septic Shock. N Engl J Med 2018",
+     "url": "https://doi.org/10.1056/NEJMoa1705835"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "Kumar et al. Duration of hypotension before initiation of effective antimicrobial therapy is the critical determinant of survival in human septic shock. Crit Care Med 2006",
+     "url": "https://doi.org/10.1097/01.CCM.0000217961.75225.E9"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "SuDDICU: SuDDICU Investigators for the ANZICS CTG. Effect of Selective Decontamination of the Digestive Tract on Hospital Mortality in Ventilated Patients. JAMA 2022",
+     "url": "https://doi.org/10.1001/jama.2022.17927"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "Landmark Studies in Critical Care, Ch 31 (ADRENAL, pp 273-279) and Ch 47 (Kumar et al., pp 394-399)",
+     "url": null
+    },
+    {
+     "group": "Past College questions",
+     "label": "2025.1 Q21: Hypophosphataemia and hypocalcaemia (your mark 2.5)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2025-paper-1-saqs/question-211"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2016.2 Q2: Necrotising fasciitis (GAS), diagnosis and early management",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2016-paper-2-saqs/question-2"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2021.1 Q27: Necrotising fasciitis (GAS)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2021-paper-1-saqs/question-27"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2016.1 Q25: Necrotising fasciitis, management priorities in the first 24 hours",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2016-paper-1-saqs/question-25"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2009.1 Q25: Necrotising fasciitis, ESCAPPM and antibiotic pharmacokinetics",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2009-paper-1-saqs/question-251"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2019.2 Q25: Corticosteroids in septic shock",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2019-paper-2-saqs/question-25"
+    },
+    {
+     "group": "Further reading",
+     "label": "Stevens DL et al. Necrotizing Soft-Tissue Infections. N Engl J Med 2017",
+     "url": "https://doi.org/10.1056/NEJMra1600673"
+    },
+    {
+     "group": "Further reading",
+     "label": "Peetermans M et al. Necrotizing skin and soft-tissue infections in the intensive care unit. Clin Microbiol Infect 2020",
+     "url": "https://doi.org/10.1016/j.cmi.2019.06.031"
+    },
+    {
+     "group": "Further reading",
+     "label": "Irwin & Rippe 9th ed. Ch 86: Tetanus, pp 2933-2941",
+     "url": null
+    }
+   ],
+   "takeaways": [
+    "Hypophosphataemia fix (2025.1 Q21): a phosphate below 0.1 mmol/L causes myocardial and respiratory muscle failure; write corrected and ionised calcium, magnesium and phosphate as numbers before any prose.",
+    "Sepsis-3 septic shock: vasopressor needed for MAP 65 mmHg or more and lactate above 2 mmol/L despite adequate fluid; hospital mortality above 40%.",
+    "SSC 2026 (129 recommendations): antimicrobials immediately, ideally within 1 hour, in septic shock; prolonged beta-lactam infusion after a loading dose is now a strong recommendation; screen with NEWS/MEWS/SIRS, not qSOFA.",
+    "Beta-lactams are time-dependent (fT>MIC about 40% carbapenems, 50% penicillins, 60-70% cephalosporins; often 100% in ICU); augmented renal clearance means CrCl above 130 mL/min.",
+    "GAS necrotising fasciitis: benzylpenicillin plus clindamycin (toxin suppression, Eagle effect), urgent debridement with re-look within 24 h; LRINEC 6 or more raises suspicion, but a low score never excludes it.",
+    "ADRENAL (n=3800): hydrocortisone 200 mg/day did not change 90-day mortality (27.9 vs 28.8%), but shock resolved faster (median 3 vs 4 days).",
+    "Kumar 2006 (n=2154): each hour's delay to effective antimicrobials after hypotension was associated with a 7.6% fall in survival over the first 6 hours.",
+    "SuDDICU (n=5982): in-hospital mortality 27.0 vs 29.1%, OR 0.91 (0.82-1.02), not significant; SSC 2026 suggests SDD only in low-resistance ICUs."
+   ],
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Introduction"
+    },
+    {
+     "start": 56.64,
+     "title": "Last week"
+    },
+    {
+     "start": 182.84,
+     "title": "This week: Sepsis and infection"
+    },
+    {
+     "start": 1281.04,
+     "title": "Landmark trials"
+    },
+    {
+     "start": 1500.04,
+     "title": "Exam practice"
+    },
+    {
+     "start": 1880.76,
+     "title": "Syllabus round-up"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-11-28",
   "title": "Spiral review: AF in septic shock, ARDS with AKI, and the hidden acid-base disorder",
   "description": "Spiral review for respiratory week: new AF in a ventilated septic patient (2021.2 Q9), fluid responsiveness and RRT in ARDS with AKI with the FACTT trial (2020.2 Q17, 2015.2 Q21), and hidden HAGMA and acute-on-chronic respiratory acidosis (2013.1 Q3). Journal watch on the blinded FISSH trial of Ringer's lactate versus saline in septic shock, then a round-up from adult congenital heart disease to DKA.",
