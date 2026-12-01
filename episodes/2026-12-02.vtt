@@ -1,0 +1,1789 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.983
+<v Tutor>Welcome to Part Two Daily.
+
+2
+00:00:01.983 --> 00:00:06.940
+<v Tutor>It's Wednesday the second of December, week eight, and this is the deep dive.
+
+3
+00:00:06.940 --> 00:00:15.689
+<v Tutor>On Monday the primer covered sepsis, antimicrobials and necrotising soft tissue infection, with a full exam practice on necrotising fasciitis.
+
+4
+00:00:15.689 --> 00:00:19.013
+<v Tutor>So today we go somewhere the primer only touched.
+
+5
+00:00:19.013 --> 00:00:21.637
+<v Tutor>Multi-resistant organisms in the ICU.
+
+6
+00:00:21.637 --> 00:00:29.453
+<v Tutor>How resistance actually works, which bug carries which mechanism, what you give for each, and how a unit stops them spreading.
+
+7
+00:00:29.453 --> 00:00:33.827
+<v Tutor>It matters because the College asks it in three different costumes.
+
+8
+00:00:33.827 --> 00:00:35.343
+<v Tutor>Name that microbe.
+
+9
+00:00:35.343 --> 00:00:38.551
+<v Tutor>Outline the management of the patient with VRE.
+
+10
+00:00:38.551 --> 00:00:42.283
+<v Tutor>And your unit's MRSA rate has doubled, what will you do.
+
+11
+00:00:42.283 --> 00:00:43.566
+<v Tutor>Running order.
+
+12
+00:00:43.566 --> 00:00:50.157
+<v Tutor>A tutorial on resistance mechanisms and their treatment, with the story of the man who warned us in 1945.
+
+13
+00:00:50.157 --> 00:00:54.064
+<v Tutor>Then three landmark trials, PneumA, MERINO and REDUCE MRSA.
+
+14
+00:00:54.064 --> 00:00:57.914
+<v Tutor>Then an examiner and a candidate on the 2012 VRE question.
+
+15
+00:00:57.914 --> 00:00:59.080
+<v Tutor>Let's start.
+
+16
+00:01:00.480 --> 00:01:03.630
+<v Tutor>Here's a referral you will take some night this year.
+
+17
+00:01:03.630 --> 00:01:08.844
+<v Tutor>A sixty-year-old man, day nine in your unit after a laparotomy for a perforated diverticulum.
+
+18
+00:01:08.844 --> 00:01:10.135
+<v Tutor>He was improving.
+
+19
+00:01:10.135 --> 00:01:17.725
+<v Tutor>Tonight he's febrile again, his noradrenaline is back up to 0.2 micrograms per kilogram per minute, and the lab rings with a blood culture.
+
+20
+00:01:17.725 --> 00:01:22.578
+<v Tutor>Gram-negative bacilli, and the preliminary sensitivities say resistant to ceftriaxone.
+
+21
+00:01:22.578 --> 00:01:25.573
+<v Tutor>He's been on piperacillin-tazobactam for six days.
+
+22
+00:01:25.573 --> 00:01:30.168
+<v Tutor>What is this organism, why did it survive, and what do you give in the next hour?
+
+23
+00:01:30.168 --> 00:01:32.440
+<v Tutor>That's today's topic in one patient.
+
+24
+00:01:32.840 --> 00:01:35.123
+<v Tutor>First, how the College asks it.
+
+25
+00:01:35.123 --> 00:01:42.148
+<v Tutor>Four themes in this block overlap here, and together they're one of the most examined areas in the sepsis block.
+
+26
+00:01:42.148 --> 00:01:53.563
+<v Tutor>Name that microbe, where you're given a Gram stain, a culture and a sensitivity pattern and asked to identify the organism and treat it, has been examined six times between 2008 and 2022.
+
+27
+00:01:53.563 --> 00:01:57.954
+<v Tutor>The acronym organisms, ESCAPPM and HACEK, four times, last in 2014.
+
+28
+00:01:57.954 --> 00:02:02.696
+<v Tutor>Vancomycin-resistant enterococcus three times, in 2007 and twice in 2012.
+
+29
+00:02:02.696 --> 00:02:10.891
+<v Tutor>And strategies to prevent the transmission of multi-resistant organisms twice, in the 2011 first sitting and the 2020 first sitting.
+
+30
+00:02:10.891 --> 00:02:14.638
+<v Tutor>The 2011 version had a pass rate of twenty-five percent.
+
+31
+00:02:14.638 --> 00:02:23.360
+<v Tutor>The 2012 second sitting VRE question, which is our exam practice today, had a pass rate of forty-six percent, and the highest mark was seven.
+
+32
+00:02:23.360 --> 00:02:25.468
+<v Tutor>So these are not easy marks.
+
+33
+00:02:25.468 --> 00:02:32.200
+<v Tutor>They're lost on specifics: the wrong mechanism, the wrong drug, and generic infection control with no plan.
+
+34
+00:02:32.600 --> 00:02:36.618
+<v Tutor>The reading is Oh's Intensive Care Manual, ninth edition.
+
+35
+00:02:36.618 --> 00:02:49.167
+<v Tutor>Chapter eighteen, Healthcare-associated infection, pages 520 to 536, especially the sections on causative organisms, antimicrobial resistance and mechanisms, and infection prevention and control.
+
+36
+00:02:49.167 --> 00:02:55.658
+<v Tutor>And chapter twenty, Principles of antimicrobial use in the intensive care unit, pages 576 to 593.
+
+37
+00:02:55.658 --> 00:03:02.396
+<v Tutor>Oh's frames it as an interaction between three things: the patient, the organism and the environment.
+
+38
+00:03:02.396 --> 00:03:04.251
+<v Tutor>Hold on to that triad.
+
+39
+00:03:04.251 --> 00:03:08.640
+<v Tutor>It's also the best structure for a predisposing factors answer.
+
+40
+00:03:09.040 --> 00:03:11.464
+<v Tutor>Let's build the patient side first.
+
+41
+00:03:11.464 --> 00:03:14.509
+<v Tutor>Why do our patients carry resistant organisms?
+
+42
+00:03:14.509 --> 00:03:18.907
+<v Tutor>Prior antibiotic exposure is the dominant risk, and the class matters.
+
+43
+00:03:18.907 --> 00:03:24.883
+<v Tutor>Third-generation cephalosporins select for VRE and for extended-spectrum beta-lactamase producers.
+
+44
+00:03:24.883 --> 00:03:29.507
+<v Tutor>Carbapenems select for carbapenem-resistant Pseudomonas and Acinetobacter.
+
+45
+00:03:29.507 --> 00:03:31.480
+<v Tutor>Vancomycin selects for VRE.
+
+46
+00:03:31.480 --> 00:03:35.652
+<v Tutor>Then length of stay, particularly a long hospital stay before ICU.
+
+47
+00:03:35.652 --> 00:03:40.952
+<v Tutor>Invasive devices: central lines, urinary catheters, endotracheal tubes, enteral tubes.
+
+48
+00:03:40.952 --> 00:03:42.926
+<v Tutor>Renal failure and dialysis.
+
+49
+00:03:42.926 --> 00:03:47.323
+<v Tutor>Immunosuppression, including transplant and haematological malignancy.
+
+50
+00:03:47.323 --> 00:03:51.270
+<v Tutor>Transfer from another hospital or a residential care facility.
+
+51
+00:03:51.270 --> 00:04:01.588
+<v Tutor>And travel, particularly hospitalisation overseas in a high-prevalence region in the last twelve months, which is why many Australian units screen those patients on admission.
+
+52
+00:04:01.588 --> 00:04:12.752
+<v Tutor>The environment side: colonisation pressure, meaning the proportion of patients in the unit already carrying the organism, nurse staffing, hand hygiene compliance, and contaminated surfaces.
+
+53
+00:04:12.752 --> 00:04:16.360
+<v Tutor>VRE survives on bed rails and monitor buttons for weeks.
+
+54
+00:04:16.760 --> 00:04:18.849
+<v Tutor>Now the organism side.
+
+55
+00:04:18.849 --> 00:04:23.863
+<v Tutor>This is where the marks are, so we'll go mechanism by mechanism.
+
+56
+00:04:23.863 --> 00:04:36.677
+<v Tutor>The College likes the word ESKAPE: Enterococcus faecium, Staphylococcus aureus, Klebsiella pneumoniae, Acinetobacter baumannii, Pseudomonas aeruginosa and Enterobacter species.
+
+57
+00:04:36.677 --> 00:04:39.880
+<v Tutor>Organisms that escape our usual drugs.
+
+58
+00:04:40.280 --> 00:04:43.750
+<v Tutor>Start with methicillin-resistant Staphylococcus aureus.
+
+59
+00:04:43.750 --> 00:04:50.746
+<v Tutor>The mechanism is the mec A gene, carried on a mobile genetic element called the staphylococcal cassette chromosome mec.
+
+60
+00:04:50.746 --> 00:04:57.687
+<v Tutor>Mec A codes for an altered penicillin-binding protein, PBP 2a, which has low affinity for virtually every beta-lactam.
+
+61
+00:04:57.687 --> 00:05:03.691
+<v Tutor>So MRSA is resistant to flucloxacillin, to cephalosporins other than ceftaroline, and to carbapenems.
+
+62
+00:05:03.691 --> 00:05:06.280
+<v Tutor>It isn't an enzyme destroying the drug.
+
+63
+00:05:06.280 --> 00:05:07.988
+<v Tutor>The target has changed.
+
+64
+00:05:07.988 --> 00:05:10.908
+<v Tutor>Treatment of serious infection is vancomycin.
+
+65
+00:05:10.908 --> 00:05:20.107
+<v Tutor>Load with 25 to 35 milligrams per kilogram, because critically ill patients have a bigger volume of distribution and you need to reach target in the first day.
+
+66
+00:05:20.107 --> 00:05:35.641
+<v Tutor>Then dose to an area under the curve of 400 to 600 milligram hours per litre, which is the 2020 consensus guideline from the American infectious diseases and pharmacy societies, rather than chasing a trough of 15 to 20, which caused more kidney injury for no better outcome.
+
+67
+00:05:35.641 --> 00:05:43.298
+<v Tutor>Alternatives: linezolid, 600 milligrams twice daily, which is preferred by many for MRSA pneumonia because it penetrates lung well.
+
+68
+00:05:43.298 --> 00:05:47.760
+<v Tutor>And daptomycin for bacteraemia and endocarditis, but never for pneumonia.
+
+69
+00:05:48.160 --> 00:05:51.023
+<v Tutor>Here's the first question of the episode.
+
+70
+00:05:51.023 --> 00:05:54.121
+<v Tutor>Why is daptomycin useless for MRSA pneumonia?
+
+71
+00:05:54.121 --> 00:05:55.640
+<v Tutor>Pause, and answer.
+
+72
+00:06:01.040 --> 00:06:04.302
+<v Tutor>Because pulmonary surfactant binds and inactivates it.
+
+73
+00:06:04.302 --> 00:06:09.196
+<v Tutor>Daptomycin failed in the community-acquired pneumonia trials for exactly that reason.
+
+74
+00:06:09.196 --> 00:06:18.878
+<v Tutor>It's a classic one-line examiner probe, and a classic way to lose a mark in a name that microbe question when you prescribe it for a ventilated patient with MRSA in the sputum.
+
+75
+00:06:18.878 --> 00:06:21.088
+<v Tutor>One more MRSA point for Australia.
+
+76
+00:06:21.088 --> 00:06:29.349
+<v Tutor>Community-associated MRSA strains, often carrying the Panton-Valentine leukocidin toxin, cause necrotising pneumonia in young people after influenza.
+
+77
+00:06:29.349 --> 00:06:31.928
+<v Tutor>For those, add a toxin-suppressing agent.
+
+78
+00:06:31.928 --> 00:06:33.664
+<v Tutor>Clindamycin or linezolid.
+
+79
+00:06:33.664 --> 00:06:38.400
+<v Tutor>That links straight back to Monday's necrotising soft tissue infection discussion.
+
+80
+00:06:38.800 --> 00:06:41.545
+<v Tutor>Now, vancomycin-resistant enterococcus.
+
+81
+00:06:41.545 --> 00:06:49.197
+<v Tutor>The enterococci are gut commensals, mostly Enterococcus faecalis and Enterococcus faecium, and they're intrinsically tough.
+
+82
+00:06:49.197 --> 00:06:55.738
+<v Tutor>They're resistant to all cephalosporins, which is why a patient on ceftriaxone or cefepime selects them.
+
+83
+00:06:55.738 --> 00:07:01.170
+<v Tutor>Vancomycin normally binds the D-alanyl-D-alanine terminus of the cell wall precursor.
+
+84
+00:07:01.170 --> 00:07:08.004
+<v Tutor>Van genes rebuild that terminus as D-alanyl-D-lactate, and vancomycin binds about a thousand times less well.
+
+85
+00:07:08.004 --> 00:07:09.698
+<v Tutor>Two genotypes matter.
+
+86
+00:07:09.698 --> 00:07:14.195
+<v Tutor>Van A gives high-level resistance to both vancomycin and teicoplanin.
+
+87
+00:07:14.195 --> 00:07:22.138
+<v Tutor>Van B gives resistance to vancomycin but usually leaves teicoplanin active, because teicoplanin doesn't induce the van B operon.
+
+88
+00:07:22.138 --> 00:07:25.117
+<v Tutor>In Australia, van B historically dominated.
+
+89
+00:07:25.117 --> 00:07:33.995
+<v Tutor>That was the pattern in the Medical Journal of Australia editorial in 1999, five years after VRE was first detected here, in Melbourne, in 1994.
+
+90
+00:07:33.995 --> 00:07:36.799
+<v Tutor>Van A has become much more common since.
+
+91
+00:07:36.799 --> 00:07:41.880
+<v Tutor>And nearly all clinically significant VRE in our units is Enterococcus faecium.
+
+92
+00:07:42.280 --> 00:07:43.591
+<v Tutor>Second question.
+
+93
+00:07:43.591 --> 00:07:45.775
+<v Tutor>A patient has a VRE bacteraemia.
+
+94
+00:07:45.775 --> 00:07:47.632
+<v Tutor>The laboratory says van B.
+
+95
+00:07:47.632 --> 00:07:53.420
+<v Tutor>Name the drug that may still work that you'd lose with van A, and name two that work against both.
+
+96
+00:07:53.420 --> 00:07:54.840
+<v Tutor>Pause, and answer.
+
+97
+00:08:00.240 --> 00:08:04.438
+<v Tutor>Teicoplanin may still work against van B, and is lost with van A.
+
+98
+00:08:04.438 --> 00:08:07.141
+<v Tutor>Against both, linezolid and daptomycin.
+
+99
+00:08:07.141 --> 00:08:16.859
+<v Tutor>For enterococcal bacteraemia, daptomycin is given at high dose, 8 to 12 milligrams per kilogram daily, rather than the label dose, and watch the creatine kinase.
+
+100
+00:08:16.859 --> 00:08:22.092
+<v Tutor>Tigecycline is active but reaches low blood levels, so it's not a bacteraemia drug.
+
+101
+00:08:22.092 --> 00:08:27.556
+<v Tutor>Quinupristin-dalfopristin works against faecium but not faecalis, which is a nice trap.
+
+102
+00:08:27.556 --> 00:08:30.776
+<v Tutor>And remember the most important management step.
+
+103
+00:08:30.776 --> 00:08:34.169
+<v Tutor>Most VRE in the ICU is colonisation, not infection.
+
+104
+00:08:34.169 --> 00:08:37.677
+<v Tutor>A positive rectal swab is not a reason for linezolid.
+
+105
+00:08:37.677 --> 00:08:44.520
+<v Tutor>The College answer for 2012 put it simply: treat if infected rather than colonised, according to sensitivities.
+
+106
+00:08:44.920 --> 00:08:51.637
+<v Tutor>Now the Gram-negatives, which is where the hardest exam questions and the hardest bedside decisions sit.
+
+107
+00:08:51.637 --> 00:08:56.014
+<v Tutor>Every mechanism here is about beta-lactamases, plus a few others.
+
+108
+00:08:56.014 --> 00:09:04.590
+<v Tutor>The Ambler classification sorts the beta-lactamases into four classes, and it's worth knowing because it predicts which new drug works.
+
+109
+00:09:04.590 --> 00:09:11.487
+<v Tutor>Class A, the serine enzymes, which include the extended-spectrum beta-lactamases and the KPC carbapenemase.
+
+110
+00:09:11.487 --> 00:09:15.205
+<v Tutor>Class B, the metallo-beta-lactamases, which need zinc.
+
+111
+00:09:15.205 --> 00:09:16.704
+<v Tutor>NDM, VIM and IMP.
+
+112
+00:09:16.704 --> 00:09:18.743
+<v Tutor>Class C, the AmpC enzymes.
+
+113
+00:09:18.743 --> 00:09:24.680
+<v Tutor>Class D, the OXA enzymes, including OXA 48 in Enterobacterales and OXA 23 in Acinetobacter.
+
+114
+00:09:25.080 --> 00:09:27.668
+<v Tutor>Extended-spectrum beta-lactamases first.
+
+115
+00:09:27.668 --> 00:09:34.245
+<v Tutor>These are plasmid-encoded, which means they move between species, and the commonest worldwide is the CTX-M family.
+
+116
+00:09:34.245 --> 00:09:39.798
+<v Tutor>They hydrolyse penicillins, third-generation cephalosporins such as ceftriaxone, and aztreonam.
+
+117
+00:09:39.798 --> 00:09:44.381
+<v Tutor>They are inhibited, at least in the test tube, by clavulanate and tazobactam.
+
+118
+00:09:44.381 --> 00:09:48.101
+<v Tutor>They're found classically in Escherichia coli and Klebsiella.
+
+119
+00:09:48.101 --> 00:09:51.875
+<v Tutor>The drug of choice for serious ESBL infection is a carbapenem.
+
+120
+00:09:51.875 --> 00:09:52.845
+<v Tutor>Meropenem.
+
+121
+00:09:52.845 --> 00:09:58.560
+<v Tutor>And the reason we're so firm about that is the MERINO trial, which we'll come to in a few minutes.
+
+122
+00:09:58.960 --> 00:10:00.065
+<v Tutor>Then AmpC.
+
+123
+00:10:00.065 --> 00:10:06.203
+<v Tutor>This is the ESCAPPM story the primer mentioned, and here's the mechanism behind the acronym.
+
+124
+00:10:06.203 --> 00:10:14.919
+<v Tutor>ESCAPPM stands for Enterobacter, Serratia, Citrobacter freundii, Aeromonas, Proteus vulgaris and Providencia, and Morganella morganii.
+
+125
+00:10:14.919 --> 00:10:19.830
+<v Tutor>These organisms carry a chromosomal AmpC gene that's normally repressed.
+
+126
+00:10:19.830 --> 00:10:29.590
+<v Tutor>Expose them to a third-generation cephalosporin and you select for mutants that have lost the repressor, so AmpC is produced constantly, at high level.
+
+127
+00:10:29.590 --> 00:10:31.738
+<v Tutor>That's called derepression.
+
+128
+00:10:31.738 --> 00:10:38.859
+<v Tutor>The organism looks sensitive to ceftriaxone on day one, and on day five it's resistant, in the same patient.
+
+129
+00:10:38.859 --> 00:10:48.373
+<v Tutor>AmpC enzymes aren't inhibited by clavulanate or by tazobactam reliably, so piperacillin-tazobactam is also unreliable against a derepressed strain.
+
+130
+00:10:48.373 --> 00:10:52.240
+<v Tutor>Cefepime is stable to AmpC, and so are the carbapenems.
+
+131
+00:10:52.640 --> 00:10:56.300
+<v Tutor>Third question, and it's our patient from the start.
+
+132
+00:10:56.300 --> 00:11:03.802
+<v Tutor>Gram-negative bacilli, now ceftriaxone-resistant, on day six of piperacillin-tazobactam, after a bowel perforation.
+
+133
+00:11:03.802 --> 00:11:08.254
+<v Tutor>Name the two mechanisms most likely, and your antibiotic tonight.
+
+134
+00:11:08.254 --> 00:11:09.840
+<v Tutor>Pause, and answer.
+
+135
+00:11:15.240 --> 00:11:17.198
+<v Tutor>Either an ESBL-producing E.
+
+136
+00:11:17.198 --> 00:11:21.954
+<v Tutor>coli or Klebsiella, or a derepressed AmpC producer, most likely Enterobacter.
+
+137
+00:11:21.954 --> 00:11:25.087
+<v Tutor>Both explain failure on piperacillin-tazobactam.
+
+138
+00:11:25.087 --> 00:11:30.178
+<v Tutor>Tonight, meropenem, with a loading dose and extended infusions, and source control.
+
+139
+00:11:30.178 --> 00:11:39.130
+<v Tutor>Get a CT of the abdomen, because a collection is the commonest reason for treatment failure after a perforation, and no drug fixes an undrained abscess.
+
+140
+00:11:39.130 --> 00:11:45.285
+<v Tutor>That's the causes of antibiotic treatment failure question, examined in 2010 and 2014, in one patient.
+
+141
+00:11:45.285 --> 00:11:48.530
+<v Tutor>Wrong bug, wrong drug, wrong dose, or wrong place.
+
+142
+00:11:48.530 --> 00:11:50.320
+<v Tutor>The place is the source.
+
+143
+00:11:50.720 --> 00:11:52.524
+<v Tutor>Now carbapenemases.
+
+144
+00:11:52.524 --> 00:12:06.155
+<v Tutor>Enterobacterales that destroy carbapenems are called carbapenemase-producing Enterobacterales, and they're the organisms every infection control unit in Australia treats as a notifiable emergency.
+
+145
+00:12:06.155 --> 00:12:08.961
+<v Tutor>The enzyme class decides the drug.
+
+146
+00:12:08.961 --> 00:12:15.175
+<v Tutor>KPC, a class A enzyme, and OXA 48, a class D enzyme, are both inhibited by avibactam.
+
+147
+00:12:15.175 --> 00:12:18.382
+<v Tutor>So ceftazidime-avibactam works for both.
+
+148
+00:12:18.382 --> 00:12:21.322
+<v Tutor>Meropenem-vaborbactam works for KPC.
+
+149
+00:12:21.322 --> 00:12:27.937
+<v Tutor>The metallo-beta-lactamases, NDM, VIM and IMP, need zinc, and avibactam doesn't touch them.
+
+150
+00:12:27.937 --> 00:12:40.966
+<v Tutor>For those, the options are cefiderocol, a siderophore cephalosporin that enters the bacterium through its iron-uptake channels, or the combination of aztreonam with ceftazidime-avibactam.
+
+151
+00:12:40.966 --> 00:12:50.320
+<v Tutor>Aztreonam is stable to metallo-beta-lactamases, and the avibactam protects it from the ESBLs and AmpC that usually travel alongside.
+
+152
+00:12:50.720 --> 00:12:53.388
+<v Tutor>That maps onto the governing guideline.
+
+153
+00:12:53.388 --> 00:13:09.110
+<v Tutor>The European Society of Clinical Microbiology and Infectious Diseases guideline for infections caused by multidrug-resistant Gram-negative bacilli, published in Clinical Microbiology and Infection in 2022 and endorsed by the European Society of Intensive Care Medicine.
+
+154
+00:13:09.110 --> 00:13:11.948
+<v Tutor>Its key recommendations are worth quoting.
+
+155
+00:13:11.948 --> 00:13:22.732
+<v Tutor>For bloodstream infection or severe infection with third-generation cephalosporin-resistant Enterobacterales, a carbapenem, imipenem or meropenem, is recommended as targeted therapy.
+
+156
+00:13:22.732 --> 00:13:24.946
+<v Tutor>That's a strong recommendation.
+
+157
+00:13:24.946 --> 00:13:28.295
+<v Tutor>Ertapenem is acceptable if there's no septic shock.
+
+158
+00:13:28.295 --> 00:13:37.490
+<v Tutor>For low-risk, non-severe infections, carbapenem-sparing options such as piperacillin-tazobactam, amoxicillin-clavulanate or a quinolone can be considered.
+
+159
+00:13:37.490 --> 00:13:43.506
+<v Tutor>The new beta-lactam inhibitor combinations should be reserved for extensively resistant organisms.
+
+160
+00:13:43.506 --> 00:13:51.055
+<v Tutor>For severe carbapenem-resistant Enterobacterales, meropenem-vaborbactam or ceftazidime-avibactam if active in the laboratory.
+
+161
+00:13:51.055 --> 00:13:55.710
+<v Tutor>For metallo-beta-lactamase producers, cefiderocol is a conditional option.
+
+162
+00:13:55.710 --> 00:14:00.080
+<v Tutor>For difficult-to-treat Pseudomonas, ceftolozane-tazobactam if active.
+
+163
+00:14:00.260 --> 00:14:07.220
+<v Tutor>And polymyxin combinations with meropenem or rifampicin for carbapenem-resistant Acinetobacter are not recommended.
+
+164
+00:14:07.620 --> 00:14:10.041
+<v Tutor>A word on the two non-fermenters.
+
+165
+00:14:10.041 --> 00:14:14.411
+<v Tutor>Pseudomonas aeruginosa resists through several mechanisms at once.
+
+166
+00:14:14.411 --> 00:14:18.250
+<v Tutor>Loss of the OprD porin, which carbapenems need to get in.
+
+167
+00:14:18.250 --> 00:14:24.746
+<v Tutor>That's why a Pseudomonas can be resistant to meropenem and still sensitive to piperacillin-tazobactam.
+
+168
+00:14:24.746 --> 00:14:25.986
+<v Tutor>Efflux pumps.
+
+169
+00:14:25.986 --> 00:14:28.171
+<v Tutor>Derepressed chromosomal AmpC.
+
+170
+00:14:28.171 --> 00:14:31.065
+<v Tutor>And, less often, acquired carbapenemases.
+
+171
+00:14:31.065 --> 00:14:34.667
+<v Tutor>Acinetobacter baumannii is the survivor of the group.
+
+172
+00:14:34.667 --> 00:14:44.706
+<v Tutor>It lives on dry surfaces for months, carries OXA 23, and in many parts of the world is now resistant to almost everything except colistin and sometimes sulbactam.
+
+173
+00:14:44.706 --> 00:14:55.395
+<v Tutor>When the College gives you a Gram-negative coccobacillus from a ventilated patient with a sensitivity report that's resistant to everything but colistin, it's Acinetobacter.
+
+174
+00:14:55.395 --> 00:14:58.820
+<v Tutor>Name it, give the drug, and say infection control.
+
+175
+00:14:59.220 --> 00:15:00.962
+<v Tutor>Now the story behind it.
+
+176
+00:15:00.962 --> 00:15:07.004
+<v Tutor>On the eleventh of December 1945, in Stockholm, Alexander Fleming gave his Nobel lecture on penicillin.
+
+177
+00:15:07.004 --> 00:15:11.086
+<v Tutor>Near the end, he said something that every intensivist should know.
+
+178
+00:15:11.086 --> 00:15:14.407
+<v Tutor>He warned that there may be a danger in under-dosage.
+
+179
+00:15:14.407 --> 00:15:22.898
+<v Tutor>He imagined a Mr X with a sore throat, who buys some penicillin and takes not enough to kill the streptococci, but enough to educate them to resist.
+
+180
+00:15:22.898 --> 00:15:24.803
+<v Tutor>Mr X then infects his wife.
+
+181
+00:15:24.803 --> 00:15:32.315
+<v Tutor>She gets pneumonia, she's treated with penicillin, and because the organisms are now resistant, the treatment fails, and she dies.
+
+182
+00:15:32.315 --> 00:15:38.248
+<v Tutor>Fleming's conclusion was that Mr X, by his careless treatment, was morally responsible for her death.
+
+183
+00:15:38.248 --> 00:15:44.780
+<v Tutor>That's the first antimicrobial stewardship lecture, and it was given before most of the world had seen the drug.
+
+184
+00:15:45.180 --> 00:15:47.336
+<v Tutor>The biology had already started.
+
+185
+00:15:47.336 --> 00:15:54.938
+<v Tutor>Abraham and Chain at Oxford had described a bacterial enzyme that destroyed penicillin in 1940, before the first patient was treated.
+
+186
+00:15:54.938 --> 00:16:02.000
+<v Tutor>Methicillin was introduced in the United Kingdom in 1959, as a penicillin that staphylococcal penicillinase couldn't touch.
+
+187
+00:16:02.000 --> 00:16:11.974
+<v Tutor>Within about a year, a screen of more than five thousand staphylococcal strains found three that resisted it, reported by Patricia Jevons in the British Medical Journal in 1961.
+
+188
+00:16:11.974 --> 00:16:14.400
+<v Tutor>That's the first description of MRSA.
+
+189
+00:16:14.400 --> 00:16:15.964
+<v Tutor>And here's the twist.
+
+190
+00:16:15.964 --> 00:16:20.654
+<v Tutor>In 2017, a genomic study in Genome Biology dated the ancestor of those strains.
+
+191
+00:16:20.654 --> 00:16:26.045
+<v Tutor>MRSA had emerged in the mid-1940s, around fourteen years before methicillin was used at all.
+
+192
+00:16:26.045 --> 00:16:30.574
+<v Tutor>It was selected not by methicillin, but by the widespread use of penicillin.
+
+193
+00:16:30.574 --> 00:16:33.700
+<v Tutor>The resistance was already sitting there, waiting.
+
+194
+00:16:33.700 --> 00:16:36.234
+<v Tutor>The exam point is the one Fleming made.
+
+195
+00:16:36.234 --> 00:16:38.553
+<v Tutor>Resistance is selected by exposure.
+
+196
+00:16:38.553 --> 00:16:44.051
+<v Tutor>Underdosing, prolonged courses, and broad-spectrum drugs you didn't need all do the selecting.
+
+197
+00:16:44.051 --> 00:16:51.060
+<v Tutor>That's why the stewardship answer earns marks, and why the next trial we'll discuss was about stopping antibiotics sooner.
+
+198
+00:16:51.460 --> 00:16:58.341
+<v Tutor>Now the environment side, and the question that asks what you'd do when your unit's MRSA rate exceeds the national benchmark.
+
+199
+00:16:58.341 --> 00:17:15.104
+<v Tutor>The governing document in Australia is the National Health and Medical Research Council's Australian Guidelines for the Prevention and Control of Infection in Healthcare, 2019 edition, plus the Australian Commission on Safety and Quality in Health Care's recommendations for carbapenemase-producing Enterobacterales.
+
+200
+00:17:15.104 --> 00:17:17.587
+<v Tutor>The interventions fall into a hierarchy.
+
+201
+00:17:17.587 --> 00:17:32.540
+<v Tutor>Standard precautions for every patient, with hand hygiene at the centre: the World Health Organization's five moments, before touching a patient, before a clean or aseptic procedure, after body fluid exposure risk, after touching a patient, and after touching patient surroundings.
+
+202
+00:17:32.540 --> 00:17:35.799
+<v Tutor>Then transmission-based precautions for known carriers.
+
+203
+00:17:35.799 --> 00:17:40.197
+<v Tutor>Contact precautions, meaning a single room or a cohort, and gowns and gloves.
+
+204
+00:17:40.197 --> 00:17:49.820
+<v Tutor>Then active surveillance: screening on admission and weekly for high-risk groups, with rectal swabs for VRE and carbapenemase producers, and nose, groin and wound swabs for MRSA.
+
+205
+00:17:50.000 --> 00:17:57.669
+<v Tutor>Then environmental cleaning, with chlorine-based agents for VRE and Clostridioides difficile, and attention to shared equipment.
+
+206
+00:17:57.669 --> 00:18:01.108
+<v Tutor>Then decolonisation, which we'll meet in REDUCE MRSA.
+
+207
+00:18:01.108 --> 00:18:03.307
+<v Tutor>Then antimicrobial stewardship.
+
+208
+00:18:03.307 --> 00:18:07.480
+<v Tutor>And underneath all of it, staffing, education, audit and feedback.
+
+209
+00:18:07.880 --> 00:18:10.017
+<v Tutor>Two pieces of evidence to name.
+
+210
+00:18:10.017 --> 00:18:17.689
+<v Tutor>The first is the Keystone project in Michigan, published by Pronovost and colleagues in the New England Journal of Medicine in 2006.
+
+211
+00:18:17.689 --> 00:18:33.855
+<v Tutor>A simple central line bundle and a checklist, hand hygiene, full barrier precautions, chlorhexidine skin preparation, avoiding the femoral site, and removing unnecessary lines, produced a large and sustained fall in catheter-related bloodstream infection across more than a hundred ICUs.
+
+212
+00:18:33.855 --> 00:18:41.746
+<v Tutor>The message for the exam is that the bundle worked because of culture, measurement and feedback, not because any single element was new.
+
+213
+00:18:41.746 --> 00:18:43.884
+<v Tutor>The second is a cautionary one.
+
+214
+00:18:43.884 --> 00:18:54.131
+<v Tutor>The BUGG trial, in twenty American ICUs in 2013, asked whether universal gowns and gloves for every patient, carrier or not, would reduce the combined acquisition of MRSA and VRE.
+
+215
+00:18:54.131 --> 00:18:55.118
+<v Tutor>It didn't.
+
+216
+00:18:55.118 --> 00:19:02.680
+<v Tutor>So when you write contact precautions, write them as targeted at carriers, alongside surveillance, rather than as a universal fix.
+
+217
+00:19:03.080 --> 00:19:04.298
+<v Tutor>Fourth question.
+
+218
+00:19:04.298 --> 00:19:12.467
+<v Tutor>The 2020 first sitting gave you an audit showing your MRSA infection rate exceeded national benchmarks, and asked you to outline the steps to improve it.
+
+219
+00:19:12.467 --> 00:19:18.657
+<v Tutor>The examiners said higher marks went to a structured approach in three stages, and one intervention had to appear.
+
+220
+00:19:18.657 --> 00:19:22.361
+<v Tutor>What are the three stages, and which intervention was compulsory?
+
+221
+00:19:22.361 --> 00:19:23.680
+<v Tutor>Pause, and answer.
+
+222
+00:19:29.080 --> 00:19:35.698
+<v Tutor>The three stages were identify the problem, institute change measures, and measure the effect of the change.
+
+223
+00:19:35.698 --> 00:19:38.722
+<v Tutor>The compulsory intervention was hand washing.
+
+224
+00:19:38.722 --> 00:19:45.112
+<v Tutor>And the examiners added that generic answers without reference to the specific issue were marked poorly.
+
+225
+00:19:45.112 --> 00:19:47.565
+<v Tutor>In practice: verify the data first.
+
+226
+00:19:47.565 --> 00:19:54.412
+<v Tutor>Is it a true rise per thousand patient days, or more admissions, a different case mix, or a change in screening?
+
+227
+00:19:54.412 --> 00:19:57.892
+<v Tutor>Is it one strain, suggesting an outbreak, or several?
+
+228
+00:19:57.892 --> 00:20:00.802
+<v Tutor>Involve infection control and microbiology.
+
+229
+00:20:00.802 --> 00:20:04.967
+<v Tutor>Then act on hand hygiene, cleaning, isolation and decolonisation.
+
+230
+00:20:04.967 --> 00:20:07.021
+<v Tutor>Then re-audit and feed back.
+
+231
+00:20:07.021 --> 00:20:20.257
+<v Tutor>The 2011 version, where the general manager asks you to review your policy after a two hundred percent rise, had a pass rate of twenty-five percent, and the College answer was written almost entirely as a governance process.
+
+232
+00:20:20.257 --> 00:20:31.040
+<v Tutor>Verify, review the existing policy, get expert help, form a team, review the evidence and your peers, write a report with recommendations, discuss it with your staff, and submit it.
+
+233
+00:20:31.440 --> 00:20:36.053
+<v Tutor>Where candidates lose marks across these questions, and it's consistent.
+
+234
+00:20:36.053 --> 00:20:38.418
+<v Tutor>First, mechanisms stated vaguely.
+
+235
+00:20:38.418 --> 00:20:47.645
+<v Tutor>Writing beta-lactamase instead of AmpC derepression, or writing vancomycin resistance without naming van A or van B and what that means for teicoplanin.
+
+236
+00:20:47.645 --> 00:20:49.086
+<v Tutor>Second, no doses.
+
+237
+00:20:49.086 --> 00:20:56.583
+<v Tutor>A name that microbe answer that says meropenem without a loading dose or an infusion strategy reads as a registrar answer.
+
+238
+00:20:56.583 --> 00:21:00.331
+<v Tutor>Third, no distinction between colonisation and infection.
+
+239
+00:21:00.331 --> 00:21:04.426
+<v Tutor>Fourth, infection control as a list of words with no structure.
+
+240
+00:21:04.426 --> 00:21:07.944
+<v Tutor>And fifth, forgetting source control and the patient.
+
+241
+00:21:07.944 --> 00:21:11.000
+<v Tutor>The organism is only one corner of the triad.
+
+242
+00:21:11.400 --> 00:21:13.396
+<v Tutor>Three numbers to remember.
+
+243
+00:21:13.396 --> 00:21:20.910
+<v Tutor>A vancomycin area under the curve of 400 to 600 milligram hours per litre, after a 25 to 35 milligram per kilogram load.
+
+244
+00:21:20.910 --> 00:21:27.073
+<v Tutor>Daptomycin 8 to 12 milligrams per kilogram for enterococcal bacteraemia, and never for pneumonia.
+
+245
+00:21:27.073 --> 00:21:29.480
+<v Tutor>And five moments of hand hygiene.
+
+246
+00:21:30.880 --> 00:21:36.797
+<v Tutor>Imagine you're asked, at the end of a viva-style SAQ, to justify your antibiotic choice in one sentence.
+
+247
+00:21:36.797 --> 00:21:40.336
+<v Tutor>The examiners want a trial name, a population and a number.
+
+248
+00:21:40.336 --> 00:21:43.506
+<v Tutor>Vague phrases like 'evidence suggests' earn nothing.
+
+249
+00:21:43.506 --> 00:21:51.218
+<v Tutor>So for each trial today, you'll get the design, the result with numbers, the main criticism, and one sentence you could write in the exam.
+
+250
+00:21:51.218 --> 00:21:56.078
+<v Tutor>Three trials today, and each answers a different question an examiner could ask you.
+
+251
+00:21:56.078 --> 00:21:57.769
+<v Tutor>How long should I treat?
+
+252
+00:21:57.769 --> 00:21:59.512
+<v Tutor>What should I treat with?
+
+253
+00:21:59.512 --> 00:22:01.572
+<v Tutor>And how do I stop it spreading?
+
+254
+00:22:01.572 --> 00:22:02.840
+<v Tutor>First, how long.
+
+255
+00:22:03.240 --> 00:22:06.289
+<v Tutor>PneumA, Chastre and colleagues, JAMA, 2003.
+
+256
+00:22:06.289 --> 00:22:10.355
+<v Tutor>It's chapter forty-six of Landmark Studies in Critical Care.
+
+257
+00:22:10.355 --> 00:22:24.167
+<v Tutor>Four hundred and one patients with microbiologically proven ventilator-associated pneumonia in fifty-one French ICUs, all on appropriate initial empiric therapy, were randomised to eight days or fifteen days of antibiotics.
+
+258
+00:22:24.167 --> 00:22:26.619
+<v Tutor>It was double-blind to day eight.
+
+259
+00:22:26.619 --> 00:22:32.120
+<v Tutor>Mortality at 28 days was 18.8 percent with eight days and 17.2 percent with fifteen.
+
+260
+00:22:32.120 --> 00:22:36.126
+<v Tutor>Recurrent pulmonary infection was 28.9 versus 26.0 percent.
+
+261
+00:22:36.126 --> 00:22:38.757
+<v Tutor>Eight days was non-inferior on both.
+
+262
+00:22:38.757 --> 00:22:43.720
+<v Tutor>Patients in the short arm had more antibiotic-free days, about 13 versus 9.
+
+263
+00:22:43.720 --> 00:22:50.656
+<v Tutor>The important harm signal was in the subgroup with non-fermenting Gram-negative bacilli, mainly Pseudomonas.
+
+264
+00:22:50.656 --> 00:22:55.738
+<v Tutor>Recurrence was 40.6 percent with eight days versus 25.4 percent with fifteen.
+
+265
+00:22:55.738 --> 00:23:09.670
+<v Tutor>The main criticisms: non-inferiority margins that some thought generous, a population confirmed by quantitative bronchoscopic cultures, which most units don't do, and a subgroup result that the trial wasn't powered to settle.
+
+266
+00:23:09.670 --> 00:23:18.280
+<v Tutor>What it changed: it's the basis for seven to eight days of therapy for most ventilator-associated pneumonia in international guidelines.
+
+267
+00:23:18.460 --> 00:23:30.580
+<v Tutor>How to quote it in an SAQ: PneumA showed eight days was non-inferior to fifteen for ventilator-associated pneumonia, with more antibiotic-free days, although recurrence was higher with non-fermenting Gram-negatives.
+
+268
+00:23:30.980 --> 00:23:33.029
+<v Tutor>Second, what to treat with.
+
+269
+00:23:33.029 --> 00:23:35.956
+<v Tutor>MERINO, Harris and colleagues, JAMA, 2018.
+
+270
+00:23:35.956 --> 00:23:43.800
+<v Tutor>This was an Australian-led international trial, which makes it exactly the sort of trial an Australian examiner likes to hear.
+
+271
+00:23:43.800 --> 00:23:46.669
+<v Tutor>Adults with bloodstream infection from E.
+
+272
+00:23:46.669 --> 00:24:00.660
+<v Tutor>coli or Klebsiella that was not susceptible to ceftriaxone, so mostly ESBL producers, were randomised to definitive therapy with piperacillin-tazobactam 4.5 grams six-hourly or meropenem 1 gram eight-hourly, for at least four days.
+
+273
+00:24:00.660 --> 00:24:04.875
+<v Tutor>The question was non-inferiority: could we spare the carbapenem?
+
+274
+00:24:04.875 --> 00:24:06.397
+<v Tutor>The answer was no.
+
+275
+00:24:06.397 --> 00:24:14.182
+<v Tutor>Thirty-day mortality was 23 of 187, 12.3 percent, with piperacillin-tazobactam, versus 7 of 191, 3.7 percent, with meropenem.
+
+276
+00:24:14.182 --> 00:24:16.582
+<v Tutor>A risk difference of 8.6 percent.
+
+277
+00:24:16.582 --> 00:24:22.378
+<v Tutor>Non-inferiority wasn't shown, and the data safety monitoring board stopped enrolment early.
+
+278
+00:24:22.378 --> 00:24:24.251
+<v Tutor>The criticisms are real.
+
+279
+00:24:24.251 --> 00:24:27.354
+<v Tutor>The population was mostly not critically ill.
+
+280
+00:24:27.354 --> 00:24:33.559
+<v Tutor>Many deaths in the piperacillin-tazobactam arm were from underlying disease rather than infection.
+
+281
+00:24:33.559 --> 00:24:42.340
+<v Tutor>And a later reanalysis showed that a proportion of the isolates were actually non-susceptible to piperacillin-tazobactam on reference testing.
+
+282
+00:24:42.520 --> 00:24:50.016
+<v Tutor>Excluding those, mortality was 9.7 versus 4 percent, and the difference was no longer statistically significant.
+
+283
+00:24:50.016 --> 00:24:58.575
+<v Tutor>But nobody has shown piperacillin-tazobactam is safe here, and the ESCMID guideline recommends a carbapenem for severe infection.
+
+284
+00:24:58.575 --> 00:25:04.134
+<v Tutor>What it changed: meropenem is the default for ESBL bacteraemia in a sick patient.
+
+285
+00:25:04.134 --> 00:25:12.818
+<v Tutor>How to quote it: MERINO showed higher thirty-day mortality with piperacillin-tazobactam than meropenem for ceftriaxone-resistant E.
+
+286
+00:25:12.818 --> 00:25:18.440
+<v Tutor>coli and Klebsiella bacteraemia, 12.3 versus 3.7 percent, so I'd use a carbapenem.
+
+287
+00:25:18.840 --> 00:25:21.351
+<v Tutor>Fifth question, before the third trial.
+
+288
+00:25:21.351 --> 00:25:25.091
+<v Tutor>Name the two components of universal decolonisation in an ICU.
+
+289
+00:25:25.091 --> 00:25:26.480
+<v Tutor>Pause, and answer.
+
+290
+00:25:31.880 --> 00:25:39.184
+<v Tutor>Intranasal mupirocin, twice daily for five days, and daily chlorhexidine bathing for the whole ICU stay.
+
+291
+00:25:39.184 --> 00:25:42.771
+<v Tutor>And that's the third trial, how to stop spread.
+
+292
+00:25:42.771 --> 00:25:48.053
+<v Tutor>REDUCE MRSA, Huang and colleagues, New England Journal of Medicine, 2013.
+
+293
+00:25:48.053 --> 00:25:56.336
+<v Tutor>A cluster randomised trial in 43 American hospitals and 74 adult ICUs, with 74,256 patients in the intervention period.
+
+294
+00:25:56.336 --> 00:25:57.966
+<v Tutor>Three strategies.
+
+295
+00:25:57.966 --> 00:26:01.096
+<v Tutor>Group one, MRSA screening and isolation.
+
+296
+00:26:01.096 --> 00:26:07.487
+<v Tutor>Group two, targeted decolonisation: screening, isolation, and decolonising known carriers.
+
+297
+00:26:07.487 --> 00:26:13.422
+<v Tutor>Group three, universal decolonisation: no screening, and every patient decolonised.
+
+298
+00:26:13.422 --> 00:26:17.074
+<v Tutor>Universal decolonisation was the most effective.
+
+299
+00:26:17.074 --> 00:26:26.335
+<v Tutor>MRSA clinical isolates fell with a hazard ratio of 0.63, and bloodstream infection from any pathogen fell with a hazard ratio of 0.56.
+
+300
+00:26:26.335 --> 00:26:31.552
+<v Tutor>Adverse effects were rare and mild, all skin reactions to chlorhexidine.
+
+301
+00:26:31.552 --> 00:26:45.117
+<v Tutor>The criticisms: it was American, in units with high MRSA rates, open label by design, and widespread mupirocin raises the concern of mupirocin resistance, which has been seen when it's used routinely.
+
+302
+00:26:45.117 --> 00:26:49.160
+<v Tutor>It also didn't measure mortality as a primary outcome.
+
+303
+00:26:49.340 --> 00:26:58.136
+<v Tutor>What it changed: many units now use daily chlorhexidine bathing for all ICU patients, and some add universal nasal decolonisation.
+
+304
+00:26:58.136 --> 00:27:14.580
+<v Tutor>How to quote it: REDUCE MRSA showed universal decolonisation with mupirocin and chlorhexidine reduced MRSA clinical isolates and all-cause bloodstream infection more than screening and isolation, with a hazard ratio of 0.56 for bloodstream infection.
+
+305
+00:27:14.980 --> 00:27:19.732
+<v Tutor>Put the three trials side by side and you have a stewardship answer in three sentences.
+
+306
+00:27:19.732 --> 00:27:22.884
+<v Tutor>Treat for the shortest effective time, which is PneumA.
+
+307
+00:27:22.884 --> 00:27:27.537
+<v Tutor>Treat severe infection with the drug that works, even if it's broad, which is MERINO.
+
+308
+00:27:27.537 --> 00:27:31.639
+<v Tutor>And prevent the next infection rather than treat it, which is REDUCE MRSA.
+
+309
+00:27:31.639 --> 00:27:36.691
+<v Tutor>That's also a neat structure for a critically evaluate question on antimicrobial stewardship.
+
+310
+00:27:36.691 --> 00:27:39.443
+<v Tutor>Stewardship isn't just using fewer antibiotics.
+
+311
+00:27:39.443 --> 00:27:47.597
+<v Tutor>It's the right drug, at the right dose, for the right duration, with de-escalation when the cultures come back, and with infection prevention alongside it.
+
+312
+00:27:47.597 --> 00:27:53.500
+<v Tutor>An examiner reading that structure sees a consultant thinking about the patient and the unit at the same time.
+
+313
+00:27:54.900 --> 00:27:56.913
+<v Tutor>Now an examiner and a candidate.
+
+314
+00:27:56.913 --> 00:28:01.139
+<v Tutor>This is a real College question, from the 2012 second sitting, question two.
+
+315
+00:28:01.139 --> 00:28:03.555
+<v Tutor>It had a pass rate of forty-six percent.
+
+316
+00:28:03.555 --> 00:28:09.140
+<v Tutor>Listen to the structure the candidate uses, and see whether you spot the gaps before the examiner does.
+
+317
+00:28:10.040 --> 00:28:12.525
+<v Examiner>Here's the question, read as written.
+
+318
+00:28:12.525 --> 00:28:20.478
+<v Examiner>Outline the predisposing factors, consequences and management of the critically ill patient with Vancomycin Resistant Enterococcus, VRE.
+
+319
+00:28:20.478 --> 00:28:22.080
+<v Examiner>You have ten minutes.
+
+320
+00:28:22.580 --> 00:28:23.580
+<v Candidate>Thank you.
+
+321
+00:28:23.580 --> 00:28:31.025
+<v Candidate>I'd structure this in three parts as the question asks, and I'd set it out as a table with three columns if I were writing it.
+
+322
+00:28:31.025 --> 00:28:34.247
+<v Candidate>Predisposing factors, consequences and management.
+
+323
+00:28:34.247 --> 00:28:39.358
+<v Candidate>First, predisposing factors, which I'd group as patient, treatment and unit factors.
+
+324
+00:28:39.358 --> 00:28:49.192
+<v Candidate>Patient factors: severity of illness, renal failure and dialysis, immunosuppression including haematological malignancy and transplantation, and prolonged hospital stay.
+
+325
+00:28:49.192 --> 00:29:00.359
+<v Candidate>Treatment factors: prior antibiotics, especially vancomycin and third-generation cephalosporins, and also anti-anaerobic agents, because they disrupt the gut flora and let enterococci overgrow.
+
+326
+00:29:00.359 --> 00:29:05.248
+<v Candidate>Invasive devices, central lines and urinary catheters, and enteral tube feeding.
+
+327
+00:29:05.248 --> 00:29:17.860
+<v Candidate>Unit factors: high colonisation pressure, meaning many VRE carriers in the unit, low nurse-to-patient ratios, poor hand hygiene compliance and contaminated surfaces, and transfer from another facility or long-term care.
+
+328
+00:29:18.260 --> 00:29:19.822
+<v Candidate>Second, consequences.
+
+329
+00:29:19.822 --> 00:29:24.724
+<v Candidate>For the patient, most VRE is colonisation of the gut, which doesn't need treatment.
+
+330
+00:29:24.724 --> 00:29:32.858
+<v Candidate>But it can cause infection: urinary tract infection, line-related bacteraemia, intra-abdominal infection and wound infection, and endocarditis.
+
+331
+00:29:32.858 --> 00:29:38.621
+<v Candidate>VRE bacteraemia is associated with higher mortality, though much of that is the underlying illness.
+
+332
+00:29:38.621 --> 00:29:41.476
+<v Candidate>Treatment options are limited and more toxic.
+
+333
+00:29:41.476 --> 00:29:50.041
+<v Candidate>For the unit, it means isolation, which reduces the time staff spend with the patient, and is associated with more adverse events and patient distress.
+
+334
+00:29:50.041 --> 00:29:52.465
+<v Candidate>It increases cost and length of stay.
+
+335
+00:29:52.465 --> 00:29:56.020
+<v Candidate>And it can delay transfer out to wards and rehabilitation.
+
+336
+00:29:56.420 --> 00:29:57.938
+<v Candidate>Third, management.
+
+337
+00:29:57.938 --> 00:30:01.965
+<v Candidate>I'd separate the infected patient from the colonised patient.
+
+338
+00:30:01.965 --> 00:30:07.743
+<v Candidate>For confirmed infection, source control first: remove an infected line, drain a collection.
+
+339
+00:30:07.743 --> 00:30:12.413
+<v Candidate>Then antibiotics guided by sensitivities and infectious diseases advice.
+
+340
+00:30:12.413 --> 00:30:19.592
+<v Candidate>Linezolid 600 milligrams twice daily, or daptomycin at high dose, 8 to 12 milligrams per kilogram, for bacteraemia.
+
+341
+00:30:19.592 --> 00:30:22.568
+<v Candidate>Tigecycline isn't suitable for bacteraemia.
+
+342
+00:30:22.568 --> 00:30:24.961
+<v Candidate>For colonisation, no antibiotics.
+
+343
+00:30:24.961 --> 00:30:40.020
+<v Candidate>Then infection control: contact precautions with a single room or cohorting, gowns and gloves, dedicated equipment, hand hygiene, environmental cleaning, screening of contacts, and antimicrobial stewardship to reduce vancomycin and cephalosporin use.
+
+344
+00:30:40.520 --> 00:30:42.453
+<v Examiner>That's a well-organised answer.
+
+345
+00:30:42.453 --> 00:30:43.543
+<v Examiner>Two questions.
+
+346
+00:30:43.543 --> 00:30:46.071
+<v Examiner>You've told me about vancomycin resistance.
+
+347
+00:30:46.071 --> 00:30:49.640
+<v Examiner>Tell me what genotypes exist and why that matters for treatment.
+
+348
+00:30:50.140 --> 00:30:51.283
+<v Candidate>Sorry, yes.
+
+349
+00:30:51.283 --> 00:30:53.510
+<v Candidate>There are two main genotypes.
+
+350
+00:30:53.510 --> 00:30:57.121
+<v Candidate>Van A is resistant to vancomycin and to teicoplanin.
+
+351
+00:30:57.121 --> 00:31:04.885
+<v Candidate>Van B is resistant to vancomycin but usually remains sensitive to teicoplanin, so teicoplanin can be an option for van B.
+
+352
+00:31:04.885 --> 00:31:09.820
+<v Candidate>In Australia, van B was historically more common, but van A has increased.
+
+353
+00:31:09.820 --> 00:31:16.500
+<v Candidate>Both work by changing the terminal D-alanyl-D-alanine of the cell wall precursor to D-alanyl-D-lactate.
+
+354
+00:31:17.000 --> 00:31:17.647
+<v Examiner>Good.
+
+355
+00:31:17.647 --> 00:31:18.393
+<v Examiner>Second.
+
+356
+00:31:18.393 --> 00:31:21.726
+<v Examiner>You've mentioned consequences for the patient and the unit.
+
+357
+00:31:21.726 --> 00:31:25.955
+<v Examiner>The College listed one more consequence that isn't about this patient at all.
+
+358
+00:31:25.955 --> 00:31:28.840
+<v Examiner>What's the theoretical concern about the van gene?
+
+359
+00:31:29.340 --> 00:31:32.315
+<v Candidate>The transfer of resistance to Staphylococcus aureus.
+
+360
+00:31:32.315 --> 00:31:35.241
+<v Candidate>The van A gene can transfer from enterococcus to S.
+
+361
+00:31:35.241 --> 00:31:37.670
+<v Candidate>aureus, producing vancomycin-resistant S.
+
+362
+00:31:37.670 --> 00:31:38.414
+<v Candidate>aureus.
+
+363
+00:31:38.414 --> 00:31:40.149
+<v Candidate>It's been reported, rarely.
+
+364
+00:31:40.149 --> 00:31:44.860
+<v Candidate>That's one reason for strict infection control even when the patient is only colonised.
+
+365
+00:31:45.360 --> 00:31:47.120
+<v Examiner>And when do the precautions stop?
+
+366
+00:31:47.620 --> 00:31:49.813
+<v Candidate>They continue after ICU discharge.
+
+367
+00:31:49.813 --> 00:31:53.520
+<v Candidate>The flag goes with the patient to the ward, and on readmission.
+
+368
+00:31:53.520 --> 00:32:01.300
+<v Candidate>Clearance needs several negative screens according to the local policy, and many hospitals keep the flag permanently because carriage recurs.
+
+369
+00:32:01.800 --> 00:32:03.534
+<v Examiner>Let's add some data.
+
+370
+00:32:03.534 --> 00:32:05.578
+<v Examiner>Same patient, day twelve.
+
+371
+00:32:05.578 --> 00:32:11.587
+<v Examiner>Blood cultures from a ten-day-old internal jugular line grow Enterococcus faecium, van A.
+
+372
+00:32:11.587 --> 00:32:14.374
+<v Examiner>You started linezolid three days ago.
+
+373
+00:32:14.374 --> 00:32:24.471
+<v Examiner>Today the platelet count is 70 times ten to the nine per litre, down from 180, and the lactate is 3.1 millimoles per litre with no change in haemodynamics.
+
+374
+00:32:24.471 --> 00:32:27.320
+<v Examiner>What do you think, and what do you do?
+
+375
+00:32:27.820 --> 00:32:30.214
+<v Candidate>Two linezolid toxicities to consider.
+
+376
+00:32:30.214 --> 00:32:34.151
+<v Candidate>Linezolid causes myelosuppression, thrombocytopenia in particular.
+
+377
+00:32:34.151 --> 00:32:40.643
+<v Candidate>It usually appears after ten to fourteen days, but sooner with renal impairment, because a metabolite accumulates.
+
+378
+00:32:40.643 --> 00:32:48.836
+<v Candidate>It's also a mitochondrial toxin and can cause a lactic acidosis, and it's a weak monoamine oxidase inhibitor, so I'd check for serotonergic drugs.
+
+379
+00:32:48.836 --> 00:32:55.434
+<v Candidate>Here I'd stop linezolid and change to daptomycin at 10 milligrams per kilogram daily, after checking it's sensitive.
+
+380
+00:32:55.434 --> 00:32:59.797
+<v Candidate>I'd check the creatine kinase at baseline and weekly, and stop any statin.
+
+381
+00:32:59.797 --> 00:33:00.861
+<v Candidate>Then source.
+
+382
+00:33:00.861 --> 00:33:02.297
+<v Candidate>The line comes out.
+
+383
+00:33:02.297 --> 00:33:07.192
+<v Candidate>I'd repeat blood cultures until they're negative, and I'd ask for an echocardiogram.
+
+384
+00:33:07.192 --> 00:33:17.780
+<v Candidate>If the cultures stay positive, or there's a murmur or a prosthetic valve, that should be a transoesophageal echo, because endocarditis changes the duration from about two weeks to around six.
+
+385
+00:33:18.280 --> 00:33:21.346
+<v Examiner>The College answer also said probiotics may have a role.
+
+386
+00:33:21.346 --> 00:33:22.640
+<v Examiner>Would you use them?
+
+387
+00:33:23.140 --> 00:33:24.246
+<v Candidate>Not routinely.
+
+388
+00:33:24.246 --> 00:33:35.310
+<v Candidate>The evidence for probiotics in clearing VRE carriage is weak and inconsistent, and there are case reports of probiotic bacteraemia in critically ill and immunosuppressed patients, particularly with central lines.
+
+389
+00:33:35.310 --> 00:33:39.485
+<v Candidate>So I'd mention them as an area of uncertainty rather than a recommendation.
+
+390
+00:33:39.485 --> 00:33:45.620
+<v Candidate>I'd focus on what reduces transmission: hand hygiene, cleaning, contact precautions for carriers, and stewardship.
+
+391
+00:33:46.120 --> 00:33:47.232
+<v Examiner>And one more.
+
+392
+00:33:47.232 --> 00:33:52.050
+<v Examiner>The infection control nurse asks whether you should screen every admission for VRE.
+
+393
+00:33:52.050 --> 00:33:53.480
+<v Examiner>What's your answer?
+
+394
+00:33:53.980 --> 00:33:56.044
+<v Candidate>It depends on local prevalence.
+
+395
+00:33:56.044 --> 00:34:05.198
+<v Candidate>In a unit with a high VRE burden, admission and weekly rectal screening of everyone lets you isolate carriers early, and that's the approach in many Australian ICUs.
+
+396
+00:34:05.198 --> 00:34:13.294
+<v Candidate>Where prevalence is low, targeted screening of high-risk groups, transfers, long-stay patients and patients hospitalised overseas, may be enough.
+
+397
+00:34:13.294 --> 00:34:18.427
+<v Candidate>Either way, screening only helps if the result leads to contact precautions and cleaning.
+
+398
+00:34:18.427 --> 00:34:25.464
+<v Candidate>And it's worth saying that VRE colonisation rarely leads to harm in most patients, so the isolation burden has to be weighed.
+
+399
+00:34:25.464 --> 00:34:33.666
+<v Candidate>Some units have stopped contact precautions for endemic VRE and focused on horizontal measures like chlorhexidine bathing and hand hygiene instead.
+
+400
+00:34:33.666 --> 00:34:36.100
+<v Candidate>That's a legitimate, debated position.
+
+401
+00:34:36.600 --> 00:34:38.499
+<v Examiner>Let me give you the marking.
+
+402
+00:34:38.499 --> 00:34:42.034
+<v Examiner>The marks were spread fairly evenly across the three parts.
+
+403
+00:34:42.034 --> 00:34:47.837
+<v Examiner>You earned the predisposing factors well, and the patient, treatment and unit structure is a good one.
+
+404
+00:34:47.837 --> 00:34:56.594
+<v Examiner>On consequences, you had the infections and the burden of isolation, but you only reached transfer of resistance to Staphylococcus aureus when I prompted you.
+
+405
+00:34:56.594 --> 00:35:02.186
+<v Examiner>That was in the College answer, and it's a point that separates a good answer from an average one.
+
+406
+00:35:02.186 --> 00:35:08.569
+<v Examiner>On management, the colonisation versus infection distinction is the most important single point, and you made it.
+
+407
+00:35:08.569 --> 00:35:10.785
+<v Examiner>You had specific drugs with doses.
+
+408
+00:35:10.785 --> 00:35:14.953
+<v Examiner>But the genotypes and the teicoplanin point only came out when I asked.
+
+409
+00:35:14.953 --> 00:35:16.641
+<v Examiner>In an exam, I can't ask.
+
+410
+00:35:16.641 --> 00:35:19.437
+<v Examiner>As written, around six and a half out of ten.
+
+411
+00:35:19.437 --> 00:35:25.240
+<v Examiner>With the van A and van B distinction and the transfer of resistance in the first draft, it's an eight.
+
+412
+00:35:25.640 --> 00:35:27.334
+<v Examiner>And the one fix.
+
+413
+00:35:27.334 --> 00:35:35.664
+<v Examiner>When a question names an organism, write its resistance mechanism in the first line of the management section.
+
+414
+00:35:35.664 --> 00:35:41.100
+<v Examiner>For VRE, that's van A versus van B and what it means for teicoplanin.
+
+415
+00:35:41.100 --> 00:35:43.571
+<v Examiner>For MRSA, mec A and PBP 2a.
+
+416
+00:35:43.571 --> 00:35:46.607
+<v Examiner>For an ESBL, carbapenem and MERINO.
+
+417
+00:35:46.607 --> 00:35:50.560
+<v Examiner>One line, and it frames everything that follows.
+
+418
+00:35:51.460 --> 00:35:54.590
+<v Tutor>Let's turn that fix into something you can write.
+
+419
+00:35:54.590 --> 00:35:58.874
+<v Tutor>Here is what the first lines of the management column could look like.
+
+420
+00:35:58.874 --> 00:36:01.619
+<v Tutor>VRE is almost always Enterococcus faecium.
+
+421
+00:36:01.619 --> 00:36:07.221
+<v Tutor>Van A is resistant to vancomycin and teicoplanin, van B usually remains teicoplanin sensitive.
+
+422
+00:36:07.221 --> 00:36:14.140
+<v Tutor>Distinguish colonisation, which needs no antibiotics, from infection, which needs source control and targeted therapy.
+
+423
+00:36:14.140 --> 00:36:19.467
+<v Tutor>That's three lines, and it's already worth two or three marks before you've named a drug.
+
+424
+00:36:19.467 --> 00:36:21.334
+<v Tutor>Then the drugs with doses.
+
+425
+00:36:21.334 --> 00:36:26.057
+<v Tutor>Linezolid 600 milligrams twice daily, watching platelets after the first week.
+
+426
+00:36:26.057 --> 00:36:31.658
+<v Tutor>Daptomycin 8 to 12 milligrams per kilogram daily for bacteraemia, with weekly creatine kinase.
+
+427
+00:36:31.658 --> 00:36:34.678
+<v Tutor>Teicoplanin for van B, after a loading regimen.
+
+428
+00:36:34.678 --> 00:36:42.586
+<v Tutor>Then infection control in its own row, with screening, contact precautions, cleaning, stewardship and the flag that follows the patient.
+
+429
+00:36:42.586 --> 00:36:48.462
+<v Tutor>And the consequence that most candidates miss: transfer of the van A gene to Staphylococcus aureus.
+
+430
+00:36:48.462 --> 00:36:53.185
+<v Tutor>Notice how much of that answer is the same skeleton as an MRSA or ESBL answer.
+
+431
+00:36:53.185 --> 00:36:57.962
+<v Tutor>Mechanism, colonisation versus infection, source, drug and dose, then the unit.
+
+432
+00:36:57.962 --> 00:37:02.740
+<v Tutor>Learn the skeleton once and you can apply it to any organism the College names.
+
+433
+00:37:03.140 --> 00:37:05.088
+<v Tutor>Last question of the episode.
+
+434
+00:37:05.088 --> 00:37:10.931
+<v Tutor>Without looking back, give the four classes of the Ambler classification, with one enzyme example each.
+
+435
+00:37:10.931 --> 00:37:12.300
+<v Tutor>Pause, and answer.
+
+436
+00:37:17.700 --> 00:37:25.640
+<v Tutor>Class A, the serine beta-lactamases, including the ESBLs such as CTX-M and the carbapenemase KPC.
+
+437
+00:37:25.640 --> 00:37:31.539
+<v Tutor>Class B, the zinc-dependent metallo-beta-lactamases, NDM, VIM and IMP.
+
+438
+00:37:31.539 --> 00:37:35.168
+<v Tutor>Class C, AmpC, in the ESCAPPM organisms.
+
+439
+00:37:35.168 --> 00:37:39.101
+<v Tutor>Class D, the OXA enzymes, OXA 48 and OXA 23.
+
+440
+00:37:39.101 --> 00:37:43.184
+<v Tutor>If you can say that, you can predict the drug.
+
+441
+00:37:43.184 --> 00:37:46.285
+<v Tutor>Avibactam covers A, C and OXA 48.
+
+442
+00:37:46.285 --> 00:37:53.620
+<v Tutor>Nothing inhibits B, so you reach for cefiderocol or aztreonam with ceftazidime-avibactam.
+
+443
+00:37:54.020 --> 00:37:56.571
+<v Tutor>Before the next episode, do one thing.
+
+444
+00:37:56.571 --> 00:38:12.266
+<v Tutor>Write the 2012 VRE question, today's unit, as a three-column table in twelve minutes, then mark it against the points from this episode: the van A and van B line, colonisation versus infection, transfer of resistance to Staphylococcus aureus, and precautions after discharge.
+
+445
+00:38:12.266 --> 00:38:15.261
+<v Tutor>Then put it into Study HQ so it can be marked.
+
+446
+00:38:15.261 --> 00:38:16.813
+<v Tutor>That's it for today.
+
+447
+00:38:16.813 --> 00:38:19.420
+<v Tutor>Thanks for listening to Part Two Daily.

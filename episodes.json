@@ -1,5 +1,127 @@
 [
  {
+  "date": "2026-12-02",
+  "title": "Deep dive: multi-resistant organisms. MRSA, VRE, ESBL, AmpC and carbapenemases",
+  "description": "A consultant-level deep dive on the multi-resistant organisms in an ICU: the mechanism behind each, the drug it calls for, and how a unit stops them spreading, with Fleming's 1945 warning about resistance. It covers the PneumA, MERINO and REDUCE MRSA trials, then an examiner and a candidate work through the College's 2012 VRE question.",
+  "file": "episodes/2026-12-02.mp3",
+  "bytes": 9198617,
+  "seconds": 2299.4,
+  "vtt": "episodes/2026-12-02.vtt",
+  "page": "episodes/2026-12-02.html",
+  "notes": {
+   "resources": [
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual 9e, Ch 18 Healthcare-associated infection, pp 520–536 (causative organisms; antimicrobial resistance and mechanisms; infection prevention and control)",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual 9e, Ch 20 Principles of antimicrobial use in the intensive care unit, pp 576–593",
+     "url": null
+    },
+    {
+     "group": "Guidelines",
+     "label": "ESCMID guidelines for the treatment of infections caused by multidrug-resistant Gram-negative bacilli (endorsed by ESICM). Paul M et al. Clin Microbiol Infect 2022",
+     "url": "https://doi.org/10.1016/j.cmi.2021.11.025"
+    },
+    {
+     "group": "Guidelines",
+     "label": "NHMRC Australian Guidelines for the Prevention and Control of Infection in Healthcare (2019)",
+     "url": null
+    },
+    {
+     "group": "Landmark trials",
+     "label": "PneumA: Chastre J et al. Comparison of 8 vs 15 days of antibiotic therapy for ventilator-associated pneumonia in adults. JAMA 2003",
+     "url": "https://doi.org/10.1001/jama.290.19.2588"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "Landmark Studies in Critical Care, Ch 46: Duration of Antibiotic Therapy for Ventilator-Associated Pneumonia: The PNEUMA Trial, pp 387–393",
+     "url": null
+    },
+    {
+     "group": "Landmark trials",
+     "label": "MERINO: Harris PNA et al. Effect of piperacillin-tazobactam vs meropenem on 30-day mortality for patients with E coli or Klebsiella pneumoniae bloodstream infection and ceftriaxone resistance. JAMA 2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30208454/"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "REDUCE MRSA: Huang SS et al. Targeted versus universal decolonization to prevent ICU infection. NEJM 2013",
+     "url": "https://doi.org/10.1056/NEJMoa1207290"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2012.2 Q2: Vancomycin-Resistant Enterococcus (VRE) (main question, pass rate 46%)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2012-paper-2-saqs/question-2"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2020.1 Q20: Strategies to prevent the transmission of MROs (MRSA above benchmark)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2020-paper-1-saqs/question-20"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2011.1 Q7: Strategies to prevent the transmission of MROs (pass rate 25%)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2011-paper-1-saqs/question-7"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2010.2 Q17: Choice of antibiotics, name that microbe, causes of antibiotic treatment failure",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2010-paper-2-saqs/question-171"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2008.2 Q25: Name that microbe, ESCAPPM and HACEK",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2008-paper-2-saqs/question-251"
+    },
+    {
+     "group": "Further reading",
+     "label": "Harkins CP et al. Methicillin-resistant Staphylococcus aureus emerged long before the introduction of methicillin into clinical practice. Genome Biol 2017",
+     "url": "https://doi.org/10.1186/s13059-017-1252-9"
+    },
+    {
+     "group": "Further reading",
+     "label": "Fleming A. Penicillin. Nobel Lecture, 11 December 1945",
+     "url": "https://www.nobelprize.org/prizes/medicine/1945/fleming/lecture/"
+    },
+    {
+     "group": "Further reading",
+     "label": "Ferguson JK. Vancomycin-resistant enterococci: causes and control? Med J Aust 1999",
+     "url": "https://www.mja.com.au/journal/1999/171/3/vancomycin-resistant-enterococci-causes-and-control"
+    }
+   ],
+   "takeaways": [
+    "VRE: van A resists vancomycin and teicoplanin; van B usually leaves teicoplanin active. Treat infection, not colonisation, with linezolid 600 mg twice daily or daptomycin 8 to 12 mg/kg for bacteraemia.",
+    "MRSA (mecA, PBP2a): vancomycin load 25 to 35 mg/kg then AUC 400 to 600 mg·h/L (2020 consensus); daptomycin is inactivated by surfactant, so never use it for pneumonia.",
+    "ESCAPPM organisms carry chromosomal AmpC that derepresses on third-generation cephalosporins: a strain sensitive on day 1 can be resistant by day 5. Use cefepime or a carbapenem.",
+    "MERINO (JAMA 2018): 30-day mortality 12.3% with pip-tazo vs 3.7% with meropenem for ceftriaxone-resistant E. coli or Klebsiella bacteraemia. ESCMID 2022 recommends a carbapenem for severe 3GC-R infection (strong).",
+    "Carbapenemases: KPC and OXA-48 are inhibited by avibactam (ceftazidime-avibactam). MBLs (NDM, VIM, IMP) are not; use cefiderocol or aztreonam plus ceftazidime-avibactam.",
+    "PneumA (JAMA 2003, n = 401): 8 days was non-inferior to 15 for VAP (28-day mortality 18.8% vs 17.2%), with more recurrence for non-fermenting GNB (40.6% vs 25.4%).",
+    "REDUCE MRSA (NEJM 2013, 74,256 patients): universal mupirocin plus chlorhexidine bathing cut bloodstream infection from any pathogen (HR 0.56) and MRSA isolates (HR 0.63).",
+    "An MRSA rate above benchmark (2020.1 Q20): identify the problem, institute changes that must include hand hygiene, then measure the effect. Generic answers scored poorly."
+   ],
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Introduction"
+    },
+    {
+     "start": 60.48,
+     "title": "Tutorial: multi-resistant organisms in the ICU"
+    },
+    {
+     "start": 1290.88,
+     "title": "Landmark trials"
+    },
+    {
+     "start": 1674.9,
+     "title": "Exam practice: VRE, 2012 second sitting"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-11-30",
   "title": "Week 8 primer: sepsis, antimicrobials and necrotising fasciitis",
   "description": "Week eight opens on sepsis and infection: how the College asks it, Sepsis-3 and the 2026 Surviving Sepsis Campaign guideline, antimicrobial pharmacokinetics with the story of Albert Alexander, and necrotising fasciitis with streptococcal toxic shock. ADRENAL and Kumar 2006, exam practice on 2016.2 Q2, and a round-up from selective decontamination to tetanus, cerebral malaria, melioidosis, dengue and urosepsis.",
