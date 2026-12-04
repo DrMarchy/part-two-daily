@@ -1,5 +1,193 @@
 [
  {
+  "date": "2026-12-05",
+  "title": "Spiral review: proning in septic ARDS, antimicrobials on CRRT, poisoned vasoplegia",
+  "description": "A spiral review: prone positioning in severe ARDS with septic shock (2024.2 Q25) and the forty-year story behind PROSEVA; antimicrobial loading and maintenance dosing on CVVHDF (2018.2 Q4) with the ANZICS SMARRT study; and catecholamine-resistant vasodilatory shock after antidepressant and antihypertensive overdose (2024.2 Q19), including the methylene blue serotonin trap. Round-up: VV ECMO and EOLIA, chest imaging, diffuse alveolar haemorrhage, ILD, pulmonary vasodilators, and thrombolysis in PE.",
+  "file": "episodes/2026-12-05.mp3",
+  "bytes": 11045134,
+  "seconds": 2761.1,
+  "vtt": "episodes/2026-12-05.vtt",
+  "page": "episodes/2026-12-05.html",
+  "notes": {
+   "resources": [
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual 9e, Ch 37 Acute respiratory distress syndrome, pp 1451-1478",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual 9e, Ch 20 Principles of antimicrobial use in the intensive care unit, pp 576-593",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual 9e, Ch 15 Sepsis and septic shock, pp 439-453",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual 9e, Ch 50 Extracorporeal membrane oxygenation for respiratory failure, pp 2060-2072",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual 9e, Ch 40 Chest imaging and ultrasound in the ICU, pp 1610-1657",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual 9e, Ch 36 Overview of respiratory failure in ICU, pp 1423-1446",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual 9e, Ch 33 Acute heart failure and pulmonary hypertension, pp 1258-1310",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual 9e, Ch 45 Pulmonary embolism, pp 1844-1869",
+     "url": null
+    },
+    {
+     "group": "Guidelines",
+     "label": "ESICM guidelines on ARDS: definition, phenotyping and respiratory support strategies (Grasselli et al., Intensive Care Med 2023)",
+     "url": "https://doi.org/10.1007/s00134-023-07050-7"
+    },
+    {
+     "group": "Guidelines",
+     "label": "ATS clinical practice guideline update on adult ARDS (Qadir et al., Am J Respir Crit Care Med 2024)",
+     "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+    },
+    {
+     "group": "Guidelines",
+     "label": "Surviving Sepsis Campaign international guidelines 2026 (SCCM and ESICM)",
+     "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "PROSEVA: Guerin et al. Prone positioning in severe ARDS. N Engl J Med 2013",
+     "url": "https://doi.org/10.1056/NEJMoa1214103"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "Landmark Studies in Critical Care, Ch 3: Prone ventilation in ARDS, the PROSEVA trial, pp 62-68",
+     "url": null
+    },
+    {
+     "group": "Landmark trials",
+     "label": "Prone-Supine: Gattinoni et al. Effect of prone positioning on survival in acute respiratory failure. N Engl J Med 2001",
+     "url": "https://doi.org/10.1056/NEJMoa010043"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "Piehl and Brown. Use of extreme position changes in acute respiratory failure. Crit Care Med 1976",
+     "url": "https://doi.org/10.1097/00003246-197601000-00003"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "EOLIA: Combes et al. ECMO for severe ARDS. N Engl J Med 2018",
+     "url": "https://doi.org/10.1056/NEJMoa1800385"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "SMARRT: Roberts et al. RRT and antibiotic dose on antibiotic concentrations. Clin Infect Dis 2021",
+     "url": "https://doi.org/10.1093/cid/ciaa224"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "VASST: Russell et al. Vasopressin versus norepinephrine in septic shock. N Engl J Med 2008",
+     "url": "https://doi.org/10.1056/NEJMoa067373"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "ATHOS-3: Khanna et al. Angiotensin II for vasodilatory shock. N Engl J Med 2017",
+     "url": "https://doi.org/10.1056/NEJMoa1704154"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "PEITHO: Meyer et al. Fibrinolysis for intermediate-risk pulmonary embolism. N Engl J Med 2014",
+     "url": null
+    },
+    {
+     "group": "Past College questions",
+     "label": "2014.1 Q29: Prolonging CVVHDF circuit life in HITTS (your mark 4.5)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2014-paper-1-saqs/question-29"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2016.1 Q6: Unstable patient after double valve replacement (your mark 4.5)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2016-paper-1-saqs/question-6"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2024.2 Q25: Prone ventilation for ARDS",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2024-paper-2-saqs/question-25"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2018.2 Q4: Antibiotic dosing during CVVHDF",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2018-paper-2-saqs/question-4"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2024.2 Q19: Refractory vasodilatory shock after overdose",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2024-paper-2-saqs/question-19"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2022.1 Q10: Prone ventilation for ARDS",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2022-paper-1-saqs/question-10"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2024.2 Q17: VV ECMO",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2024-paper-2-saqs/question-17"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2020.1 Q27: Antibiotic dosing in septic shock",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2020-paper-1-saqs/question-27"
+    },
+    {
+     "group": "Further reading",
+     "label": "Ann Intensive Care 2023: Unapparent systemic effects of regional citrate anticoagulation in CRRT",
+     "url": "https://doi.org/10.1186/s13613-023-01113-0"
+    },
+    {
+     "group": "Further reading",
+     "label": "Intensive Care Med 2019: Vasopressor therapy in critically ill patients with shock",
+     "url": "https://doi.org/10.1007/s00134-019-05801-z"
+    }
+   ],
+   "takeaways": [
+    "Prone positioning: discuss V/Q matching, homogeneous pleural pressure and reduced VILI, and freeing the lung from the heart; a list of effects alone does not pass part a of 2024.2 Q25.",
+    "PROSEVA (466 patients, P/F below 150 on FiO2 0.6 or more after 12 to 24 h stabilisation): prone 16 h or more a day cut 28-day mortality from 32.8 to 16.0 percent (HR 0.39).",
+    "Septic shock is not a contraindication to proning; an unstable spinal fracture is the firm one; proning can unload the RV in acute cor pulmonale.",
+    "On CVVHDF the loading dose depends on volume of distribution: never reduce it for AKI; maintenance depends on hepatic, residual renal and circuit clearance (effluent rate times sieving coefficient, roughly the unbound fraction).",
+    "The 2018.2 Q4 examiners gave no marks for molecular size or antibiotic choice; SMARRT (381 patients, 29 ICUs) found vancomycin troughs below target in 55 percent, so measure levels.",
+    "Fix from 2014.1 Q29 (your mark 4.5): regional citrate or saline flushes do not treat HITTS; a systemic non-heparin anticoagulant is still required.",
+    "Fix from 2016.1 Q6 (your mark 4.5): an SVR of 1700 is high afterload, not vasoplegia; normal is about 800 to 1200 dyn s cm-5.",
+    "Catecholamine-resistant vasodilatory shock after overdose: tiered drug-specific therapy (bicarbonate 1 to 2 mmol/kg for QRS over 100 ms, calcium, HIET 1 unit/kg then 1 to 10 units/kg/h), vasopressin 0.03 units/min, hydrocortisone 50 mg 6-hourly, methylene blue 1 to 2 mg/kg with serotonin toxicity risk on antidepressants, then VA ECMO."
+   ],
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Introduction"
+    },
+    {
+     "start": 59.72,
+     "title": "Spiral review: proning in septic ARDS, antimicrobials on CRRT, poisoned vasoplegia"
+    },
+    {
+     "start": 1739.2,
+     "title": "Syllabus round-up"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-02",
   "title": "Deep dive: multi-resistant organisms. MRSA, VRE, ESBL, AmpC and carbapenemases",
   "description": "A consultant-level deep dive on the multi-resistant organisms in an ICU: the mechanism behind each, the drug it calls for, and how a unit stops them spreading, with Fleming's 1945 warning about resistance. It covers the PneumA, MERINO and REDUCE MRSA trials, then an examiner and a candidate work through the College's 2012 VRE question.",

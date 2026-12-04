@@ -1,0 +1,1965 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.843
+<v Tutor>Welcome to Part Two Daily.
+
+2
+00:00:01.843 --> 00:00:07.859
+<v Tutor>It's Saturday the fifth of December, ninety-five days to the written exam, and this is a spiral review.
+
+3
+00:00:07.859 --> 00:00:15.122
+<v Tutor>Spiral reviews bring back topics from one, three and six weeks ago, and each one comes back harder and tied to another system.
+
+4
+00:00:15.122 --> 00:00:23.632
+<v Tutor>That is how you stop knowing things in isolation and start answering the way the College writes its questions now, with two systems in the same stem.
+
+5
+00:00:23.632 --> 00:00:25.258
+<v Tutor>Today, three revisits.
+
+6
+00:00:25.258 --> 00:00:35.718
+<v Tutor>First, from the respiratory week, prone positioning in severe ARDS, this time in a patient with septic shock, with the story of how proning went from a curiosity to a mortality benefit.
+
+7
+00:00:35.718 --> 00:00:42.493
+<v Tutor>Second, from three weeks ago, renal replacement therapy, but now the question is antimicrobial dosing on the circuit.
+
+8
+00:00:42.493 --> 00:00:47.697
+<v Tutor>Third, from six weeks ago, shock, but the shock is poisoned and catecholamine resistant.
+
+9
+00:00:47.697 --> 00:00:54.472
+<v Tutor>There's no journal watch this week, because nothing new and practice-changing has been published since last Saturday.
+
+10
+00:00:54.472 --> 00:00:58.320
+<v Tutor>Then a syllabus round-up of six respiratory items, and a close.
+
+11
+00:00:59.720 --> 00:01:00.808
+<v Tutor>Revisit one.
+
+12
+00:01:00.808 --> 00:01:04.454
+<v Tutor>Picture a forty-eight-year-old with pneumococcal pneumonia.
+
+13
+00:01:04.454 --> 00:01:06.140
+<v Tutor>Day two of ventilation.
+
+14
+00:01:06.140 --> 00:01:10.330
+<v Tutor>Noradrenaline at zero point three micrograms per kilogram per minute.
+
+15
+00:01:10.330 --> 00:01:18.709
+<v Tutor>Tidal volume six millilitres per kilogram of predicted body weight, PEEP fourteen, FiO2 point eight, and a PaO2 of seventy millimetres of mercury.
+
+16
+00:01:18.709 --> 00:01:22.627
+<v Tutor>The ratio of arterial oxygen to inspired oxygen is under ninety.
+
+17
+00:01:22.627 --> 00:01:27.741
+<v Tutor>The registrar asks you: he's on a lot of noradrenaline, surely we can't turn him over?
+
+18
+00:01:27.741 --> 00:01:30.516
+<v Tutor>That is the question we're going to answer.
+
+19
+00:01:30.516 --> 00:01:35.794
+<v Tutor>And the College asked about it directly in the 2024 second sitting, question twenty-five.
+
+20
+00:01:35.794 --> 00:01:37.644
+<v Tutor>Here it is, word for word.
+
+21
+00:01:37.644 --> 00:01:44.010
+<v Tutor>Regarding prone positioning of patients with severe ARDS: a, Discuss the physiological rationale for its use.
+
+22
+00:01:44.010 --> 00:01:44.989
+<v Tutor>Six marks.
+
+23
+00:01:44.989 --> 00:01:51.083
+<v Tutor>b, List FOUR complications of prone positioning and provide a mitigation strategy for each complication.
+
+24
+00:01:51.083 --> 00:01:52.117
+<v Tutor>Four marks.
+
+25
+00:01:52.117 --> 00:01:53.967
+<v Tutor>Notice the verb in part a.
+
+26
+00:01:53.967 --> 00:01:54.837
+<v Tutor>Discuss.
+
+27
+00:01:54.837 --> 00:02:01.856
+<v Tutor>The examiners wrote, quote, answers to part a could be improved by familiarity with the glossary term discuss, end quote.
+
+28
+00:02:01.856 --> 00:02:08.113
+<v Tutor>And they added that a list of physiologic effects of prone positioning does not address the depth required.
+
+29
+00:02:08.113 --> 00:02:11.160
+<v Tutor>The marking guide made the point brutally clear.
+
+30
+00:02:11.340 --> 00:02:16.682
+<v Tutor>Fewer than three marks out of six if you didn't mention ventilation perfusion matching at all.
+
+31
+00:02:16.682 --> 00:02:23.177
+<v Tutor>To pass part a you needed improved ventilation perfusion matching plus at least two other effects, with some detail.
+
+32
+00:02:23.177 --> 00:02:27.262
+<v Tutor>The top band needed each effect linked to the pathophysiology of ARDS.
+
+33
+00:02:27.262 --> 00:02:30.300
+<v Tutor>The highest mark in the room was eight out of ten.
+
+34
+00:02:30.700 --> 00:02:33.830
+<v Tutor>So let's build the discussion, not the list.
+
+35
+00:02:33.830 --> 00:02:36.057
+<v Tutor>Before I do, try it yourself.
+
+36
+00:02:36.057 --> 00:02:41.655
+<v Tutor>Name three physiological reasons that prone positioning improves oxygenation in ARDS.
+
+37
+00:02:41.655 --> 00:02:43.220
+<v Tutor>Pause, and answer.
+
+38
+00:02:48.620 --> 00:02:50.191
+<v Tutor>Here's the discussion.
+
+39
+00:02:50.191 --> 00:02:52.075
+<v Tutor>Start with the lung in ARDS.
+
+40
+00:02:52.075 --> 00:02:53.070
+<v Tutor>It's heavy.
+
+41
+00:02:53.070 --> 00:02:58.514
+<v Tutor>Oedema roughly doubles or triples lung weight, and that weight compresses the dependent regions.
+
+42
+00:02:58.514 --> 00:03:07.833
+<v Tutor>Supine, the dependent regions are dorsal, and they're also where most of the lung tissue is, because the lung is shaped like a cone with its broad base against the spine.
+
+43
+00:03:07.833 --> 00:03:17.517
+<v Tutor>So supine, the largest mass of lung is collapsed, while perfusion, which is driven by gravity and by the anatomy of the pulmonary vascular tree, still goes predominantly dorsal.
+
+44
+00:03:17.517 --> 00:03:19.716
+<v Tutor>Collapsed, perfused lung is shunt.
+
+45
+00:03:19.716 --> 00:03:20.973
+<v Tutor>First mechanism.
+
+46
+00:03:20.973 --> 00:03:25.422
+<v Tutor>Turn the patient prone, and the dorsal lung is now non-dependent and reopens.
+
+47
+00:03:25.422 --> 00:03:31.390
+<v Tutor>But perfusion stays largely dorsal, because the vascular anatomy doesn't change when you flip the patient.
+
+48
+00:03:31.390 --> 00:03:33.484
+<v Tutor>Ventilation now meets perfusion.
+
+49
+00:03:33.484 --> 00:03:34.531
+<v Tutor>Shunt falls.
+
+50
+00:03:34.531 --> 00:03:35.317
+<v Tutor>Second.
+
+51
+00:03:35.317 --> 00:03:40.656
+<v Tutor>The pleural pressure gradient from non-dependent to dependent lung is much more uniform prone.
+
+52
+00:03:40.656 --> 00:03:47.148
+<v Tutor>The ventral chest wall is stiff when the patient lies on it, and the lung shape matches the chest wall shape better.
+
+53
+00:03:47.148 --> 00:03:49.713
+<v Tutor>The result is more homogeneous inflation.
+
+54
+00:03:49.713 --> 00:03:52.540
+<v Tutor>That matters for lung injury, not just oxygen.
+
+55
+00:03:52.720 --> 00:04:02.332
+<v Tutor>Less cyclical opening and closing in the dependent lung, and less overdistension in the non-dependent lung, means less stress and strain concentrated in small regions.
+
+56
+00:04:02.332 --> 00:04:10.295
+<v Tutor>This is the mechanism most likely to explain the mortality benefit, because better oxygenation alone never saved anyone in an ARDS trial.
+
+57
+00:04:10.295 --> 00:04:11.064
+<v Tutor>Third.
+
+58
+00:04:11.064 --> 00:04:12.053
+<v Tutor>The heart.
+
+59
+00:04:12.053 --> 00:04:15.019
+<v Tutor>Supine, the heart sits on the left lower lobe.
+
+60
+00:04:15.019 --> 00:04:18.863
+<v Tutor>Prone, the heart rests on the sternum, and that lung is freed.
+
+61
+00:04:18.863 --> 00:04:24.850
+<v Tutor>The abdomen also pushes less on the dorsal diaphragm, provided the abdomen is allowed to hang freely.
+
+62
+00:04:24.850 --> 00:04:25.674
+<v Tutor>Fourth.
+
+63
+00:04:25.674 --> 00:04:32.539
+<v Tutor>Secretion drainage improves, and recruited lung often lets you hold the same oxygenation with less PEEP or less FiO2.
+
+64
+00:04:32.539 --> 00:04:37.153
+<v Tutor>And now the septic shock twist, which is why this revisit comes back harder.
+
+65
+00:04:37.153 --> 00:04:40.888
+<v Tutor>The registrar thinks noradrenaline is a reason not to prone.
+
+66
+00:04:40.888 --> 00:04:42.755
+<v Tutor>Usually it's the opposite.
+
+67
+00:04:42.755 --> 00:04:45.776
+<v Tutor>Severe ARDS commonly loads the right ventricle.
+
+68
+00:04:45.776 --> 00:04:51.982
+<v Tutor>High plateau pressures, hypercapnia, hypoxic vasoconstriction, all push up pulmonary vascular resistance.
+
+69
+00:04:51.982 --> 00:05:00.440
+<v Tutor>Proning recruits lung, lowers PaCO2 and often lowers plateau pressure, and in patients with acute cor pulmonale it can unload the right ventricle.
+
+70
+00:05:00.440 --> 00:05:04.120
+<v Tutor>So the haemodynamic answer is: prone him, with preparation.
+
+71
+00:05:04.300 --> 00:05:08.018
+<v Tutor>Optimise volume status before the turn if he's fluid responsive.
+
+72
+00:05:08.018 --> 00:05:10.186
+<v Tutor>Have a vasopressor bolus drawn up.
+
+73
+00:05:10.186 --> 00:05:14.937
+<v Tutor>Turn with enough staff, usually five or six, with one person controlling the airway.
+
+74
+00:05:14.937 --> 00:05:19.016
+<v Tutor>Accept a transient dip, and expect improvement over hours, not minutes.
+
+75
+00:05:19.016 --> 00:05:21.443
+<v Tutor>Shock itself is not a contraindication.
+
+76
+00:05:21.443 --> 00:05:23.457
+<v Tutor>What are the contraindications?
+
+77
+00:05:23.457 --> 00:05:26.142
+<v Tutor>The firm one is an unstable spinal fracture.
+
+78
+00:05:26.142 --> 00:05:38.483
+<v Tutor>The relative ones are raised intracranial pressure, an open abdomen or a fresh laparotomy, a recent sternotomy, massive haemoptysis, facial trauma, and late pregnancy, where it can be done with padding but needs obstetric planning.
+
+79
+00:05:38.483 --> 00:05:43.801
+<v Tutor>If you write that list in an answer to a sepsis question, you're answering two systems at once.
+
+80
+00:05:43.801 --> 00:05:51.702
+<v Tutor>Part b is complications with mitigation, and here's a mark-earning set of four, in the format the examiners wanted, complication then mitigation.
+
+81
+00:05:51.702 --> 00:06:02.700
+<v Tutor>Endotracheal tube displacement or obstruction: a dedicated airway doctor at the head, tube position marked and checked before and after the turn, suction ready, and a reinforced tube or a mirror to see it.
+
+82
+00:06:02.880 --> 00:06:14.073
+<v Tutor>Pressure injury to the face, chin, knees and chest: pressure-relieving padding, a head support with the face checked every two hours, and alternating the arm position, the swimmer's position.
+
+83
+00:06:14.073 --> 00:06:20.822
+<v Tutor>Loss of vascular access or drains: secure everything, check every line before the turn, and plan who holds what.
+
+84
+00:06:20.822 --> 00:06:33.533
+<v Tutor>Haemodynamic instability: optimise volume beforehand, have vasopressors ready, and have a plan for cardiac arrest prone, which means you can do compressions on the back between the scapulae, or turn back if it's quick.
+
+85
+00:06:33.533 --> 00:06:43.320
+<v Tutor>Others that score: eye injury and raised intraocular pressure, brachial plexus injury, feed intolerance and vomiting, facial oedema, and raised intracranial pressure.
+
+86
+00:06:43.720 --> 00:06:53.807
+<v Tutor>Now the story behind it, because proning took forty years to go from an idea to a therapy, and the reasons it took so long are the reasons PROSEVA is designed the way it is.
+
+87
+00:06:53.807 --> 00:07:02.055
+<v Tutor>In 1974, the physiologist Charles Bryan wrote an essay in the American Review of Respiratory Disease titled, comments of a devil's advocate.
+
+88
+00:07:02.055 --> 00:07:09.188
+<v Tutor>He argued that if you turned an anaesthetised, ventilated patient onto their front, the dorsal lung would expand better.
+
+89
+00:07:09.188 --> 00:07:19.498
+<v Tutor>Two years later, in 1976, Margaret Piehl and Robert Brown published a short report in Critical Care Medicine called use of extreme position changes in acute respiratory failure.
+
+90
+00:07:19.498 --> 00:07:21.281
+<v Tutor>It was barely two pages.
+
+91
+00:07:21.281 --> 00:07:25.405
+<v Tutor>In a handful of patients, turning them prone improved oxygenation.
+
+92
+00:07:25.405 --> 00:07:29.696
+<v Tutor>Then, for the next twenty-five years, proning sat in a strange place.
+
+93
+00:07:29.696 --> 00:07:32.705
+<v Tutor>Everyone could see the oxygen saturation rise.
+
+94
+00:07:32.705 --> 00:07:35.269
+<v Tutor>Nobody could show that it saved lives.
+
+95
+00:07:35.269 --> 00:07:41.120
+<v Tutor>The first big test was Luciano Gattinoni's Prone-Supine trial in the New England Journal in 2001.
+
+96
+00:07:41.120 --> 00:07:48.031
+<v Tutor>Three hundred and four patients with acute lung injury or ARDS were proned for about seven hours a day for ten days.
+
+97
+00:07:48.031 --> 00:07:49.647
+<v Tutor>Oxygenation improved.
+
+98
+00:07:49.647 --> 00:07:51.040
+<v Tutor>Mortality didn't.
+
+99
+00:07:51.220 --> 00:07:57.665
+<v Tutor>A French trial by Guérin in 2004 and a second Italian-Spanish trial by Taccone in 2009 were also negative.
+
+100
+00:07:57.665 --> 00:08:00.491
+<v Tutor>But the trials kept leaving a clue behind.
+
+101
+00:08:00.491 --> 00:08:04.618
+<v Tutor>In the post hoc analyses, the sickest patients seemed to benefit.
+
+102
+00:08:04.618 --> 00:08:06.653
+<v Tutor>And the sessions were short.
+
+103
+00:08:06.653 --> 00:08:12.928
+<v Tutor>You spent seven hours a day prone, and then you went back to being supine and the lung collapsed again.
+
+104
+00:08:12.928 --> 00:08:17.450
+<v Tutor>So when Claude Guérin's group designed PROSEVA, they fixed every lesson.
+
+105
+00:08:17.450 --> 00:08:19.090
+<v Tutor>Only severe patients.
+
+106
+00:08:19.090 --> 00:08:25.138
+<v Tutor>A stabilisation period first, so the people enrolled were persistently severe, not transiently bad.
+
+107
+00:08:25.138 --> 00:08:27.739
+<v Tutor>Long sessions, at least sixteen hours.
+
+108
+00:08:27.739 --> 00:08:30.509
+<v Tutor>Lung-protective ventilation for everyone.
+
+109
+00:08:30.509 --> 00:08:35.144
+<v Tutor>And only centres that had been proning routinely for more than five years.
+
+110
+00:08:35.144 --> 00:08:41.815
+<v Tutor>The answer, published in 2013, was the largest mortality reduction any ventilation strategy has shown in ARDS.
+
+111
+00:08:41.815 --> 00:08:44.415
+<v Tutor>The exam point from the story is this.
+
+112
+00:08:44.415 --> 00:08:50.860
+<v Tutor>When a candidate writes that prone positioning improves oxygenation, that's true but worth almost nothing.
+
+113
+00:08:51.040 --> 00:09:04.320
+<v Tutor>The reason we prone is that it makes the lung more homogeneous and reduces ventilator-induced lung injury, and the evidence for survival only appeared when the dose of proning, sixteen hours or more, was big enough and the patients were sick enough.
+
+114
+00:09:04.720 --> 00:09:07.746
+<v Tutor>Here's PROSEVA properly, so you can quote it.
+
+115
+00:09:07.746 --> 00:09:15.796
+<v Tutor>Before I give you the inclusion criteria, what ratio of arterial oxygen to inspired oxygen, and what session length, did PROSEVA use?
+
+116
+00:09:15.796 --> 00:09:17.280
+<v Tutor>Pause, and answer.
+
+117
+00:09:22.680 --> 00:09:23.615
+<v Tutor>PROSEVA.
+
+118
+00:09:23.615 --> 00:09:27.649
+<v Tutor>Guérin and colleagues, New England Journal of Medicine, 2013.
+
+119
+00:09:27.649 --> 00:09:30.279
+<v Tutor>Twenty-seven French and Spanish ICUs.
+
+120
+00:09:30.279 --> 00:09:45.010
+<v Tutor>Four hundred and sixty-six patients with severe ARDS, defined as a ratio below one hundred and fifty on an FiO2 of at least point six and PEEP of at least five, with a tidal volume close to six millilitres per kilogram of predicted body weight.
+
+121
+00:09:45.010 --> 00:09:51.499
+<v Tutor>Importantly, these criteria had to persist after a stabilisation period of twelve to twenty-four hours.
+
+122
+00:09:51.499 --> 00:09:58.046
+<v Tutor>The intervention was prone sessions of at least sixteen consecutive hours a day, against staying supine.
+
+123
+00:09:58.046 --> 00:10:05.704
+<v Tutor>The primary outcome, twenty-eight-day mortality, was 16.0 percent prone versus 32.8 percent supine, a hazard ratio of 0.39.
+
+124
+00:10:05.704 --> 00:10:08.568
+<v Tutor>At ninety days, 23.6 versus 41.0 percent.
+
+125
+00:10:08.568 --> 00:10:14.998
+<v Tutor>Complications were not different, and cardiac arrests were actually more frequent in the supine group.
+
+126
+00:10:14.998 --> 00:10:16.635
+<v Tutor>The main criticisms.
+
+127
+00:10:16.635 --> 00:10:25.696
+<v Tutor>There was a baseline imbalance, the supine group was sicker on SOFA score and more were on vasopressors, although the result held after adjustment.
+
+128
+00:10:25.696 --> 00:10:32.360
+<v Tutor>The centres were highly experienced, so the result may not transfer to a unit that proned twice last year.
+
+129
+00:10:32.540 --> 00:10:40.877
+<v Tutor>And the effect size is so large, a number needed to treat of about six, that some have argued it's bigger than biology would predict.
+
+130
+00:10:40.877 --> 00:10:42.296
+<v Tutor>What it changed.
+
+131
+00:10:42.296 --> 00:10:45.726
+<v Tutor>Prone positioning became standard for severe ARDS.
+
+132
+00:10:45.726 --> 00:10:59.916
+<v Tutor>The 2017 joint guideline from the American Thoracic Society, the European Society of Intensive Care Medicine and the Society of Critical Care Medicine made it a strong recommendation for severe ARDS for more than twelve hours a day.
+
+133
+00:10:59.916 --> 00:11:09.081
+<v Tutor>The 2023 ESICM ARDS guideline recommends it for moderate to severe ARDS with a ratio below one hundred and fifty, for at least sixteen hours a day.
+
+134
+00:11:09.081 --> 00:11:11.683
+<v Tutor>The one sentence to quote in an SAQ.
+
+135
+00:11:11.683 --> 00:11:22.740
+<v Tutor>PROSEVA, in 466 patients with persistent severe ARDS, showed that early prone positioning for at least sixteen hours a day halved twenty-eight-day mortality, 16 versus 33 percent.
+
+136
+00:11:23.640 --> 00:11:24.933
+<v Examiner>Let me probe that.
+
+137
+00:11:24.933 --> 00:11:26.426
+<v Examiner>The patient is proned.
+
+138
+00:11:26.426 --> 00:11:30.554
+<v Examiner>Four hours later the ratio is up from eighty-five to one hundred and sixty.
+
+139
+00:11:30.554 --> 00:11:34.086
+<v Examiner>The night registrar wants to turn him back because he's better.
+
+140
+00:11:34.086 --> 00:11:35.280
+<v Examiner>What do you say?
+
+141
+00:11:35.780 --> 00:11:38.814
+<v Candidate>I'd keep him prone for at least sixteen hours.
+
+142
+00:11:38.814 --> 00:11:52.015
+<v Candidate>In PROSEVA, patients were turned back supine only once they met criteria while supine, a ratio of at least one hundred and fifty with PEEP of ten or less and FiO2 of point six or less, checked four hours after returning supine.
+
+143
+00:11:52.015 --> 00:11:54.880
+<v Candidate>The benefit comes from the dose of proning.
+
+144
+00:11:54.880 --> 00:12:01.060
+<v Candidate>And I'd reassess the supine gas a few hours after turning back before deciding about the next session.
+
+145
+00:12:01.560 --> 00:12:02.239
+<v Examiner>Good.
+
+146
+00:12:02.239 --> 00:12:03.596
+<v Examiner>That's the answer.
+
+147
+00:12:03.596 --> 00:12:08.243
+<v Examiner>Most candidates stop at the oxygen and forget that the duration is the treatment.
+
+148
+00:12:08.243 --> 00:12:09.913
+<v Examiner>Now the other direction.
+
+149
+00:12:09.913 --> 00:12:16.752
+<v Examiner>Six hours prone and the ratio is still seventy, the PaCO2 is eighty and the pH is 7.18 on a respiratory rate of thirty-two.
+
+150
+00:12:16.752 --> 00:12:17.640
+<v Examiner>What now?
+
+151
+00:12:18.140 --> 00:12:27.304
+<v Candidate>Then he's heading for the EOLIA criteria, a ratio under eighty for more than six hours, or a pH under 7.25 with a PaCO2 of sixty or more for more than six hours.
+
+152
+00:12:27.304 --> 00:12:33.215
+<v Candidate>I'd check the basics first, tube position, secretions, pneumothorax, dyssynchrony, and reassess PEEP.
+
+153
+00:12:33.215 --> 00:12:37.987
+<v Candidate>I'd make sure he's deeply sedated and paralysed if he's fighting the ventilator.
+
+154
+00:12:37.987 --> 00:12:45.525
+<v Candidate>And I'd call the ECMO centre now rather than later, because the referral and retrieval take hours and he needs to be transportable.
+
+155
+00:12:45.525 --> 00:12:57.780
+<v Candidate>Septic shock on noradrenaline isn't a contraindication to veno-venous ECMO, but if the right ventricle is failing I'd want an echo before cannulation, in case he needs a configuration that supports the circulation too.
+
+156
+00:12:58.280 --> 00:13:00.377
+<v Examiner>That's the consultant answer.
+
+157
+00:13:00.377 --> 00:13:03.325
+<v Examiner>Notice he didn't stop proning to go on ECMO.
+
+158
+00:13:03.325 --> 00:13:06.840
+<v Examiner>Most units keep proning on ECMO if it's still helping.
+
+159
+00:13:07.740 --> 00:13:10.034
+<v Tutor>Revisit two, from three weeks ago.
+
+160
+00:13:10.034 --> 00:13:23.249
+<v Tutor>On the eleventh of November you wrote the 2014 first-sitting question on keeping the continuous haemodiafiltration circuit alive in a septic patient with heparin-induced thrombocytopenia and thrombosis, and you scored four and a half.
+
+161
+00:13:23.249 --> 00:13:24.942
+<v Tutor>The structure was good.
+
+162
+00:13:24.942 --> 00:13:32.860
+<v Tutor>The marks went on one big idea: regional strategies like citrate or saline flushes keep the filter going but do not treat the thrombosis.
+
+163
+00:13:32.860 --> 00:13:37.556
+<v Tutor>A patient with that syndrome still needs a systemic non-heparin anticoagulant.
+
+164
+00:13:37.556 --> 00:13:44.273
+<v Tutor>Hold on to that, because today the same septic patient is on the same circuit, and the question is now about drugs.
+
+165
+00:13:44.273 --> 00:13:48.314
+<v Tutor>The 2018 second sitting, question four, asked this, word for word.
+
+166
+00:13:48.314 --> 00:13:58.690
+<v Tutor>What are the principles involved in determining the loading dose and dosing frequency of antimicrobials in patients undergoing continuous veno-venous haemodiafiltration, C V V H D F?
+
+167
+00:13:58.690 --> 00:14:03.059
+<v Tutor>The pass rate was 60.3 percent, and the highest mark was six and a half.
+
+168
+00:14:03.059 --> 00:14:03.714
+<v Tutor>Low.
+
+169
+00:14:03.714 --> 00:14:16.820
+<v Tutor>And the College answer contains one of the most useful examiner instructions you'll ever read: give no marks for molecular size, because antibiotics are relatively small molecules, or for discussions related to choosing antibiotics.
+
+170
+00:14:17.000 --> 00:14:22.480
+<v Tutor>So the candidate who spends three minutes on which antibiotic covers Pseudomonas scores nothing for it.
+
+171
+00:14:22.880 --> 00:14:25.046
+<v Tutor>Before the answer, try this one.
+
+172
+00:14:25.046 --> 00:14:32.032
+<v Tutor>What single pharmacokinetic variable determines the loading dose, and does acute kidney injury mean you should reduce it?
+
+173
+00:14:32.032 --> 00:14:33.440
+<v Tutor>Pause, and answer.
+
+174
+00:14:38.840 --> 00:14:42.471
+<v Tutor>The loading dose is determined by the volume of distribution.
+
+175
+00:14:42.471 --> 00:14:43.787
+<v Tutor>Not by clearance.
+
+176
+00:14:43.787 --> 00:14:47.892
+<v Tutor>So no, acute kidney injury is not a reason to reduce the loading dose.
+
+177
+00:14:47.892 --> 00:14:55.786
+<v Tutor>In septic shock the volume of distribution of hydrophilic antibiotics, the beta-lactams, aminoglycosides and vancomycin, is usually increased.
+
+178
+00:14:55.786 --> 00:15:00.681
+<v Tutor>Capillary leak, several litres of resuscitation fluid, and low albumin all expand it.
+
+179
+00:15:00.681 --> 00:15:04.102
+<v Tutor>So the first dose is a full dose, and often a bigger one.
+
+180
+00:15:04.102 --> 00:15:11.785
+<v Tutor>The most common error in practice is a pharmacist or a doctor halving the first dose of meropenem because the creatinine is three hundred.
+
+181
+00:15:11.785 --> 00:15:16.259
+<v Tutor>That patient spends their first day underdosed in the hours that matter most.
+
+182
+00:15:16.259 --> 00:15:18.995
+<v Tutor>Then the maintenance dose and the frequency.
+
+183
+00:15:18.995 --> 00:15:23.995
+<v Tutor>These depend on total clearance, and total clearance has three parts, so say all three.
+
+184
+00:15:23.995 --> 00:15:30.679
+<v Tutor>One, non-renal clearance, mostly hepatic, which matters for drugs like ceftriaxone, and which falls if the liver fails.
+
+185
+00:15:30.679 --> 00:15:34.942
+<v Tutor>Two, residual native kidney function, which you shouldn't assume is zero.
+
+186
+00:15:34.942 --> 00:15:37.836
+<v Tutor>Three, extracorporeal clearance by the circuit.
+
+187
+00:15:37.836 --> 00:15:39.099
+<v Tutor>Now the circuit.
+
+188
+00:15:39.099 --> 00:15:47.520
+<v Tutor>Extracorporeal clearance is roughly the effluent rate multiplied by the sieving coefficient for convection, or the saturation coefficient for diffusion.
+
+189
+00:15:47.700 --> 00:15:51.747
+<v Tutor>Both coefficients are approximately the unbound fraction of the drug.
+
+190
+00:15:51.747 --> 00:15:54.375
+<v Tutor>So protein binding is the key determinant.
+
+191
+00:15:54.375 --> 00:15:59.421
+<v Tutor>A drug that's ninety-five percent protein bound, like flucloxacillin, is hardly removed.
+
+192
+00:15:59.421 --> 00:16:06.411
+<v Tutor>A drug with low protein binding and a small volume of distribution, like meropenem or piperacillin, is removed substantially.
+
+193
+00:16:06.411 --> 00:16:15.715
+<v Tutor>A large volume of distribution means only a small fraction of the body's drug is in the plasma passing through the filter at any time, so circuit clearance matters less.
+
+194
+00:16:15.715 --> 00:16:21.076
+<v Tutor>Membrane adsorption matters for some drugs, the aminoglycosides on AN69 membranes for example.
+
+195
+00:16:21.076 --> 00:16:23.389
+<v Tutor>And delivered effluent dose matters.
+
+196
+00:16:23.389 --> 00:16:33.953
+<v Tutor>A prescription of twenty-five millilitres per kilogram per hour in an eighty-kilogram man is two litres an hour, about thirty-three millilitres a minute of clearance for a freely filtered drug.
+
+197
+00:16:33.953 --> 00:16:37.317
+<v Tutor>That's like a moderate creatinine clearance, not anuria.
+
+198
+00:16:37.317 --> 00:16:40.576
+<v Tutor>And here's where your circuit question joins this one.
+
+199
+00:16:40.576 --> 00:16:41.837
+<v Tutor>Filter downtime.
+
+200
+00:16:41.837 --> 00:16:50.194
+<v Tutor>Every time the circuit clots, the patient's clearance drops to whatever their liver and kidneys can manage, then jumps back up when a new circuit runs.
+
+201
+00:16:50.194 --> 00:16:52.980
+<v Tutor>The prescribed dose isn't the delivered dose.
+
+202
+00:16:53.160 --> 00:17:01.923
+<v Tutor>So in the heparin-induced thrombocytopenia patient whose filter clots every eight hours, the antibiotic exposure is swinging up and down all day.
+
+203
+00:17:01.923 --> 00:17:03.642
+<v Tutor>Then pharmacodynamics.
+
+204
+00:17:03.642 --> 00:17:14.524
+<v Tutor>Time-dependent killers, the beta-lactams, need time above the minimum inhibitory concentration, so on the circuit you shorten the interval or give an extended or continuous infusion.
+
+205
+00:17:14.524 --> 00:17:24.662
+<v Tutor>The 2026 Surviving Sepsis Campaign guideline now recommends prolonged infusion of beta-lactams for maintenance after a loading bolus, upgraded from a suggestion in 2021.
+
+206
+00:17:24.662 --> 00:17:33.139
+<v Tutor>Concentration-dependent killers, the aminoglycosides, need a high peak, so you give the full dose and extend the interval, guided by levels.
+
+207
+00:17:33.139 --> 00:17:43.792
+<v Tutor>Vancomycin is exposure-dependent, an area under the curve target of four hundred to six hundred, best achieved by a loading dose and then a continuous infusion with daily levels.
+
+208
+00:17:43.792 --> 00:17:48.489
+<v Tutor>Finally, therapeutic drug monitoring, because the variability is enormous.
+
+209
+00:17:48.489 --> 00:18:00.059
+<v Tutor>The ANZICS Clinical Trials Group's SMARRT study, Roberts and colleagues in Clinical Infectious Diseases in 2021, sampled 381 patients on renal replacement therapy in 29 ICUs across 14 countries.
+
+210
+00:18:00.059 --> 00:18:04.240
+<v Tutor>Antibiotic doses and RRT prescriptions varied four to eight fold.
+
+211
+00:18:04.420 --> 00:18:08.398
+<v Tutor>Vancomycin troughs missed the lower target in 55 percent of patients.
+
+212
+00:18:08.398 --> 00:18:15.270
+<v Tutor>Meropenem and piperacillin rarely fell below target but were often far above the upper target, 26 and 36 percent of the time.
+
+213
+00:18:15.270 --> 00:18:19.868
+<v Tutor>The take-home is that you cannot predict the level on CRRT from the prescription.
+
+214
+00:18:19.868 --> 00:18:21.056
+<v Tutor>You measure it.
+
+215
+00:18:21.056 --> 00:18:23.743
+<v Tutor>Two complications that raise the difficulty.
+
+216
+00:18:23.743 --> 00:18:27.773
+<v Tutor>First, the patient recovers renal function while still on the circuit.
+
+217
+00:18:27.773 --> 00:18:31.234
+<v Tutor>Clearance rises, and the doses you reduced are now too low.
+
+218
+00:18:31.234 --> 00:18:42.962
+<v Tutor>Septic patients who recover can overshoot into augmented renal clearance, a measured creatinine clearance above about one hundred and thirty millilitres per minute, where standard beta-lactam doses fail to reach target.
+
+219
+00:18:42.962 --> 00:18:49.989
+<v Tutor>Young trauma, burns and sepsis patients with normal creatinine are the classic group, so a normal creatinine is not reassurance.
+
+220
+00:18:49.989 --> 00:18:54.432
+<v Tutor>Second, a switch from continuous therapy to sustained low-efficiency dialysis.
+
+221
+00:18:54.432 --> 00:18:58.979
+<v Tutor>Then you give the dose after the session, because the clearance comes in bursts.
+
+222
+00:18:58.979 --> 00:19:00.632
+<v Tutor>So a ten-mark structure.
+
+223
+00:19:00.632 --> 00:19:05.385
+<v Tutor>Loading dose, volume of distribution, why it's increased in sepsis, don't reduce it.
+
+224
+00:19:05.385 --> 00:19:08.020
+<v Tutor>Maintenance, three components of clearance.
+
+225
+00:19:08.200 --> 00:19:13.860
+<v Tutor>Circuit factors, effluent rate, sieving coefficient and protein binding, adsorption, downtime.
+
+226
+00:19:13.860 --> 00:19:17.911
+<v Tutor>Pharmacodynamic class and what that does to dose versus interval.
+
+227
+00:19:17.911 --> 00:19:22.960
+<v Tutor>Therapeutic drug monitoring and reassessment as renal function or modality changes.
+
+228
+00:19:23.860 --> 00:19:25.800
+<v Examiner>Let's push this further.
+
+229
+00:19:25.800 --> 00:19:33.986
+<v Examiner>Same septic patient on CVVHDF, effluent thirty millilitres per kilogram per hour, piperacillin-tazobactam by extended infusion.
+
+230
+00:19:33.986 --> 00:19:41.445
+<v Examiner>Day five, the urine output is up to one and a half millilitres per kilogram per hour and the creatinine is falling.
+
+231
+00:19:41.445 --> 00:19:48.903
+<v Examiner>And the filter has been clotting every six hours on saline flushes because of the heparin-induced thrombocytopenia.
+
+232
+00:19:48.903 --> 00:19:50.540
+<v Examiner>What do you change?
+
+233
+00:19:51.040 --> 00:19:51.958
+<v Candidate>Two things.
+
+234
+00:19:51.958 --> 00:19:57.806
+<v Candidate>For the antibiotic, renal recovery means total clearance is rising, so I'd stop assuming the CRRT dose is enough.
+
+235
+00:19:57.806 --> 00:20:07.328
+<v Candidate>I'd check a level if therapeutic drug monitoring is available, and when the circuit comes off I'd move to a normal-function dose, and watch for augmented renal clearance as sepsis resolves.
+
+236
+00:20:07.328 --> 00:20:11.919
+<v Candidate>For the circuit, saline flushes are failing and they don't treat the thrombosis anyway.
+
+237
+00:20:11.919 --> 00:20:14.529
+<v Candidate>He needs a systemic non-heparin anticoagulant.
+
+238
+00:20:14.529 --> 00:20:26.709
+<v Candidate>Argatroban is reasonable because it's hepatically cleared, starting low in the critically ill, around half to one microgram per kilogram per minute, titrated to an activated partial thromboplastin time of one and a half to three times baseline.
+
+239
+00:20:26.709 --> 00:20:30.188
+<v Candidate>Bivalirudin is the alternative but accumulates in renal failure.
+
+240
+00:20:30.188 --> 00:20:34.200
+<v Candidate>I could still add regional citrate for the circuit if his liver is working.
+
+241
+00:20:34.700 --> 00:20:35.342
+<v Examiner>Good.
+
+242
+00:20:35.342 --> 00:20:37.318
+<v Examiner>You've joined the two questions.
+
+243
+00:20:37.318 --> 00:20:39.492
+<v Examiner>That's exactly what a spiral is for.
+
+244
+00:20:39.492 --> 00:20:47.940
+<v Examiner>One thing I'd add for the marks: argatroban falsely prolongs the INR, which matters when you transition to warfarin, and there's no reversal agent for either drug.
+
+245
+00:20:48.840 --> 00:20:51.973
+<v Tutor>Revisit three, from six weeks ago, the shock block.
+
+246
+00:20:51.973 --> 00:20:56.222
+<v Tutor>This time the College turns a shock question into a toxicology question.
+
+247
+00:20:56.222 --> 00:20:59.727
+<v Tutor>The 2024 second sitting, question nineteen, word for word.
+
+248
+00:20:59.727 --> 00:21:08.011
+<v Tutor>A 45-year-old intubated patient is admitted to the ICU post intentional poly pharmacy overdose of antidepressants and antihypertensives 4 hours ago.
+
+249
+00:21:08.011 --> 00:21:13.428
+<v Tutor>Outline the specific management of catecholamine resistant vasodilatory shock in this patient.
+
+250
+00:21:13.428 --> 00:21:14.384
+<v Tutor>Ten marks.
+
+251
+00:21:14.384 --> 00:21:21.660
+<v Tutor>The examiners said candidates who did well focussed on vasodilatory shock while considering an overlap with other forms of shock.
+
+252
+00:21:21.660 --> 00:21:23.200
+<v Tutor>And then the warning.
+
+253
+00:21:23.200 --> 00:21:33.078
+<v Tutor>The answer did not require a generic approach to shock nor a confirmation of vasodilatory shock, and candidates who spent time on this aspect were less likely to score as highly.
+
+254
+00:21:33.078 --> 00:21:35.521
+<v Tutor>The highest mark was eight and a half.
+
+255
+00:21:35.521 --> 00:21:39.982
+<v Tutor>One more thing before the answer, because it's where your own marks come in.
+
+256
+00:21:39.982 --> 00:21:48.691
+<v Tutor>On the tenth of November, on the post-valve-replacement low output question, you scored four and a half, and the biggest loss was reading the haemodynamics.
+
+257
+00:21:48.691 --> 00:21:52.780
+<v Tutor>A systemic vascular resistance of seventeen hundred is high, not low.
+
+258
+00:21:52.780 --> 00:21:57.560
+<v Tutor>That patient had increased afterload and a failing left ventricle, not vasoplegia.
+
+259
+00:21:57.740 --> 00:21:59.674
+<v Tutor>So first, know your numbers.
+
+260
+00:21:59.674 --> 00:22:06.552
+<v Tutor>Normal systemic vascular resistance is roughly eight hundred to twelve hundred dyne seconds per centimetre to the fifth.
+
+261
+00:22:06.552 --> 00:22:10.743
+<v Tutor>Vasoplegia shows a low resistance with a normal or high cardiac index.
+
+262
+00:22:10.743 --> 00:22:14.342
+<v Tutor>Cardiogenic shock shows a low index with a high resistance.
+
+263
+00:22:14.342 --> 00:22:24.712
+<v Tutor>And in this overdose, both can coexist, because verapamil and diltiazem depress the myocardium while the dihydropyridines and the alpha-blocking effect of tricyclics dilate the vessels.
+
+264
+00:22:24.712 --> 00:22:27.614
+<v Tutor>An early echo tells you which you're treating.
+
+265
+00:22:27.614 --> 00:22:30.300
+<v Tutor>That's the overlap the examiners rewarded.
+
+266
+00:22:30.700 --> 00:22:35.545
+<v Tutor>Now the specific management, in tiers, which is what the College answer wanted.
+
+267
+00:22:35.545 --> 00:22:38.051
+<v Tutor>Tier one, the drug-specific measures.
+
+268
+00:22:38.051 --> 00:22:53.031
+<v Tutor>With an airway already secured and a four-hour window, activated charcoal, fifty grams down the nasogastric tube, is reasonable, and if a sustained-release calcium channel blocker is involved, whole bowel irrigation is worth considering once the gut is working.
+
+269
+00:22:53.031 --> 00:23:06.397
+<v Tutor>For a tricyclic with a QRS wider than one hundred milliseconds, sodium bicarbonate, one to two millimoles per kilogram as a bolus, repeated to a pH of 7.45 to 7.55, with ventilation adjusted so you don't undo it with a rising PaCO2.
+
+270
+00:23:06.397 --> 00:23:15.975
+<v Tutor>For a calcium channel blocker, calcium, as ten percent calcium chloride through a central line, ten to twenty millilitres, repeated, with ionised calcium monitored.
+
+271
+00:23:15.975 --> 00:23:18.760
+<v Tutor>And high-dose insulin euglycaemic therapy.
+
+272
+00:23:18.760 --> 00:23:33.462
+<v Tutor>One unit per kilogram of insulin as a bolus with dextrose, then an infusion of one unit per kilogram per hour, titrated upward, up to ten units per kilogram per hour, with a dextrose infusion and glucose and potassium checked every thirty to sixty minutes.
+
+273
+00:23:33.462 --> 00:23:34.910
+<v Tutor>Know why it works.
+
+274
+00:23:34.910 --> 00:23:40.980
+<v Tutor>A poisoned myocardium can't use fatty acids and becomes insulin resistant and carbohydrate dependent.
+
+275
+00:23:41.160 --> 00:23:43.305
+<v Tutor>Insulin is an inotrope here.
+
+276
+00:23:43.305 --> 00:23:50.275
+<v Tutor>Which means it's excellent when the problem is pump failure and weaker when the problem is pure vasodilation.
+
+277
+00:23:50.275 --> 00:23:54.625
+<v Tutor>Start it early, because it takes thirty to sixty minutes to work.
+
+278
+00:23:54.625 --> 00:23:58.319
+<v Tutor>If clonidine is in the mix, naloxone is worth a trial.
+
+279
+00:23:58.319 --> 00:24:01.476
+<v Tutor>Tier two, the non-catecholamine vasopressors.
+
+280
+00:24:01.476 --> 00:24:10.413
+<v Tutor>Vasopressin, zero point zero three units per minute, acts on V1 receptors and doesn't depend on the adrenergic pathway the poison has blocked.
+
+281
+00:24:10.413 --> 00:24:23.163
+<v Tutor>In septic shock, VASST, Russell and colleagues in 2008, found no overall mortality difference in 778 patients, 35.4 versus 39.3 percent, but it did show vasopressin is safe as a noradrenaline-sparing agent.
+
+282
+00:24:23.163 --> 00:24:26.261
+<v Tutor>Hydrocortisone, fifty milligrams six-hourly.
+
+283
+00:24:26.261 --> 00:24:34.840
+<v Tutor>Angiotensin the second, which ATHOS-3 showed raises blood pressure in catecholamine-resistant vasodilatory shock, where it is available.
+
+284
+00:24:35.240 --> 00:24:39.601
+<v Tutor>Then the nitric oxide pathway, and here's a trap built into this stem.
+
+285
+00:24:39.601 --> 00:24:47.541
+<v Tutor>Methylene blue inhibits nitric oxide synthase and guanylate cyclase, and it can restore vascular tone when everything else has failed.
+
+286
+00:24:47.541 --> 00:24:53.076
+<v Tutor>A typical dose is one to two milligrams per kilogram over twenty minutes, then an infusion.
+
+287
+00:24:53.076 --> 00:24:55.648
+<v Tutor>But this patient took antidepressants.
+
+288
+00:24:55.648 --> 00:24:59.506
+<v Tutor>What's the specific danger of methylene blue in this patient?
+
+289
+00:24:59.506 --> 00:25:00.960
+<v Tutor>Pause, and answer.
+
+290
+00:25:06.360 --> 00:25:07.844
+<v Tutor>Serotonin toxicity.
+
+291
+00:25:07.844 --> 00:25:11.582
+<v Tutor>Methylene blue is a potent inhibitor of monoamine oxidase A.
+
+292
+00:25:11.582 --> 00:25:24.391
+<v Tutor>Give it to someone loaded with a selective serotonin reuptake inhibitor, a serotonin-noradrenaline reuptake inhibitor or clomipramine, and you can precipitate severe serotonin toxicity, with hyperthermia, rigidity and clonus.
+
+293
+00:25:24.391 --> 00:25:32.582
+<v Tutor>So in this patient you'd use it only as a rescue, after weighing that risk, with temperature monitored and the serotonergic drugs identified.
+
+294
+00:25:32.582 --> 00:25:44.786
+<v Tutor>The other cautions worth a mark: it falsely lowers pulse oximetry readings, it can cause haemolysis in glucose-6-phosphate dehydrogenase deficiency, and at high doses it can paradoxically cause methaemoglobinaemia.
+
+295
+00:25:44.786 --> 00:25:49.129
+<v Tutor>The alternative nitric oxide scavenger is hydroxocobalamin, five grams.
+
+296
+00:25:49.129 --> 00:25:59.080
+<v Tutor>That one turns the urine and plasma red, interferes with colorimetric lab tests, and can trigger the blood-leak alarm on a dialysis circuit, which links back to revisit two.
+
+297
+00:25:59.080 --> 00:26:04.962
+<v Tutor>Here's a short story behind methylene blue, and it ties to the malaria question on your plan today.
+
+298
+00:26:04.962 --> 00:26:08.480
+<v Tutor>Methylene blue was synthesised as a textile dye in 1876.
+
+299
+00:26:08.660 --> 00:26:19.146
+<v Tutor>In 1891, Paul Ehrlich and Paul Guttmann noticed it stained malaria parasites, reasoned that a dye that bound the parasite might also poison it, and treated two patients with malaria.
+
+300
+00:26:19.146 --> 00:26:29.743
+<v Tutor>It's generally regarded as the first synthetic drug used to treat a human disease, and the idea behind it, a chemical that binds selectively to a target, became Ehrlich's magic bullet.
+
+301
+00:26:29.743 --> 00:26:34.324
+<v Tutor>The ICU now uses the same molecule for the opposite end of the circulation.
+
+302
+00:26:34.324 --> 00:26:41.057
+<v Tutor>It's a nice reminder that old drugs keep finding new jobs, and that every new job brings old side effects with it.
+
+303
+00:26:41.057 --> 00:26:52.261
+<v Tutor>The serotonin interaction wasn't recognised until surgeons started using methylene blue to map parathyroid glands in patients on antidepressants, and some of them woke up with serotonin toxicity.
+
+304
+00:26:52.261 --> 00:26:53.751
+<v Tutor>Tier three, rescue.
+
+305
+00:26:53.751 --> 00:27:06.059
+<v Tutor>Lipid emulsion, twenty percent, one and a half millilitres per kilogram then an infusion, for cardiovascular collapse from a lipid-soluble drug, accepting that it clogs CRRT circuits and interferes with lab results.
+
+306
+00:27:06.059 --> 00:27:07.770
+<v Tutor>Pacing for bradycardia.
+
+307
+00:27:07.770 --> 00:27:16.380
+<v Tutor>And veno-arterial ECMO, which deserves a real mention in a poisoning answer, because drug toxicity is reversible and these patients are often young.
+
+308
+00:27:16.560 --> 00:27:19.113
+<v Tutor>Refer early, before the lactate is twelve.
+
+309
+00:27:19.113 --> 00:27:21.819
+<v Tutor>And tier four, supportive care with a reason.
+
+310
+00:27:21.819 --> 00:27:34.991
+<v Tutor>Renal replacement therapy here is mainly for acidosis and electrolytes, including handling a high calcium load, not for removing tricyclics or calcium channel blockers, which are protein bound with large volumes of distribution and barely dialysable.
+
+311
+00:27:34.991 --> 00:27:39.126
+<v Tutor>Atenolol, sotalol and lithium are the dialysable exceptions worth naming.
+
+312
+00:27:39.126 --> 00:27:41.066
+<v Tutor>The one fix from this revisit.
+
+313
+00:27:41.066 --> 00:27:44.691
+<v Tutor>Don't spend a single line confirming the shock is vasodilatory.
+
+314
+00:27:44.691 --> 00:27:46.018
+<v Tutor>The stem told you.
+
+315
+00:27:46.018 --> 00:27:48.520
+<v Tutor>Go straight to drug, receptor and rescue.
+
+316
+00:27:49.420 --> 00:27:50.514
+<v Examiner>A quick probe.
+
+317
+00:27:50.514 --> 00:27:55.537
+<v Examiner>The echo shows a hyperdynamic ventricle and the systemic vascular resistance is five hundred.
+
+318
+00:27:55.537 --> 00:27:57.577
+<v Examiner>You've started high-dose insulin.
+
+319
+00:27:57.577 --> 00:27:58.820
+<v Examiner>Will it fix this?
+
+320
+00:27:59.320 --> 00:28:00.892
+<v Candidate>Probably not on its own.
+
+321
+00:28:00.892 --> 00:28:05.461
+<v Candidate>Insulin is mainly inotropic in poisoning, and this ventricle is already working hard.
+
+322
+00:28:05.461 --> 00:28:17.841
+<v Candidate>The problem is the vessels, so I'd escalate vasopressin and hydrocortisone, give calcium if a calcium channel blocker is involved, and consider methylene blue or hydroxocobalamin, being careful about serotonin toxicity with the antidepressants.
+
+323
+00:28:17.841 --> 00:28:23.000
+<v Candidate>I'd keep the insulin going in case myocardial depression develops, and I'd involve the ECMO team.
+
+324
+00:28:23.500 --> 00:28:25.221
+<v Examiner>That's a seven-plus answer.
+
+325
+00:28:25.221 --> 00:28:28.860
+<v Examiner>Notice how reading the resistance properly changed the whole plan.
+
+326
+00:28:29.760 --> 00:28:34.254
+<v Tutor>Before the round-up, the three numbers to remember from the spiral.
+
+327
+00:28:34.254 --> 00:28:40.904
+<v Tutor>Sixteen: the minimum hours a day of proning in PROSEVA, the dose that turned oxygenation into survival.
+
+328
+00:28:40.904 --> 00:28:48.274
+<v Tutor>Zero point zero three: the units per minute of vasopressin, the first non-catecholamine step in vasodilatory shock.
+
+329
+00:28:48.274 --> 00:28:57.800
+<v Tutor>And four to eight: the fold variation in antibiotic and RRT prescribing that SMARRT found, which is why on the circuit you load fully and then measure.
+
+330
+00:28:59.200 --> 00:29:01.210
+<v Tutor>Now the syllabus round-up.
+
+331
+00:29:01.210 --> 00:29:07.713
+<v Tutor>Eight items from the respiratory block, quickly but with the numbers, beyond this week's sepsis theme.
+
+332
+00:29:07.713 --> 00:29:09.605
+<v Tutor>First, veno-venous ECMO.
+
+333
+00:29:09.605 --> 00:29:11.910
+<v Tutor>It's been examined seven times.
+
+334
+00:29:11.910 --> 00:29:17.172
+<v Tutor>It's a lung replacement for oxygen and carbon dioxide, not a circulatory support.
+
+335
+00:29:17.172 --> 00:29:29.409
+<v Tutor>Blood drains from a large vein, usually the femoral, passes through a membrane oxygenator, and returns to the right atrium, usually via the internal jugular, or a single dual-lumen cannula does both.
+
+336
+00:29:29.409 --> 00:29:31.951
+<v Tutor>Three physiology points earn marks.
+
+337
+00:29:31.951 --> 00:29:42.119
+<v Tutor>Oxygenation depends on ECMO blood flow relative to the patient's own cardiac output, so a hyperdynamic septic patient may stay hypoxic despite a working oxygenator.
+
+338
+00:29:42.119 --> 00:29:45.607
+<v Tutor>Carbon dioxide clearance depends on sweep gas flow.
+
+339
+00:29:45.607 --> 00:29:54.888
+<v Tutor>And recirculation, where oxygenated blood is drawn straight back into the drainage cannula, lowers efficiency and is fixed by repositioning cannulae.
+
+340
+00:29:54.888 --> 00:29:57.489
+<v Tutor>The history is worth thirty seconds.
+
+341
+00:29:57.489 --> 00:30:02.633
+<v Tutor>The first adult survivor of prolonged extracorporeal support was reported by J.
+
+342
+00:30:02.633 --> 00:30:04.288
+<v Tutor>Donald Hill in 1972.
+
+343
+00:30:04.288 --> 00:30:15.520
+<v Tutor>Then two negative American trials, in 1979 and 1994, set the field back by a generation, largely because the circuits were crude and the patients were ventilated injuriously on ECMO.
+
+344
+00:30:15.700 --> 00:30:34.445
+<v Tutor>The revival came with better circuits, the UK CESAR trial in 2009, and the 2009 H1N1 influenza season, when the ANZ ECMO investigators reported sixty-eight patients in the Journal of the American Medical Association, and Australia and New Zealand became a reference point for the world.
+
+345
+00:30:34.445 --> 00:30:36.422
+<v Tutor>Now the trial question.
+
+346
+00:30:36.422 --> 00:30:39.482
+<v Tutor>What are the three EOLIA entry criteria?
+
+347
+00:30:39.482 --> 00:30:41.140
+<v Tutor>Pause, and answer.
+
+348
+00:30:46.540 --> 00:30:50.472
+<v Tutor>The EOLIA inclusion criteria are the numbers to know.
+
+349
+00:30:50.472 --> 00:31:03.236
+<v Tutor>A ratio below fifty for more than three hours, below eighty for more than six hours, or a pH below 7.25 with a PaCO2 of at least sixty for more than six hours, despite optimised ventilation.
+
+350
+00:31:03.236 --> 00:31:07.748
+<v Tutor>EOLIA, Combes and colleagues in 2018, randomised 249 patients.
+
+351
+00:31:07.748 --> 00:31:16.515
+<v Tutor>Sixty-day mortality was 35 percent with ECMO versus 46 percent with conventional care, a relative risk of 0.76, P equal to 0.09.
+
+352
+00:31:16.515 --> 00:31:18.062
+<v Tutor>Not significant.
+
+353
+00:31:18.062 --> 00:31:34.242
+<v Tutor>But 28 percent of the control group crossed over to rescue ECMO, which dilutes the comparison, and the 2024 American Thoracic Society ARDS guideline gives a conditional recommendation for veno-venous ECMO in selected patients with severe ARDS.
+
+354
+00:31:34.242 --> 00:31:40.947
+<v Tutor>On ECMO you ventilate gently, plateau pressure twenty-four or less, PEEP ten or more, low rates.
+
+355
+00:31:40.947 --> 00:31:49.262
+<v Tutor>Complications: bleeding, circuit thrombosis, haemolysis, oxygenator failure, cannula injury and intracranial haemorrhage.
+
+356
+00:31:49.262 --> 00:32:01.381
+<v Tutor>Remember a good candidate also needs reversibility, a short duration of high-pressure ventilation before ECMO, usually under seven days, and no contraindication to anticoagulation.
+
+357
+00:32:01.381 --> 00:32:04.540
+<v Tutor>Two practical points that examiners like.
+
+358
+00:32:04.720 --> 00:32:17.458
+<v Tutor>Anticoagulation is usually unfractionated heparin, titrated to an activated partial thromboplastin time or anti-Xa level, and many centres now run lower targets because bleeding, not circuit clotting, drives most of the harm.
+
+359
+00:32:17.458 --> 00:32:19.919
+<v Tutor>And weaning is a trial off sweep gas.
+
+360
+00:32:19.919 --> 00:32:30.033
+<v Tutor>Keep the blood flow running, turn the sweep gas down to zero, and watch the patient's own gas exchange and work of breathing on acceptable ventilator settings for several hours.
+
+361
+00:32:30.033 --> 00:32:34.680
+<v Tutor>If the PaCO2, the oxygenation and the respiratory rate hold, you decannulate.
+
+362
+00:32:35.080 --> 00:32:40.764
+<v Tutor>Second, chest imaging, together with the trauma series of chest, cervical spine and pelvic X-rays.
+
+363
+00:32:40.764 --> 00:32:44.464
+<v Tutor>Image questions are common, and the marks come from a system.
+
+364
+00:32:44.464 --> 00:32:46.233
+<v Tutor>Patient details and date.
+
+365
+00:32:46.233 --> 00:32:49.772
+<v Tutor>Projection, usually an anteroposterior supine film in ICU.
+
+366
+00:32:49.772 --> 00:32:52.614
+<v Tutor>Adequacy: rotation, inspiration, penetration.
+
+367
+00:32:52.614 --> 00:32:55.295
+<v Tutor>Then lines and tubes before anything else.
+
+368
+00:32:55.295 --> 00:32:59.531
+<v Tutor>Endotracheal tube tip about three to five centimetres above the carina.
+
+369
+00:32:59.531 --> 00:33:05.376
+<v Tutor>Central venous catheter tip at or just above the junction of the superior vena cava and right atrium.
+
+370
+00:33:05.376 --> 00:33:10.738
+<v Tutor>Nasogastric tube following the oesophagus, crossing the diaphragm and deviating to the left.
+
+371
+00:33:10.738 --> 00:33:15.350
+<v Tutor>Then the lungs, pleura, heart, mediastinum, diaphragm, bones and soft tissues.
+
+372
+00:33:15.350 --> 00:33:20.337
+<v Tutor>In a supine film, a pneumothorax collects anteriorly and shows as a deep sulcus sign.
+
+373
+00:33:20.337 --> 00:33:23.715
+<v Tutor>Lung ultrasound beats the supine film for pneumothorax.
+
+374
+00:33:23.715 --> 00:33:28.434
+<v Tutor>Absent lung sliding is suggestive, and the lung point is essentially diagnostic.
+
+375
+00:33:28.434 --> 00:33:31.115
+<v Tutor>A supine effusion doesn't make a meniscus.
+
+376
+00:33:31.115 --> 00:33:37.388
+<v Tutor>It layers posteriorly and shows as a hazy veil over the hemithorax with the vessels still visible through it.
+
+377
+00:33:37.388 --> 00:33:44.520
+<v Tutor>The commonest film the College shows is bilateral infiltrates, and the question is often, is this ARDS or cardiogenic oedema?
+
+378
+00:33:44.700 --> 00:33:55.431
+<v Tutor>Features favouring a cardiac cause are an enlarged heart, a wide vascular pedicle, upper lobe venous diversion, septal lines and effusions, with a central, perihilar distribution.
+
+379
+00:33:55.431 --> 00:34:04.382
+<v Tutor>Features favouring ARDS are a normal heart size, patchy peripheral opacities with air bronchograms, and relative sparing of the costophrenic angles.
+
+380
+00:34:04.382 --> 00:34:10.580
+<v Tutor>But the film alone can't settle it, which is why echo and the clinical story are part of the answer.
+
+381
+00:34:10.580 --> 00:34:22.343
+<v Tutor>On a lateral cervical spine film, check you can see from the skull base to the top of T1, then follow four lines, the anterior vertebral, posterior vertebral, spinolaminar and spinous process tips.
+
+382
+00:34:22.343 --> 00:34:27.393
+<v Tutor>Prevertebral soft tissue wider than about seven millimetres at C2 is suspicious.
+
+383
+00:34:27.393 --> 00:34:32.730
+<v Tutor>But CT is the standard investigation for the cervical spine after significant trauma.
+
+384
+00:34:32.730 --> 00:34:42.657
+<v Tutor>On the pelvic film, look for widening of the symphysis, the open-book injury, and remember the pelvic binder sits over the greater trochanters, not the iliac crests.
+
+385
+00:34:42.657 --> 00:34:47.420
+<v Tutor>The examiners want a confident one-line diagnosis followed by the evidence.
+
+386
+00:34:47.600 --> 00:35:00.894
+<v Tutor>This item carries nine past questions in the curriculum, more than any other in the respiratory block, and the pattern is consistent: a film or a CT slice, a short history, and a request to give the findings and the most likely diagnosis.
+
+387
+00:35:00.894 --> 00:35:07.000
+<v Tutor>Practise saying the finding before the diagnosis, out loud, because that's the order the marking follows.
+
+388
+00:35:07.400 --> 00:35:09.487
+<v Tutor>Third, pulmonary haemorrhage.
+
+389
+00:35:09.487 --> 00:35:15.016
+<v Tutor>Here I mean diffuse alveolar haemorrhage, not the big-vessel bleed of massive haemoptysis.
+
+390
+00:35:15.016 --> 00:35:23.027
+<v Tutor>The classic triad is haemoptysis, a falling haemoglobin, and diffuse infiltrates, but haemoptysis is absent in a substantial minority.
+
+391
+00:35:23.027 --> 00:35:27.879
+<v Tutor>The diagnostic test, and a likely pause-and-answer, is bronchoalveolar lavage.
+
+392
+00:35:27.879 --> 00:35:29.853
+<v Tutor>What's the classic finding?
+
+393
+00:35:29.853 --> 00:35:31.320
+<v Tutor>Pause, and answer.
+
+394
+00:35:36.720 --> 00:35:44.383
+<v Tutor>Sequential aliquots return progressively more blood-stained fluid, and a high proportion of haemosiderin-laden macrophages.
+
+395
+00:35:44.383 --> 00:35:52.982
+<v Tutor>If you can measure it, the carbon monoxide transfer coefficient is raised, because there's blood in the alveoli to take up carbon monoxide.
+
+396
+00:35:52.982 --> 00:35:54.971
+<v Tutor>The causes come in groups.
+
+397
+00:35:54.971 --> 00:35:59.768
+<v Tutor>Vasculitis, granulomatosis with polyangiitis and microscopic polyangiitis.
+
+398
+00:35:59.768 --> 00:36:02.693
+<v Tutor>Anti-glomerular basement membrane disease.
+
+399
+00:36:02.693 --> 00:36:03.512
+<v Tutor>Lupus.
+
+400
+00:36:03.512 --> 00:36:07.314
+<v Tutor>Drugs, including anticoagulants, amiodarone, and cocaine.
+
+401
+00:36:07.314 --> 00:36:09.771
+<v Tutor>Coagulopathy and thrombocytopenia.
+
+402
+00:36:09.771 --> 00:36:11.175
+<v Tutor>Mitral stenosis.
+
+403
+00:36:11.175 --> 00:36:14.276
+<v Tutor>And haematopoietic stem cell transplantation.
+
+404
+00:36:14.276 --> 00:36:26.736
+<v Tutor>A haemorrhage with renal failure is pulmonary-renal syndrome until proven otherwise, and the screen is ANCA, anti-GBM antibody, antinuclear antibodies, complement and a urine microscopy for red cell casts.
+
+405
+00:36:26.736 --> 00:36:35.803
+<v Tutor>That's the same autoimmune screen that cost you marks in October on the non-resolving pneumonia question, so this is a chance to make it automatic.
+
+406
+00:36:35.803 --> 00:36:47.327
+<v Tutor>Treatment is supportive ventilation with PEEP, correction of coagulopathy, and for immune causes, pulse methylprednisolone one gram daily for three days, then cyclophosphamide or rituximab.
+
+407
+00:36:47.327 --> 00:36:50.720
+<v Tutor>Plasma exchange is indicated for anti-GBM disease.
+
+408
+00:36:50.900 --> 00:36:56.061
+<v Tutor>Keep this separate in your head from massive haemoptysis, examined in 2017 and 2022.
+
+409
+00:36:56.061 --> 00:37:04.756
+<v Tutor>That's a big-vessel bleed, from the bronchial arteries in about ninety percent of cases, from bronchiectasis, tuberculosis, aspergilloma or tumour.
+
+410
+00:37:04.756 --> 00:37:11.320
+<v Tutor>Definitions vary, but the number that matters is small, because patients die of asphyxia, not exsanguination.
+
+411
+00:37:11.320 --> 00:37:15.920
+<v Tutor>The anatomical dead space is only about one hundred and fifty millilitres.
+
+412
+00:37:15.920 --> 00:37:22.652
+<v Tutor>So the priorities are: position the patient with the bleeding side down, protect the good lung, and get control.
+
+413
+00:37:22.652 --> 00:37:33.199
+<v Tutor>Lung isolation means a large single-lumen tube advanced into the main bronchus of the non-bleeding side, a bronchial blocker, or a double-lumen tube if an expert can place it fast.
+
+414
+00:37:33.199 --> 00:37:38.865
+<v Tutor>Then bronchoscopy to localise, and bronchial artery embolisation, which controls most bleeds.
+
+415
+00:37:38.865 --> 00:37:41.950
+<v Tutor>Surgery is for failure or for specific lesions.
+
+416
+00:37:41.950 --> 00:37:45.260
+<v Tutor>Correct coagulopathy, and consider tranexamic acid.
+
+417
+00:37:45.660 --> 00:37:48.822
+<v Tutor>Fourth, interstitial lung disease in the ICU.
+
+418
+00:37:48.822 --> 00:37:53.892
+<v Tutor>The usual scenario is an acute exacerbation of idiopathic pulmonary fibrosis.
+
+419
+00:37:53.892 --> 00:37:55.145
+<v Tutor>Three points.
+
+420
+00:37:55.145 --> 00:38:07.136
+<v Tutor>First, the differential: infection, pulmonary embolism, heart failure, pneumothorax and drug toxicity, amiodarone, methotrexate, nitrofurantoin and bleomycin, before calling it an exacerbation.
+
+421
+00:38:07.136 --> 00:38:10.118
+<v Tutor>Second, ventilating fibrotic lung is hard.
+
+422
+00:38:10.118 --> 00:38:15.547
+<v Tutor>Compliance is very low, plateau pressures rise fast, and pneumothorax risk is high.
+
+423
+00:38:15.547 --> 00:38:23.541
+<v Tutor>Hospital mortality for ventilated patients with an exacerbation of pulmonary fibrosis is very high, often reported above half.
+
+424
+00:38:23.541 --> 00:38:26.404
+<v Tutor>Third, decisions about ceilings of care.
+
+425
+00:38:26.404 --> 00:38:30.819
+<v Tutor>Ideally before intubation, in the context of transplant candidacy.
+
+426
+00:38:30.819 --> 00:38:36.784
+<v Tutor>ECMO is generally only a bridge to transplant in a patient already listed or being assessed.
+
+427
+00:38:36.784 --> 00:38:41.198
+<v Tutor>Pulse corticosteroids are commonly used, but the evidence is weak.
+
+428
+00:38:41.198 --> 00:38:45.851
+<v Tutor>Antifibrotic therapy, nintedanib or pirfenidone, is usually continued.
+
+429
+00:38:45.851 --> 00:38:54.740
+<v Tutor>If you're given a CT, the typical exacerbation picture is new bilateral ground-glass change on a background of reticulation and honeycombing.
+
+430
+00:38:54.920 --> 00:39:07.065
+<v Tutor>And if you're asked how to ventilate, the answer is the ARDS strategy, low tidal volume and modest PEEP, accepting hypercapnia, because fibrotic lung doesn't recruit and high PEEP just overdistends the little normal lung that's left.
+
+431
+00:39:07.065 --> 00:39:12.760
+<v Tutor>The examiner wants the balance: diagnose the reversible, and lead an honest conversation about prognosis.
+
+432
+00:39:13.160 --> 00:39:15.399
+<v Tutor>Fifth, pulmonary vasodilators.
+
+433
+00:39:15.399 --> 00:39:18.994
+<v Tutor>Examined in 2019 and again in the 2025 first sitting.
+
+434
+00:39:18.994 --> 00:39:22.648
+<v Tutor>Start with the mechanism, because it's the first mark.
+
+435
+00:39:22.648 --> 00:39:30.014
+<v Tutor>Nitric oxide activates soluble guanylate cyclase in vascular smooth muscle, cyclic GMP rises, and the muscle relaxes.
+
+436
+00:39:30.014 --> 00:39:34.492
+<v Tutor>Prostacyclin works through a different second messenger, cyclic AMP.
+
+437
+00:39:34.492 --> 00:39:39.914
+<v Tutor>Sildenafil stops cyclic GMP being broken down, by inhibiting phosphodiesterase five.
+
+438
+00:39:39.914 --> 00:39:45.335
+<v Tutor>Milrinone stops cyclic AMP being broken down, by inhibiting phosphodiesterase three.
+
+439
+00:39:45.335 --> 00:39:56.591
+<v Tutor>Inhaled nitric oxide relaxes pulmonary vessels only in ventilated lung units, so it improves ventilation perfusion matching and lowers pulmonary pressure without systemic hypotension.
+
+440
+00:39:56.591 --> 00:39:59.655
+<v Tutor>Usual dose five to twenty parts per million.
+
+441
+00:39:59.655 --> 00:40:08.377
+<v Tutor>In ARDS it improves oxygenation transiently, about a day, without a survival benefit, and meta-analyses link it to more acute kidney injury.
+
+442
+00:40:08.377 --> 00:40:14.918
+<v Tutor>Monitor methaemoglobin and nitrogen dioxide, and wean slowly because of rebound pulmonary hypertension.
+
+443
+00:40:14.918 --> 00:40:18.100
+<v Tutor>Inhaled epoprostenol is a cheaper alternative.
+
+444
+00:40:18.100 --> 00:40:29.120
+<v Tutor>Where vasodilators do earn their place is acute right ventricular failure: after cardiac surgery, in pulmonary embolism, as a bridge to ECMO, and in pulmonary hypertension crises.
+
+445
+00:40:29.300 --> 00:40:35.817
+<v Tutor>The systemic options are sildenafil and milrinone, which help the right ventricle but can drop systemic pressure.
+
+446
+00:40:35.817 --> 00:40:44.919
+<v Tutor>In any right ventricular failure answer, remember the principle: keep systemic pressure above pulmonary pressure, because right coronary perfusion depends on it.
+
+447
+00:40:44.919 --> 00:40:47.235
+<v Tutor>The rest of the framework is short.
+
+448
+00:40:47.235 --> 00:40:54.452
+<v Tutor>Optimise preload, which usually means less fluid, not more, because a dilated right ventricle pushes the septum into the left.
+
+449
+00:40:54.452 --> 00:40:57.037
+<v Tutor>Keep sinus rhythm and a reasonable rate.
+
+450
+00:40:57.037 --> 00:41:00.969
+<v Tutor>Support contractility with dobutamine, milrinone or levosimendan.
+
+451
+00:41:00.969 --> 00:41:07.486
+<v Tutor>Reduce right ventricular afterload by correcting hypoxia, hypercapnia and acidosis and limiting plateau pressure.
+
+452
+00:41:07.486 --> 00:41:10.340
+<v Tutor>And know when to call for mechanical support.
+
+453
+00:41:10.740 --> 00:41:13.819
+<v Tutor>Sixth, fibrinolytics in pulmonary embolism.
+
+454
+00:41:13.819 --> 00:41:15.510
+<v Tutor>Risk stratify first.
+
+455
+00:41:15.510 --> 00:41:29.458
+<v Tutor>In the European framework, high-risk embolism means shock or cardiac arrest, and that gets systemic thrombolysis, alteplase one hundred milligrams over two hours, or an accelerated regimen in arrest, unless contraindicated.
+
+456
+00:41:29.458 --> 00:41:37.489
+<v Tutor>Intermediate-high risk means a normotensive patient with both right ventricular dysfunction on imaging and a raised troponin.
+
+457
+00:41:37.489 --> 00:41:43.950
+<v Tutor>That group gets anticoagulation and close monitoring, with rescue thrombolysis if they deteriorate.
+
+458
+00:41:43.950 --> 00:41:47.512
+<v Tutor>The trial to quote is PEITHO, 2014, 1,005 patients.
+
+459
+00:41:47.512 --> 00:42:00.253
+<v Tutor>Tenecteplase reduced death or haemodynamic decompensation, 2.6 versus 5.6 percent, but at the cost of major extracranial bleeding, 6.3 versus 1.2 percent, and haemorrhagic stroke, 2.4 versus 0.2 percent.
+
+460
+00:42:00.253 --> 00:42:15.831
+<v Tutor>The absolute contraindications to name are previous haemorrhagic stroke, ischaemic stroke in the last six months, a central nervous system tumour, major trauma, surgery or head injury in the last three weeks, active bleeding and a bleeding diathesis.
+
+461
+00:42:15.831 --> 00:42:26.700
+<v Tutor>In cardiac arrest from presumed pulmonary embolism, most contraindications become relative, and you continue CPR for sixty to ninety minutes after the drug before stopping.
+
+462
+00:42:26.880 --> 00:42:34.530
+<v Tutor>When thrombolysis is contraindicated or has failed, the options are catheter-directed therapy, surgical embolectomy, and VA ECMO.
+
+463
+00:42:34.530 --> 00:42:53.738
+<v Tutor>Catheter-directed therapy, either aspiration thrombectomy or low-dose local thrombolysis, gives a fraction of the systemic dose and is increasingly used in the intermediate-high group, but the large outcome trials are still reporting, so in an answer it belongs as an option for patients at high bleeding risk, at centres that offer it.
+
+464
+00:42:53.738 --> 00:43:07.921
+<v Tutor>One update: in February 2026 the first American Heart Association and American College of Cardiology acute pulmonary embolism guideline was published, and it retires the words massive and submassive in favour of a graded clinical category system.
+
+465
+00:43:07.921 --> 00:43:13.840
+<v Tutor>In the exam, using the European risk classes and naming them accurately will still earn the marks.
+
+466
+00:43:14.240 --> 00:43:23.831
+<v Tutor>Seventh, obstructive sleep apnoea, which reaches ICU in two ways: the post-operative patient on opioids, and the obese patient with hypercapnic failure.
+
+467
+00:43:23.831 --> 00:43:39.837
+<v Tutor>Screen with a tool like STOP-BANG, where snoring, tiredness, observed apnoeas, high blood pressure, a body mass index over thirty-five, age over fifty, a neck circumference over forty centimetres and male sex each score a point, and five or more is high risk.
+
+468
+00:43:39.837 --> 00:43:42.475
+<v Tutor>The ICU management points are these.
+
+469
+00:43:42.475 --> 00:43:47.270
+<v Tutor>Continue the patient's own CPAP after extubation, ideally straight away.
+
+470
+00:43:47.270 --> 00:43:52.126
+<v Tutor>Minimise opioids and sedatives and use regional and multimodal analgesia.
+
+471
+00:43:52.126 --> 00:43:57.761
+<v Tutor>Extubate fully awake, sitting up, and consider extubating to non-invasive ventilation.
+
+472
+00:43:57.761 --> 00:44:10.530
+<v Tutor>And distinguish obstructive sleep apnoea from obesity hypoventilation syndrome, where a body mass index over thirty comes with daytime hypercapnia, a PaCO2 above forty-five, and often a raised bicarbonate.
+
+473
+00:44:10.530 --> 00:44:21.200
+<v Tutor>That patient needs bilevel ventilation, not just CPAP, and careful oxygen titration to a saturation of 88 to 92 percent, because liberal oxygen worsens their hypercapnia.
+
+474
+00:44:21.600 --> 00:44:29.309
+<v Tutor>Eighth, respiratory function tests, a level-two item but examined seven times, usually as a flow-volume loop to interpret.
+
+475
+00:44:29.309 --> 00:44:31.918
+<v Tutor>Learn the three upper airway shapes.
+
+476
+00:44:31.918 --> 00:44:40.161
+<v Tutor>A fixed obstruction, such as tracheal stenosis after a tracheostomy, flattens both the inspiratory and expiratory limbs into a box.
+
+477
+00:44:40.161 --> 00:44:51.191
+<v Tutor>A variable extrathoracic obstruction, such as vocal cord palsy, flattens the inspiratory limb, because the negative pressure of inspiration sucks the extrathoracic airway closed.
+
+478
+00:44:51.191 --> 00:45:02.754
+<v Tutor>A variable intrathoracic obstruction, such as tracheomalacia or a tumour in the lower trachea, flattens the expiratory limb, because positive pleural pressure in expiration compresses it.
+
+479
+00:45:02.754 --> 00:45:04.593
+<v Tutor>Then the lung patterns.
+
+480
+00:45:04.593 --> 00:45:14.081
+<v Tutor>Obstructive disease gives a scooped, concave expiratory limb, with a ratio of forced expiratory volume in one second to forced vital capacity below 0.7.
+
+481
+00:45:14.081 --> 00:45:20.604
+<v Tutor>Restrictive disease gives a tall, narrow loop with a preserved or high ratio and reduced lung volumes.
+
+482
+00:45:20.604 --> 00:45:22.146
+<v Tutor>Then gas transfer.
+
+483
+00:45:22.146 --> 00:45:28.669
+<v Tutor>A low carbon monoxide transfer suggests emphysema, interstitial disease or pulmonary vascular disease.
+
+484
+00:45:28.669 --> 00:45:34.480
+<v Tutor>A high one suggests alveolar haemorrhage or polycythaemia, which links back to item three.
+
+485
+00:45:34.880 --> 00:45:36.528
+<v Tutor>That's today's spiral.
+
+486
+00:45:36.528 --> 00:45:39.164
+<v Tutor>One thing to do before the next episode.
+
+487
+00:45:39.164 --> 00:45:45.975
+<v Tutor>Tonight, without notes, write the two-minute answer to the prone positioning question, part a only, as a discussion.
+
+488
+00:45:45.975 --> 00:45:51.742
+<v Tutor>Three effects, each linked to ARDS pathophysiology, and one sentence on PROSEVA with its numbers.
+
+489
+00:45:51.742 --> 00:45:54.654
+<v Tutor>Then check it against the College's top band.
+
+490
+00:45:54.654 --> 00:45:59.377
+<v Tutor>And close today's long day on Study HQ, so the next revisit knows how you did.
+
+491
+00:45:59.377 --> 00:46:01.080
+<v Tutor>Good luck with the set.
