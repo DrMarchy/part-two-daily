@@ -1,5 +1,180 @@
 [
  {
+  "date": "2026-12-07",
+  "title": "Neuro I primer: the acute brain, brain death and the craniectomy trials",
+  "description": "Week 9 primer for CICM Part Two: severe TBI with the Brain Trauma Foundation and SIBICC numbers, subarachnoid and intracerebral haemorrhage, stroke, and the brain death framework, with the story of coma dépassé. DECRA and RESCUEicp, exam practice on 2008.1 Q5 brain death signs, and a round-up of status epilepticus, CT, CSF and lumbar puncture, post-neurosurgical care and cerebral protection.",
+  "file": "episodes/2026-12-07.mp3",
+  "bytes": 8776291,
+  "seconds": 2193.8,
+  "vtt": "episodes/2026-12-07.vtt",
+  "page": "episodes/2026-12-07.html",
+  "notes": {
+   "resources": [
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 78: Severe head injuries, pp 2967 to 2986",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 62: Acute cerebrovascular complications, pp 2474 to 2504",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 14: The determination of death in ICU, pp 421 to 435",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 59: Disorders of consciousness, pp 2382 to 2412",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 61: Status epilepticus, pp 2441 to 2463",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 63: Meningitis and encephalomyelitis, pp 2508 to 2537",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 64: Neuromonitoring, pp 2541 to 2571",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 75: Management of the post-operative neurosurgical patient, pp 2893 to 2906",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9e, Chapter 60: Cerebral protection, pp 2418 to 2435",
+     "url": null
+    },
+    {
+     "group": "Guidelines",
+     "label": "Brain Trauma Foundation: Guidelines for the Management of Severe TBI, 4th edition (2016), executive summary",
+     "url": "https://braintrauma.org/s/Management_of_Severe_TBI_ExecSmry_4th_Edition.pdf"
+    },
+    {
+     "group": "Guidelines",
+     "label": "ANZICS Statement on Death and Organ Donation, edition 4.1",
+     "url": "https://www.donatelife.gov.au/sites/default/files/2022-01/anzics-statement-on-death-and-organ-donation-4.1.pdf"
+    },
+    {
+     "group": "Guidelines",
+     "label": "SIBICC consensus on tiered management of severe TBI (2019)",
+     "url": null
+    },
+    {
+     "group": "Guidelines",
+     "label": "AHA/ASA guideline for aneurysmal subarachnoid haemorrhage (2023); Neurocritical Care Society SAH guidelines (2023)",
+     "url": null
+    },
+    {
+     "group": "Guidelines",
+     "label": "AHA/ASA guideline for spontaneous intracerebral haemorrhage (2022)",
+     "url": null
+    },
+    {
+     "group": "Landmark trials",
+     "label": "DECRA: Cooper et al. Decompressive craniectomy in diffuse traumatic brain injury. NEJM 2011",
+     "url": "https://doi.org/10.1056/NEJMoa1102077"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "RESCUEicp: Hutchinson et al. Trial of decompressive craniectomy for traumatic intracranial hypertension. NEJM 2016",
+     "url": "https://doi.org/10.1056/NEJMoa1605215"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "Landmark Studies in Critical Care, Chapters 21 (DECRA) and 22 (RESCUEicp); Controversies in Critical Care, Chapter 31 (Decompressive craniectomy in TBI)",
+     "url": null
+    },
+    {
+     "group": "Past College questions",
+     "label": "2020.2 Q20: Uraemia; sources of error in blood gas analysis (your mark 5.5)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2020-paper-2-saqs/question-201"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2008.1 Q5: Clinical testing for brain death",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2008-paper-1-saqs/question-5"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2012.2 Q17: Clinical testing for brain death",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2012-paper-2-saqs/question-17"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2016.1 Q15: Brain death: pre-conditions, clinical and radiological testing",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2016-paper-1-saqs/question-15"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2023.1 Q5: Management of raised intracranial pressure",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2023-paper-1-saqs/question-5"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2013.2 Q2: Monitoring for vasospasm following SAH",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2013-paper-2-saqs/question-2"
+    },
+    {
+     "group": "Further reading",
+     "label": "Greer et al. Determination of Brain Death/Death by Neurologic Criteria: The World Brain Death Project. JAMA 2020",
+     "url": "https://doi.org/10.1001/jama.2020.11586"
+    },
+    {
+     "group": "Further reading",
+     "label": "Pediatric and Adult Brain Death/Death by Neurologic Criteria Consensus Guideline. Neurology 2023",
+     "url": "https://doi.org/10.1212/WNL.0000000000207740"
+    }
+   ],
+   "takeaways": [
+    "Acid-base revisit fix: write the albumin-corrected anion gap as a number before any diagnosis; in 2020.2 Q20.1 it is 19 raw, about 22 corrected.",
+    "Severe TBI (BTF 4th ed 2016): treat ICP above 22 mmHg, CPP 60 to 70, SBP at least 100 (age 50 to 69) or 110 (15 to 49 and over 70); no steroids, no prophylactic hyperventilation, no prophylactic hypothermia.",
+    "SAH: secure the aneurysm early, nimodipine 60 mg every 4 hours for 21 days, euvolaemia not triple H; TCD MCA velocity above 200 cm/s or Lindegaard ratio above 3 suggests vasospasm.",
+    "ICH (AHA 2022): target SBP about 140 and avoid below 130; reverse warfarin with 4-factor PCC plus 10 mg IV vitamin K, dabigatran with idarucizumab 5 g.",
+    "Brain death (ANZICS 4.1): preconditions, 4 hours observation (24 hours after hypoxic injury), apnoea test PaCO2 above 60 mmHg with pH below 7.30, two practitioners; if clinical testing is incomplete, show absent intracranial blood flow.",
+    "DECRA: early bifrontal craniectomy for ICP above 20 worsened 6-month function (unfavourable OR 2.21); RESCUEicp: last-tier craniectomy for ICP above 25 cut 6-month mortality from 48.9 to 26.9 percent but with more severe disability.",
+    "2008.1 Q5: a seizure or any eye movement excludes brain death; spinal reflexes, the Lazarus sign and tachycardia during apnoea are compatible. Ask which level of the nervous system produced each sign.",
+    "Status epilepticus: treat at 5 minutes; midazolam 10 mg IM, then levetiracetam 60 mg/kg (max 4.5 g), valproate 40 mg/kg or fosphenytoin 20 mg PE/kg (ESETT: equal efficacy)."
+   ],
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Introduction"
+    },
+    {
+     "start": 49.08,
+     "title": "Last week"
+    },
+    {
+     "start": 162.62,
+     "title": "This week: Neuro I, the acute brain"
+    },
+    {
+     "start": 1152.54,
+     "title": "Landmark trials"
+    },
+    {
+     "start": 1352.1,
+     "title": "Exam practice"
+    },
+    {
+     "start": 1676.76,
+     "title": "Syllabus round-up"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-05",
   "title": "Spiral review: proning in septic ARDS, antimicrobials on CRRT, poisoned vasoplegia",
   "description": "A spiral review: prone positioning in severe ARDS with septic shock (2024.2 Q25) and the forty-year story behind PROSEVA; antimicrobial loading and maintenance dosing on CVVHDF (2018.2 Q4) with the ANZICS SMARRT study; and catecholamine-resistant vasodilatory shock after antidepressant and antihypertensive overdose (2024.2 Q19), including the methylene blue serotonin trap. Round-up: VV ECMO and EOLIA, chest imaging, diffuse alveolar haemorrhage, ILD, pulmonary vasodilators, and thrombolysis in PE.",
