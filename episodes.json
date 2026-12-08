@@ -1,5 +1,137 @@
 [
  {
+  "date": "2026-12-09",
+  "title": "Deep dive: meningitis, encephalitis and reading the CSF",
+  "description": "A consultant-level deep dive on bacterial meningitis, viral and autoimmune encephalitis, and cerebrospinal fluid interpretation, built on Oh's chapter 63, the ESCMID 2016 and WHO 2025 meningitis guidelines, and the International Encephalitis Consortium and Graus criteria. Trials: Brochard 1995 NIV in COPD, Mourvillier 2013 hypothermia, Thwaites 2004 TB meningitis dexamethasone and Whitley 1986 aciclovir. Exam practice on 2015.1 Q11, which only 9 percent passed.",
+  "file": "episodes/2026-12-09.mp3",
+  "bytes": 9647848,
+  "seconds": 2411.7,
+  "vtt": "episodes/2026-12-09.vtt",
+  "page": "episodes/2026-12-09.html",
+  "notes": {
+   "resources": [
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th edition. Chapter 63: Meningitis and encephalomyelitis, pp 2508-2537",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th edition. Chapter 64: Neuromonitoring (status epilepticus and seizure disorders section), pp 2541-2571",
+     "url": null
+    },
+    {
+     "group": "Guidelines",
+     "label": "ESCMID guideline: diagnosis and treatment of acute bacterial meningitis. van de Beek et al. Clin Microbiol Infect 2016",
+     "url": "https://doi.org/10.1016/j.cmi.2016.01.007"
+    },
+    {
+     "group": "Guidelines",
+     "label": "WHO guidelines on meningitis diagnosis, treatment and care (April 2025)",
+     "url": "https://www.who.int/publications/i/item/9789240108042"
+    },
+    {
+     "group": "Guidelines",
+     "label": "International Encephalitis Consortium case definitions. Venkatesan et al. Clin Infect Dis 2013",
+     "url": "https://doi.org/10.1093/cid/cit458"
+    },
+    {
+     "group": "Guidelines",
+     "label": "Autoimmune encephalitis criteria. Graus et al. A clinical approach to diagnosis of autoimmune encephalitis. Lancet Neurol 2016",
+     "url": "https://doi.org/10.1016/S1474-4422(15)00401-9"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "Brochard et al. Noninvasive ventilation for acute exacerbations of COPD. N Engl J Med 1995 (Landmark Studies in Critical Care ch 9)",
+     "url": "https://doi.org/10.1056/NEJM199509283331301"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "Mourvillier et al. Induced hypothermia in severe bacterial meningitis. JAMA 2013",
+     "url": "https://doi.org/10.1001/jama.2013.280506"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "Thwaites et al. Dexamethasone for tuberculous meningitis in adolescents and adults. N Engl J Med 2004",
+     "url": "https://doi.org/10.1056/NEJMoa040573"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "Whitley et al. Vidarabine versus acyclovir therapy in herpes simplex encephalitis. N Engl J Med 1986",
+     "url": "https://doi.org/10.1056/NEJM198601163140303"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2015.1 Q11: Meningitis (pathogens, empirical therapy, steroids; pass rate 9%)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2015-paper-1-saqs/question-11"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2019.1 Q6: Meningitis (TBM CSF, EVD ventriculitis, CT before LP)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2019-paper-1-saqs/question-61"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2026.1 Q2: Viral vs autoimmune encephalitis",
+     "url": null
+    },
+    {
+     "group": "Past College questions",
+     "label": "2013.1 Q9: Pneumococcal meningitis after splenectomy",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2013-paper-1-saqs/question-9"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2022.1 Q12: Autoimmune encephalitis",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2022-paper-1-saqs/question-12"
+    },
+    {
+     "group": "Further reading",
+     "label": "van de Beek et al. Community-acquired bacterial meningitis. Lancet 2021",
+     "url": "https://doi.org/10.1016/S0140-6736(21)00883-7"
+    },
+    {
+     "group": "Further reading",
+     "label": "Infectious meningitis and encephalitis: a primer for acute care practitioners. J Intensive Care Soc 2026",
+     "url": "https://doi.org/10.1177/17511437261437982"
+    },
+    {
+     "group": "Further reading",
+     "label": "Domingo et al. Standing on the shoulders of giants (history of meningococcal treatment). Lancet Infect Dis 2019",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7106525/"
+    }
+   ],
+   "takeaways": [
+    "Listeria is cephalosporin-resistant: add benzylpenicillin 2.4 g IV 4-hourly (or amoxicillin 2 g 4-hourly) in neonates, adults over about 50, pregnancy and the immunosuppressed, and only 9 percent passed 2015.1 Q11, largely on organisms and drugs by host.",
+    "Empirical adult regimen: ceftriaxone 2 g IV 12-hourly, plus vancomycin until pneumococcal susceptibility is known, within the first hour and never delayed for CT.",
+    "CT before LP only with focal deficit, new seizures, GCS below 10, papilloedema or severe immunocompromise (ESCMID 2016, WHO 2025).",
+    "Dexamethasone 10 mg IV 6-hourly for 4 days, before or with the first antibiotic dose; WHO 2025 advises against it in meningococcal epidemics and found no proven benefit in advanced HIV.",
+    "Bacterial CSF: neutrophils, protein above 1 g/L, CSF to serum glucose below 0.4; allow about 1 white cell per 500 to 1000 red cells for blood, which does not exclude infection.",
+    "HSV encephalitis: aciclovir 10 mg/kg IV 8-hourly for 14 to 21 days on suspicion; repeat LP at 3 to 7 days if early PCR is negative (Whitley 1986: mortality 28 versus 54 percent with vidarabine).",
+    "Induced hypothermia to 32 to 34 degrees in comatose bacterial meningitis increased 3-month mortality, 51 versus 31 percent (Mourvillier 2013).",
+    "Brochard 1995: NIV in hypercapnic COPD cut intubation 26 versus 74 percent and in-hospital mortality 9 versus 29 percent."
+   ],
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Introduction"
+    },
+    {
+     "start": 47.68,
+     "title": "Tutorial: meningitis, encephalitis and the CSF"
+    },
+    {
+     "start": 1473.3,
+     "title": "Landmark trials"
+    },
+    {
+     "start": 1866.7,
+     "title": "Exam practice"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-07",
   "title": "Neuro I primer: the acute brain, brain death and the craniectomy trials",
   "description": "Week 9 primer for CICM Part Two: severe TBI with the Brain Trauma Foundation and SIBICC numbers, subarachnoid and intracerebral haemorrhage, stroke, and the brain death framework, with the story of coma dépassé. DECRA and RESCUEicp, exam practice on 2008.1 Q5 brain death signs, and a round-up of status epilepticus, CT, CSF and lumbar puncture, post-neurosurgical care and cerebral protection.",
