@@ -1,5 +1,177 @@
 [
  {
+  "date": "2026-12-12",
+  "title": "Spiral review: necrotising fasciitis meets the kidney, the high SMR, and the osmolar gap in the injured brain",
+  "description": "A Saturday spiral review. Necrotising fasciitis returns with streptococcal toxic shock, rhabdomyolysis, hyperkalaemia and DIC; the 2026.1 high-SMR question returns with a neurotrauma twist; the TURP syndrome osmolar gap is carried into mannitol and cerebral salt wasting after subarachnoid haemorrhage; and neurogenic stunned myocardium links the ECG to the brain. Journal watch on intraoperative dobutamine in septic shock, and a round-up of cryptococcus, multiple organ dysfunction, toxoplasmosis, botulism, obstructive sleep apnoea and respiratory function tests.",
+  "file": "episodes/2026-12-12.mp3",
+  "bytes": 11130809,
+  "seconds": 2782.5,
+  "vtt": "episodes/2026-12-12.vtt",
+  "page": "episodes/2026-12-12.html",
+  "notes": {
+   "resources": [
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9th edition, chapter 22, Severe soft-tissue infections, pages 648 to 663",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9th edition, chapter 10, Severity scoring and outcome prediction, pages 310 to 346",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9th edition, chapter 58, Fluid and electrolyte therapy, pages 2326 to 2374 (TURP syndrome, page 2330)",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9th edition, chapter 62, Acute cerebrovascular complications, pages 2474 to 2504",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's 9th edition, chapter 78, Severe head injuries, pages 2967 to 2986",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Round-up: chapter 19 Fungal infection (544 to 570); chapter 16 Multi-organ dysfunction syndrome (464 to 489); chapter 85 The immunocompromised host (3190 to 3205); chapter 67 Neuromuscular disorders (2653 to 2681); chapter 84 Obesity (3161 to 3180); chapter 38 Respiratory monitoring (1498 to 1551)",
+     "url": null
+    },
+    {
+     "group": "Guidelines",
+     "label": "IDSA practice guidelines for skin and soft tissue infections, 2014 update (Stevens, Clin Infect Dis 2014)",
+     "url": "https://doi.org/10.1093/cid/ciu296"
+    },
+    {
+     "group": "Guidelines",
+     "label": "European clinical practice guideline on diagnosis and treatment of hyponatraemia, 2014 (Spasovski, Eur J Endocrinol 2014)",
+     "url": "https://doi.org/10.1530/EJE-13-1020"
+    },
+    {
+     "group": "Guidelines",
+     "label": "AHA/ASA 2023 guideline for aneurysmal subarachnoid haemorrhage",
+     "url": "https://doi.org/10.1161/STR.0000000000000436"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "INSTINCT: Madsen et al. Immunoglobulin G for patients with necrotising soft tissue infection. Intensive Care Med 2017",
+     "url": "https://doi.org/10.1007/s00134-017-4786-0"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "LRINEC: Wong et al. The LRINEC score: a tool for distinguishing necrotizing fasciitis from other soft tissue infections. Crit Care Med 2004",
+     "url": "https://doi.org/10.1097/01.CCM.0000129486.35458.7D"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "AMBITION-cm: Jarvis et al. Single-dose liposomal amphotericin B treatment for cryptococcal meningitis. N Engl J Med 2022",
+     "url": "https://doi.org/10.1056/NEJMoa2111904"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2026.1 Q3: The Standardised Mortality Ratio (your mark 5)",
+     "url": null
+    },
+    {
+     "group": "Past College questions",
+     "label": "2009.2 Q21: Isoosmolar hyponatraemia, TURP syndrome (your marks 3 and 5)",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2009-paper-2-saqs/question-21"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2021.1 Q27: Necrotising fasciitis with group A streptococcus",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2021-paper-1-saqs/question-27"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2016.2 Q2: Necrotising fasciitis",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2016-paper-2-saqs/question-2"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2011.1 Q24: Necrotising fasciitis",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2011-paper-1-saqs/question-24"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2015.2 Q24: The Standardised Mortality Ratio",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2015-paper-2-saqs/question-24"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2007.1 Q22: The Standardised Mortality Ratio",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2007-paper-1-saqs/question-22"
+    },
+    {
+     "group": "Journal watch",
+     "label": "The Bottom Line: Intraoperative dobutamine plus norepinephrine to prevent postoperative AKI in septic shock",
+     "url": "https://www.thebottomline.org.uk/blog/ebm/intraoperative-dobutamine-plus-norepinephrine-to-prevent-postoperative-acute-kidney-injury-in-septic-shock/"
+    },
+    {
+     "group": "Journal watch",
+     "label": "Critical Care Reviews: Dobutamine trial",
+     "url": "https://criticalcarereviews.com/sepsis/dobutamine-trial"
+    },
+    {
+     "group": "Journal watch",
+     "label": "Chinese Perioperative Septic Shock Investigators. Intraoperative dobutamine plus norepinephrine to prevent postoperative AKI in septic shock. JAMA 2026",
+     "url": "https://doi.org/10.1001/jama.2026.21322"
+    },
+    {
+     "group": "Further reading",
+     "label": "Necrotizing skin and soft-tissue infections in the intensive care unit. Clin Microbiol Infect 2020",
+     "url": "https://doi.org/10.1016/j.cmi.2019.06.031"
+    },
+    {
+     "group": "Further reading",
+     "label": "Necrotizing soft-tissue infections. N Engl J Med 2017",
+     "url": "https://doi.org/10.1056/NEJMra1600673"
+    },
+    {
+     "group": "Further reading",
+     "label": "Scoring systems in the critically ill: uses, cautions, and future directions. BJA Education 2019",
+     "url": "https://doi.org/10.1016/j.bjae.2019.03.002"
+    },
+    {
+     "group": "Further reading",
+     "label": "What the intensive care physician should know about the transurethral resection syndrome. Annual Update 2019",
+     "url": "https://doi.org/10.1007/978-3-030-06067-1_22"
+    }
+   ],
+   "takeaways": [
+    "Necrotising fasciitis is a surgical diagnosis: a LRINEC score of 6 or more raises suspicion, but a low score never excludes it and imaging must never delay theatre.",
+    "In group A streptococcal infection add clindamycin 600 milligrams 8-hourly to benzylpenicillin 2.4 grams 4-hourly to switch off toxin production, the answer to the Eagle effect.",
+    "Streptococcal toxic shock is hypotension plus two or more of renal impairment, coagulopathy, liver involvement, ARDS, a generalised rash or soft-tissue necrosis; IVIG is reasonable there, but INSTINCT showed no benefit in unselected NSTI.",
+    "Investigate a high SMR in order: is the data right, is the signal statistically real (funnel plot, CUSUM), where are the excess deaths, why (case-note review), then report and act.",
+    "TURP syndrome on 2009.2 Q21: measured osmolality 280 against a calculated 236 gives an osmolar gap of 44, which means glycine, not hypotonicity, so hypertonic saline is not indicated.",
+    "After repeated mannitol, a low sodium with a high osmolar gap is translocational; hold mannitol rather than chase the sodium.",
+    "Cerebral salt wasting after SAH is volume depleted with a negative balance; never fluid restrict, replace salt and volume, consider fludrocortisone, and keep sodium at least 135.",
+    "Intraoperative dobutamine 5 micrograms per kilogram per minute cut postoperative AKI from 34.7 to 22.8 percent in septic shock surgery, with more tachycardia and no mortality difference."
+   ],
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Introduction"
+    },
+    {
+     "start": 49.8,
+     "title": "Spiral review: necrotising fasciitis, the high SMR, and the osmolar gap in the injured brain"
+    },
+    {
+     "start": 1904.14,
+     "title": "Journal watch: intraoperative dobutamine in septic shock"
+    },
+    {
+     "start": 2214.14,
+     "title": "Syllabus round-up"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-09",
   "title": "Deep dive: meningitis, encephalitis and reading the CSF",
   "description": "A consultant-level deep dive on bacterial meningitis, viral and autoimmune encephalitis, and cerebrospinal fluid interpretation, built on Oh's chapter 63, the ESCMID 2016 and WHO 2025 meningitis guidelines, and the International Encephalitis Consortium and Graus criteria. Trials: Brochard 1995 NIV in COPD, Mourvillier 2013 hypothermia, Thwaites 2004 TB meningitis dexamethasone and Whitley 1986 aciclovir. Exam practice on 2015.1 Q11, which only 9 percent passed.",
