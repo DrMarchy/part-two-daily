@@ -1,5 +1,190 @@
 [
  {
+  "date": "2026-12-14",
+  "title": "Week 10 primer: the cord, the nerves and bleeding trauma",
+  "description": "Primer for week 10, Neuro II and trauma. It covers spinal cord injury anatomy and neurogenic shock (AO Spine 2024), the rise and fall of methylprednisolone, Guillain-Barré syndrome (EAN/PNS 2023), C-spine clearance and airway trauma, CRASH-2 and Bickell, and exam practice on the 2026.1 C6 transection question. Round-up: delirium, ICU-acquired weakness, chest, pelvic and limb trauma, and myasthenia.",
+  "file": "episodes/2026-12-14.mp3",
+  "bytes": 9068180,
+  "seconds": 2266.8,
+  "vtt": "episodes/2026-12-14.vtt",
+  "page": "episodes/2026-12-14.html",
+  "notes": {
+   "resources": [
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th ed. Ch 81 Spinal injuries, pp 3058-3090",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th ed. Ch 67 Neuromuscular disorders, pp 2653-2681",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th ed. Ch 77 Severe and multiple injuries, pp 2939-2959",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th ed. Ch 79 Maxillofacial and upper-airway injuries, pp 2991-3010",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th ed. Ch 65 Delirium, pp 2579-2593",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th ed. Ch 66 ICU-acquired weakness, pp 2602-2636",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th ed. Ch 80 Chest injuries, pp 3016-3047",
+     "url": null
+    },
+    {
+     "group": "Oh's Intensive Care Manual",
+     "label": "Oh's Intensive Care Manual, 9th ed. Ch 82 Abdominal and pelvic injuries, pp 3099-3118",
+     "url": null
+    },
+    {
+     "group": "Guidelines",
+     "label": "AO Spine/Praxis guideline on haemodynamic management of acute SCI (Kwon et al., Global Spine J 2024)",
+     "url": "https://doi.org/10.1177/21925682231202348"
+    },
+    {
+     "group": "Guidelines",
+     "label": "EAN/PNS guideline on diagnosis and treatment of Guillain-Barre syndrome (van Doorn et al., Eur J Neurol 2023)",
+     "url": "https://doi.org/10.1111/ene.16073"
+    },
+    {
+     "group": "Guidelines",
+     "label": "EAST guideline: cervical collar clearance in the obtunded adult blunt trauma patient (Patel et al., J Trauma Acute Care Surg 2015)",
+     "url": "https://www.east.org/Content/documents/practicemanagementguidelines/spinal_clearance_obtunded_pt_Patel_Feb_2015_JoT.pdf"
+    },
+    {
+     "group": "Guidelines",
+     "label": "European guideline on management of major bleeding and coagulopathy following trauma, 6th ed (Rossaint et al., Crit Care 2023)",
+     "url": "https://doi.org/10.1186/s13054-023-04327-7"
+    },
+    {
+     "group": "Guidelines",
+     "label": "SCCM PADIS focused update 2025 (Lewis et al., Crit Care Med 2025)",
+     "url": "https://doi.org/10.1097/CCM.0000000000006574"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "CRASH-2: CRASH-2 trial collaborators. Tranexamic acid in trauma patients with significant haemorrhage. Lancet 2010",
+     "url": "https://doi.org/10.1016/S0140-6736(10)60835-5"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "Bickell: Bickell et al. Immediate versus delayed fluid resuscitation for hypotensive penetrating torso injuries. N Engl J Med 1994",
+     "url": "https://doi.org/10.1056/NEJM199410273311701"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "NASCIS II: Bracken et al. Methylprednisolone or naloxone in acute spinal cord injury. N Engl J Med 1990",
+     "url": "https://doi.org/10.1056/NEJM199005173222001"
+    },
+    {
+     "group": "Landmark trials",
+     "label": "Landmark Studies in Critical Care, ch 42 (Bickell) and ch 43 (CRASH-2); Controversies in Critical Care, ch 17 Permissive hypotension and ch 35 Clearing the cervical spine",
+     "url": null
+    },
+    {
+     "group": "Past College questions",
+     "label": "2026.1 Q25: Spinal cord injury syndromes (C6 transection)",
+     "url": "https://cicm.org.au/common/Uploaded files/Assets/Training and Education/General and Paediatric Intensive Care/Assessments and Examination/Second Part Examination/2026/Afternoon Paper - 2026.1 Second Part Written Examination.pdf"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2024.1 Q22: Spinal cord injury syndromes",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2024-paper-1-saqs/question-22"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2021.1 Q4: Spinal cord injury syndromes",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2021-paper-1-saqs/question-4"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2021.2 Q27: Guillain-Barre syndrome",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2021-paper-2-saqs/question-27"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2023.2 Q5: Clearance of the C-spine in the unconscious patient",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2023-paper-2-saqs/question-5"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2021.1 Q12: Approach to the patient with severe airway injuries",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2021-paper-1-saqs/question-12"
+    },
+    {
+     "group": "Past College questions",
+     "label": "2016.2 Q12: Delirium in the ICU",
+     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2016-paper-2-saqs/question-12"
+    },
+    {
+     "group": "Further reading",
+     "label": "Critical Care Management of Acute Spinal Cord Injury, Part II (J Neuroanaesthesiol Crit Care 2019)",
+     "url": "https://doi.org/10.1055/s-0039-1694686"
+    },
+    {
+     "group": "Further reading",
+     "label": "Guillain-Barre syndrome (Lancet 2021)",
+     "url": "https://doi.org/10.1016/S0140-6736(21)00517-1"
+    },
+    {
+     "group": "Further reading",
+     "label": "Initial management of blunt and penetrating neck trauma (BJA Education 2021)",
+     "url": "https://doi.org/10.1016/j.bjae.2021.04.002"
+    }
+   ],
+   "takeaways": [
+    "C6 transection spares the diaphragm (C3 to C5) but loses intercostals and abdominals: paradoxical breathing, weak cough, falling FRC, and vital capacity better supine than sitting.",
+    "Neurogenic shock (loss of T1 to L2 sympathetic outflow: hypotension, bradycardia, low SVR) is haemodynamic; spinal shock is loss of reflexes below the level. Exclude bleeding first.",
+    "AO Spine 2024: decompress within 24 hours, and keep MAP at least 75 to 80 but not actively above 90 to 95 mmHg for 3 to 7 days.",
+    "Methylprednisolone (NASCIS II, 30 mg/kg then 5.4 mg/kg/h) rests on a post hoc 8-hour subgroup; never start it after 8 hours.",
+    "Guillain-Barre: intubate electively on the 20/30/40 rule (VC under 20 mL/kg, MIP weaker than minus 30, MEP under 40 cmH2O); IVIG 0.4 g/kg/day for 5 days or 12 to 15 L plasma exchange; no steroids, no second IVIG course.",
+    "Obtunded blunt trauma: EAST 2015 conditionally recommends collar removal after a negative high-quality CT alone.",
+    "CRASH-2: tranexamic acid 1 g over 10 min then 1 g over 8 h within 3 hours cut all-cause mortality from 16.0 to 14.5 percent; after 3 hours it may harm.",
+    "Bickell 1994: delayed fluid in hypotensive penetrating torso trauma raised survival from 62 to 70 percent; the European guideline (2023) targets SBP 80 to 90 until bleeding is controlled, unless there is brain injury (MAP at least 80)."
+   ],
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Introduction"
+    },
+    {
+     "start": 54.04,
+     "title": "Last week: carrying neuro one forward"
+    },
+    {
+     "start": 155.18,
+     "title": "This week: Neuro II and trauma"
+    },
+    {
+     "start": 1279.92,
+     "title": "Landmark trials: CRASH-2 and Bickell"
+    },
+    {
+     "start": 1498.56,
+     "title": "Exam practice: 2026.1 Question 25"
+    },
+    {
+     "start": 1823.06,
+     "title": "Syllabus round-up"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-12",
   "title": "Spiral review: necrotising fasciitis meets the kidney, the high SMR, and the osmolar gap in the injured brain",
   "description": "A Saturday spiral review. Necrotising fasciitis returns with streptococcal toxic shock, rhabdomyolysis, hyperkalaemia and DIC; the 2026.1 high-SMR question returns with a neurotrauma twist; the TURP syndrome osmolar gap is carried into mannitol and cerebral salt wasting after subarachnoid haemorrhage; and neurogenic stunned myocardium links the ECG to the brain. Journal watch on intraoperative dobutamine in septic shock, and a round-up of cryptococcus, multiple organ dysfunction, toxoplasmosis, botulism, obstructive sleep apnoea and respiratory function tests.",
@@ -3242,103 +3427,6 @@
     {
      "start": 1077.66,
      "title": "Exam practice"
-    }
-   ]
-  }
- },
- {
-  "date": "2026-10-28",
-  "title": "Shock: classify it by mechanism, prove it with the numbers",
-  "description": "Consultant tutorial: defining shock, the four mechanisms with the haemodynamic pattern for each, and the limits of bedside perfusion signs in a ventilated patient. Then an examiner and candidate work a cardiogenic versus septic shock data question. Study day Wednesday 28 October.",
-  "file": "episodes/2026-10-28.mp3",
-  "bytes": 3773457,
-  "seconds": 943.2,
-  "vtt": "episodes/2026-10-28.vtt",
-  "page": "episodes/2026-10-28.html",
-  "notes": {
-   "chapters": [
-    {
-     "start": 0.0,
-     "title": "Tutorial: classifying shock"
-    },
-    {
-     "start": 646.52,
-     "title": "Exam practice: cardiogenic vs septic shock"
-    },
-    {
-     "start": 932.28,
-     "title": "Close"
-    }
-   ],
-   "takeaways": [
-    "Shock is inadequate oxygen delivery or use at the cellular level. Hypotension is common but not required (ESICM 2014 consensus).",
-    "Classify by mechanism: hypovolaemic, cardiogenic, obstructive, distributive (plus cytotoxic). Mixed shock is common. In SOAP II, about 62% of shocked ICU patients were septic and about 2% obstructive.",
-    "Haemodynamic patterns: hypovolaemic = low filling pressures, low output, high SVR, low SvO2. Cardiogenic = wedge high (often >18), CI <2.2 on support, high SVR, low SvO2. Obstructive = low output and high SVR, with pressures set by the site (tamponade equalises diastolic pressures within about 5 mmHg). Distributive = low SVR, normal or high output and SvO2.",
-    "SVR = 80 x (MAP - CVP) / CO; normal 800-1200 dyn.s.cm-5. A high SvO2 in sepsis does not exclude tissue hypoxia.",
-    "Septic shock (Sepsis-3): vasopressor needed for MAP 65 or more and lactate >2 mmol/L despite adequate fluid; hospital mortality >40%.",
-    "Bedside perfusion: CRT >3 s is abnormal. ANDROMEDA-SHOCK: 28-day mortality 34.9% vs 43.4% (P = 0.06). A Pcv-aCO2 gap >6 mmHg suggests low flow. MAP 65 is the default (SEPSISPAM: no mortality difference at 80-85).",
-    "Shock on day 2 after an MI: re-infarction, VSD (oxygen step-up), papillary muscle rupture (large v waves), free wall rupture with tamponade."
-   ],
-   "resources": [
-    {
-     "group": "Oh's Intensive Care Manual",
-     "label": "Oh's Intensive Care Manual 9e, ch 23: Overview of shock (pp 671-689)",
-     "url": null
-    },
-    {
-     "group": "Guidelines",
-     "label": "Cecconi et al. Consensus on circulatory shock and hemodynamic monitoring (ESICM task force). Intensive Care Med 2014",
-     "url": "https://doi.org/10.1007/s00134-014-3525-z"
-    },
-    {
-     "group": "Guidelines",
-     "label": "Singer et al. Sepsis-3 definitions. JAMA 2016",
-     "url": "https://doi.org/10.1001/jama.2016.0287"
-    },
-    {
-     "group": "Landmark trials",
-     "label": "SOAP II: De Backer et al. Dopamine vs norepinephrine in shock. NEJM 2010",
-     "url": "https://doi.org/10.1056/NEJMoa0907118"
-    },
-    {
-     "group": "Landmark trials",
-     "label": "ANDROMEDA-SHOCK: Hernandez et al. Peripheral perfusion vs lactate targeting. JAMA 2019",
-     "url": "https://doi.org/10.1001/jama.2019.0071"
-    },
-    {
-     "group": "Landmark trials",
-     "label": "SEPSISPAM: Asfar et al. High vs low blood-pressure target in septic shock. NEJM 2014",
-     "url": "https://doi.org/10.1056/NEJMoa1312173"
-    },
-    {
-     "group": "Past College questions",
-     "label": "2010.1 Q16: Different causes of shock",
-     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2010-paper-1-saqs/question-16"
-    },
-    {
-     "group": "Past College questions",
-     "label": "2016.1 Q18: Approach to undifferentiated shock",
-     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2016-paper-1-saqs/question-18"
-    },
-    {
-     "group": "Past College questions",
-     "label": "2022.2 Q30: PA catheter data interpretation",
-     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2022-paper-2-saqs/question-30"
-    },
-    {
-     "group": "Past College questions",
-     "label": "2023.1 Q1: Cardiogenic shock",
-     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2023-paper-1-saqs/question-1"
-    },
-    {
-     "group": "Past College questions",
-     "label": "2024.2 Q19: Refractory vasodilatory shock",
-     "url": "https://derangedphysiology.com/main/cicm-fellowship-exam/past-papers/2024-paper-2-saqs/question-19"
-    },
-    {
-     "group": "Further reading",
-     "label": "Vincent and De Backer. Circulatory shock (review). NEJM 2013",
-     "url": "https://doi.org/10.1056/NEJMra1208943"
     }
    ]
   }
