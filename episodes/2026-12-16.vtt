@@ -1,0 +1,1765 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.799
+<v Tutor>Welcome to Part Two Daily.
+
+2
+00:00:01.799 --> 00:00:05.820
+<v Tutor>It's Wednesday the sixteenth of December, and this is the deep dive.
+
+3
+00:00:05.820 --> 00:00:11.745
+<v Tutor>Week ten is neuro and trauma, and today we take one condition all the way down: Guillain-Barré syndrome.
+
+4
+00:00:11.745 --> 00:00:12.856
+<v Tutor>Why this one?
+
+5
+00:00:12.856 --> 00:00:15.608
+<v Tutor>Because the College keeps coming back to it.
+
+6
+00:00:15.608 --> 00:00:26.030
+<v Tutor>Five written questions since 2013, two of them in the last two sittings, and the 2025 second sitting question on immunoglobulin versus plasma exchange had a pass rate of thirty-six percent.
+
+7
+00:00:26.030 --> 00:00:31.532
+<v Tutor>That is a topic where candidates think they know it, and then write a list instead of an answer.
+
+8
+00:00:31.532 --> 00:00:33.278
+<v Tutor>Here's the running order.
+
+9
+00:00:33.278 --> 00:00:43.066
+<v Tutor>First, a tutorial: the disease as Oh's teaches it, the airway and breathing decisions, the immunotherapy, the autonomic storm, and how to tell it from critical illness weakness.
+
+10
+00:00:43.066 --> 00:00:49.203
+<v Tutor>Second, the landmark trials, from the first plasma exchange trial in 1985 to the steroid trials that failed.
+
+11
+00:00:49.203 --> 00:00:55.341
+<v Tutor>Third, exam practice on that thirty-six percent question, with an examiner who will not let you off lightly.
+
+12
+00:00:55.341 --> 00:00:56.240
+<v Tutor>Let's go.
+
+13
+00:00:57.640 --> 00:00:59.209
+<v Tutor>Start at the bedside.
+
+14
+00:00:59.209 --> 00:01:03.051
+<v Tutor>A 38-year-old is sent up from the ward at two in the afternoon.
+
+15
+00:01:03.051 --> 00:01:05.324
+<v Tutor>Ten days ago, a bout of diarrhoea.
+
+16
+00:01:05.324 --> 00:01:07.759
+<v Tutor>Four days ago, tingling in both feet.
+
+17
+00:01:07.759 --> 00:01:10.086
+<v Tutor>Yesterday, trouble climbing stairs.
+
+18
+00:01:10.086 --> 00:01:17.445
+<v Tutor>Today, can't stand without help, the face looks a little flat, and the nurse says the voice is quieter than it was this morning.
+
+19
+00:01:17.445 --> 00:01:20.421
+<v Tutor>Saturation is ninety-seven percent on room air.
+
+20
+00:01:20.421 --> 00:01:22.153
+<v Tutor>The blood gas is normal.
+
+21
+00:01:22.153 --> 00:01:25.021
+<v Tutor>So, is this patient safe on the ward tonight?
+
+22
+00:01:25.021 --> 00:01:29.512
+<v Tutor>If your instinct is yes because the gas is normal, this episode is for you.
+
+23
+00:01:29.512 --> 00:01:34.220
+<v Tutor>In neuromuscular respiratory failure the blood gas is the last thing to change.
+
+24
+00:01:34.220 --> 00:01:46.720
+<v Tutor>By the time the carbon dioxide rises, the patient has used up their reserve, and the next thing that happens is an emergency intubation at three in the morning, in someone whose autonomic nervous system may not tolerate it.
+
+25
+00:01:47.120 --> 00:01:49.347
+<v Tutor>First, how the College asks it.
+
+26
+00:01:49.347 --> 00:02:00.080
+<v Tutor>Guillain-Barré syndrome has been examined five times in the written paper: 2013 first sitting, 2020 first sitting, 2021 second sitting, 2025 second sitting and 2026 second sitting.
+
+27
+00:02:00.080 --> 00:02:02.821
+<v Tutor>And notice how the angle keeps changing.
+
+28
+00:02:02.821 --> 00:02:15.552
+<v Tutor>In 2013 the College asked you to distinguish it from critical illness polyneuromyopathy, outline the treatment options with the supporting evidence, and give the prognosis with the factors linked to a worse outcome.
+
+29
+00:02:15.552 --> 00:02:25.772
+<v Tutor>In 2020 it was a long-stay patient with Guillain-Barré syndrome, a tracheostomy and septic shock: the risk factors for nosocomial infection, and how you would reduce them.
+
+30
+00:02:25.772 --> 00:02:31.938
+<v Tutor>The College answer was really about infection prevention bundles, using this disease as the setting.
+
+31
+00:02:31.938 --> 00:02:41.130
+<v Tutor>In 2021 it was the factors that would prompt ICU admission, worth seventy percent, and the non-respiratory complications of severe disease, worth thirty.
+
+32
+00:02:41.130 --> 00:02:49.580
+<v Tutor>In 2025 it was compare and contrast immunoglobulin therapy and plasma exchange, under advantages, disadvantages, complications and efficacy.
+
+33
+00:02:49.580 --> 00:02:52.320
+<v Tutor>Pass rate, thirty-six point one percent.
+
+34
+00:02:52.500 --> 00:03:00.745
+<v Tutor>And in 2026, day eight of ventilation, flaccid quadriplegia: outline your assessment for autonomic dysfunction, and discuss your management.
+
+35
+00:03:00.745 --> 00:03:09.492
+<v Tutor>Around that sit the weakness questions: the generalised weakness question in 2009 and again in 2012, and myopathy versus neuropathy in 2010 and 2013.
+
+36
+00:03:09.492 --> 00:03:13.503
+<v Tutor>So the framework the examiners reward is not a textbook chapter.
+
+37
+00:03:13.503 --> 00:03:15.286
+<v Tutor>It's a set of decisions.
+
+38
+00:03:15.286 --> 00:03:16.623
+<v Tutor>Who goes to ICU.
+
+39
+00:03:16.623 --> 00:03:18.016
+<v Tutor>When to intubate.
+
+40
+00:03:18.016 --> 00:03:21.080
+<v Tutor>Which immunotherapy, at what dose, and by when.
+
+41
+00:03:21.080 --> 00:03:24.367
+<v Tutor>What kills these patients once they are ventilated.
+
+42
+00:03:24.367 --> 00:03:28.100
+<v Tutor>And how you prove it's this disease and not something else.
+
+43
+00:03:28.500 --> 00:03:33.895
+<v Tutor>Now the condition, as Oh's covers it in chapter sixty-seven, Neuromuscular disorders.
+
+44
+00:03:33.895 --> 00:03:38.768
+<v Tutor>Guillain-Barré syndrome is an acute, immune-mediated polyradiculoneuropathy.
+
+45
+00:03:38.768 --> 00:03:44.859
+<v Tutor>Polyradiculo, because the roots are involved, which is why the cerebrospinal fluid protein rises.
+
+46
+00:03:44.859 --> 00:03:51.762
+<v Tutor>It's monophasic, and by definition it reaches its nadir within four weeks; most patients bottom out within two.
+
+47
+00:03:51.762 --> 00:04:01.681
+<v Tutor>The incidence is roughly one to two per hundred thousand per year, and it's the commonest cause of acute flaccid paralysis in countries that have eliminated polio.
+
+48
+00:04:01.681 --> 00:04:06.148
+<v Tutor>About two thirds of patients report an infection in the weeks before.
+
+49
+00:04:06.148 --> 00:04:11.021
+<v Tutor>The most important is Campylobacter jejuni, behind roughly a third of cases.
+
+50
+00:04:11.021 --> 00:04:15.836
+<v Tutor>Others are cytomegalovirus, Epstein-Barr virus, Mycoplasma, and Zika virus.
+
+51
+00:04:15.836 --> 00:04:20.360
+<v Tutor>Then the subtypes, because they matter for prognosis and for the exam.
+
+52
+00:04:20.360 --> 00:04:28.134
+<v Tutor>Acute inflammatory demyelinating polyneuropathy is the classic form, and the commonest in Europe, North America and Australia.
+
+53
+00:04:28.134 --> 00:04:30.628
+<v Tutor>The immune attack is on the myelin.
+
+54
+00:04:30.628 --> 00:04:39.793
+<v Tutor>Acute motor axonal neuropathy is commoner in Asia and Latin America, follows Campylobacter, and goes with antibodies to the gangliosides GM1 and GD1a.
+
+55
+00:04:39.793 --> 00:04:43.100
+<v Tutor>The attack is on the axon at the node of Ranvier.
+
+56
+00:04:43.280 --> 00:04:50.863
+<v Tutor>Then there's Miller Fisher syndrome: ophthalmoplegia, ataxia and areflexia, with anti-GQ1b antibodies in most patients.
+
+57
+00:04:50.863 --> 00:04:59.880
+<v Tutor>And Bickerstaff brainstem encephalitis, which adds drowsiness, and can need ventilation for a reason that has nothing to do with the diaphragm.
+
+58
+00:05:00.280 --> 00:05:03.406
+<v Tutor>And here is the story behind that word, mimicry.
+
+59
+00:05:03.406 --> 00:05:12.896
+<v Tutor>For most of the twentieth century, everyone knew Guillain-Barré syndrome followed infections, and nobody could say how a gut infection ended up attacking a nerve.
+
+60
+00:05:12.896 --> 00:05:24.116
+<v Tutor>In 1990, a Japanese neurologist, Nobuhiro Yuki, and his colleagues found IgG antibodies against the ganglioside GM1 in two patients who had developed the syndrome after Campylobacter enteritis.
+
+61
+00:05:24.116 --> 00:05:30.535
+<v Tutor>GM1 is a sugar-studded lipid that sits in the membrane of motor axons, densely around the nodes of Ranvier.
+
+62
+00:05:30.535 --> 00:05:42.202
+<v Tutor>Then, in 1993, they took Campylobacter isolated from one of these patients and worked out the structure of the sugar chain on its outer coat, the lipo-oligosaccharide, using nuclear magnetic resonance.
+
+63
+00:05:42.202 --> 00:05:45.272
+<v Tutor>It had the same terminal sugar sequence as GM1.
+
+64
+00:05:45.272 --> 00:05:48.007
+<v Tutor>The bacterium was wearing a nerve's coat.
+
+65
+00:05:48.007 --> 00:05:54.762
+<v Tutor>The antibodies the patient made to clear the gut infection were, chemically, antibodies to their own motor axons.
+
+66
+00:05:54.762 --> 00:06:02.967
+<v Tutor>The paper said it was the first demonstration of molecular mimicry between nerve tissue and the infectious agent that triggers the disease.
+
+67
+00:06:02.967 --> 00:06:10.280
+<v Tutor>They went on to show that immunising rabbits with GM1, or with the GM1-like bacterial sugar, produced an axonal neuropathy.
+
+68
+00:06:10.460 --> 00:06:16.879
+<v Tutor>That made this disease the first convincing proof that carbohydrate mimicry can cause human autoimmunity.
+
+69
+00:06:16.879 --> 00:06:19.550
+<v Tutor>Why does this matter in an exam answer?
+
+70
+00:06:19.550 --> 00:06:20.799
+<v Tutor>Three reasons.
+
+71
+00:06:20.799 --> 00:06:28.469
+<v Tutor>It explains why preceding diarrhoea predicts a worse outcome: Campylobacter goes with the axonal form, and axons regrow slowly.
+
+72
+00:06:28.469 --> 00:06:35.968
+<v Tutor>It explains why treatment that removes or neutralises circulating antibody, plasma exchange or immunoglobulin, works at all.
+
+73
+00:06:35.968 --> 00:06:40.967
+<v Tutor>And it explains why steroids, which act mainly on cellular inflammation, do not.
+
+74
+00:06:40.967 --> 00:06:43.580
+<v Tutor>We'll come back to that in the trials.
+
+75
+00:06:43.980 --> 00:06:45.044
+<v Tutor>Diagnosis.
+
+76
+00:06:45.044 --> 00:06:47.525
+<v Tutor>It's clinical, supported by tests.
+
+77
+00:06:47.525 --> 00:06:58.161
+<v Tutor>The core features are progressive, bilateral, relatively symmetrical weakness of the limbs, usually rising from the legs, with reduced or absent reflexes in the weak limbs.
+
+78
+00:06:58.161 --> 00:07:01.470
+<v Tutor>Sensory symptoms are common, but signs are mild.
+
+79
+00:07:01.470 --> 00:07:10.393
+<v Tutor>Pain is common and under-recognised: back pain and radicular pain can be the first symptom, and it can send the patient to the wrong specialty.
+
+80
+00:07:10.393 --> 00:07:18.193
+<v Tutor>The cerebrospinal fluid shows albuminocytological dissociation: raised protein with a cell count below fifty per microlitre.
+
+81
+00:07:18.193 --> 00:07:19.256
+<v Tutor>Two traps.
+
+82
+00:07:19.256 --> 00:07:25.756
+<v Tutor>The protein can be normal in the first week, so a normal early protein does not exclude the diagnosis.
+
+83
+00:07:25.756 --> 00:07:34.915
+<v Tutor>And a cell count above fifty should make you think again: HIV seroconversion, Lyme disease, lymphoma, polio-like viral myelitis, or a cord process.
+
+84
+00:07:34.915 --> 00:07:37.988
+<v Tutor>Nerve conduction studies define the subtype.
+
+85
+00:07:37.988 --> 00:07:47.856
+<v Tutor>Demyelination looks like prolonged distal motor latencies, slowed conduction velocities, conduction block, temporal dispersion and prolonged or absent F waves.
+
+86
+00:07:47.856 --> 00:07:54.178
+<v Tutor>A classic clue is the sural-sparing pattern: abnormal median sensory responses with a normal sural.
+
+87
+00:07:54.178 --> 00:07:59.260
+<v Tutor>Axonal forms show small compound muscle action potentials without the slowing.
+
+88
+00:07:59.440 --> 00:08:04.160
+<v Tutor>Early studies can be normal or show only absent F waves, so repeat them.
+
+89
+00:08:04.160 --> 00:08:13.600
+<v Tutor>Antiganglioside antibodies are of limited value in typical disease; the European guideline says test anti-GQ1b when Miller Fisher syndrome is suspected.
+
+90
+00:08:13.600 --> 00:08:18.614
+<v Tutor>MRI can show enhancement of the nerve roots, and is useful in atypical cases.
+
+91
+00:08:18.614 --> 00:08:31.358
+<v Tutor>Red flags that it isn't Guillain-Barré syndrome: a sensory level, marked persistent asymmetry, bladder or bowel dysfunction at onset, severe respiratory weakness with little limb weakness, and fever at onset.
+
+92
+00:08:31.358 --> 00:08:36.491
+<v Tutor>And the mimics, which is where a generalised weakness question earns its marks.
+
+93
+00:08:36.491 --> 00:08:41.742
+<v Tutor>In the cord: compression, transverse myelitis, anterior spinal artery infarction.
+
+94
+00:08:41.742 --> 00:08:45.518
+<v Tutor>At the anterior horn: enteroviruses and West Nile virus.
+
+95
+00:08:45.518 --> 00:08:54.839
+<v Tutor>In the nerve: critical illness polyneuropathy, porphyria, toxins, diphtheria, and in Australia, tick paralysis, where you find the tick and remove it.
+
+96
+00:08:54.839 --> 00:09:02.686
+<v Tutor>At the junction: myasthenia gravis, botulism with its descending paralysis and fixed dilated pupils, and elapid envenomation.
+
+97
+00:09:02.686 --> 00:09:07.760
+<v Tutor>In muscle: hypokalaemia, hypophosphataemia, and the critical illness myopathy.
+
+98
+00:09:08.160 --> 00:09:13.417
+<v Tutor>Now the airway and breathing decisions, because that's the first reason these patients come to us.
+
+99
+00:09:13.417 --> 00:09:19.616
+<v Tutor>About ten to thirty percent of patients need mechanical ventilation, most of them within the first week of admission.
+
+100
+00:09:19.616 --> 00:09:21.649
+<v Tutor>Respiratory failure is insidious.
+
+101
+00:09:21.649 --> 00:09:28.145
+<v Tutor>The diaphragm weakens, and the patient doesn't look distressed because the accessory muscles and the voice are failing too.
+
+102
+00:09:28.145 --> 00:09:32.262
+<v Tutor>Add bulbar weakness, and the risk is aspiration before ventilatory failure.
+
+103
+00:09:32.262 --> 00:09:33.402
+<v Tutor>So you measure.
+
+104
+00:09:33.402 --> 00:09:36.824
+<v Tutor>Vital capacity, sitting and supine, every few hours early on.
+
+105
+00:09:36.824 --> 00:09:40.246
+<v Tutor>Maximal inspiratory pressure and maximal expiratory pressure.
+
+106
+00:09:40.246 --> 00:09:48.974
+<v Tutor>A useful bedside proxy is neck flexion strength, which tracks diaphragm strength because both are supplied from the same cervical segments, and the single-breath count.
+
+107
+00:09:48.974 --> 00:09:54.677
+<v Tutor>The rule you should be able to quote is twenty, thirty, forty, from Lawn and colleagues at the Mayo Clinic.
+
+108
+00:09:54.677 --> 00:09:57.702
+<v Tutor>Vital capacity below twenty millilitres per kilogram.
+
+109
+00:09:57.702 --> 00:10:01.818
+<v Tutor>Maximal inspiratory pressure weaker than minus thirty centimetres of water.
+
+110
+00:10:01.818 --> 00:10:05.240
+<v Tutor>Maximal expiratory pressure below forty centimetres of water.
+
+111
+00:10:05.420 --> 00:10:14.162
+<v Tutor>Any one of those, or a fall in vital capacity of more than about thirty percent, means this patient needs the ICU and an elective plan for intubation.
+
+112
+00:10:14.162 --> 00:10:15.932
+<v Tutor>Then there's prediction.
+
+113
+00:10:15.932 --> 00:10:33.250
+<v Tutor>The Erasmus Guillain-Barré syndrome Respiratory Insufficiency Score, published by Walgaard and colleagues in 2010 from 397 Dutch patients, uses three things you have at the door: the number of days from onset of weakness to admission, facial or bulbar weakness, and the Medical Research Council sum score.
+
+114
+00:10:33.250 --> 00:10:42.767
+<v Tutor>It scores zero to seven, and the predicted chance of ventilation in the first week runs from about one percent at the bottom to about ninety-one percent at the top.
+
+115
+00:10:42.767 --> 00:10:47.304
+<v Tutor>A rapid onset, bulbar weakness and severe limb weakness are what drive it.
+
+116
+00:10:47.304 --> 00:10:58.978
+<v Tutor>The modified version, from the international outcome study cohort, uses time from onset to admission, bulbar palsy, and weakness of neck flexion and hip flexion, and can be repeated during the admission.
+
+117
+00:10:58.978 --> 00:11:02.076
+<v Tutor>The 2023 European guideline recommends using it.
+
+118
+00:11:02.076 --> 00:11:06.060
+<v Tutor>So the ICU admission answer for the 2021 question writes itself.
+
+119
+00:11:06.060 --> 00:11:11.980
+<v Tutor>Respiratory: falling vital capacity, the twenty, thirty, forty thresholds, or a high Erasmus score.
+
+120
+00:11:12.160 --> 00:11:16.088
+<v Tutor>Bulbar: an unprotected airway or inability to clear secretions.
+
+121
+00:11:16.088 --> 00:11:19.408
+<v Tutor>Autonomic: arrhythmia or wild blood pressure swings.
+
+122
+00:11:19.408 --> 00:11:22.949
+<v Tutor>Rapid progression: unable to stand within days of onset.
+
+123
+00:11:22.949 --> 00:11:27.320
+<v Tutor>And logistic: plasma exchange that needs central access and monitoring.
+
+124
+00:11:27.720 --> 00:11:29.405
+<v Tutor>Here is the first pause.
+
+125
+00:11:29.405 --> 00:11:36.671
+<v Tutor>Give the three bedside respiratory thresholds that should trigger ICU admission and an elective intubation plan, with their units.
+
+126
+00:11:36.671 --> 00:11:38.040
+<v Tutor>Pause, and answer.
+
+127
+00:11:43.440 --> 00:11:45.045
+<v Tutor>Twenty, thirty, forty.
+
+128
+00:11:45.045 --> 00:11:48.310
+<v Tutor>Vital capacity below twenty millilitres per kilogram.
+
+129
+00:11:48.310 --> 00:11:52.752
+<v Tutor>Maximal inspiratory pressure weaker than minus thirty centimetres of water.
+
+130
+00:11:52.752 --> 00:11:56.444
+<v Tutor>Maximal expiratory pressure below forty centimetres of water.
+
+131
+00:11:56.444 --> 00:12:02.813
+<v Tutor>And remember the trend: a fall of more than about thirty percent counts even if you haven't crossed a line yet.
+
+132
+00:12:02.813 --> 00:12:06.987
+<v Tutor>When you intubate, do it early, controlled and in daylight if you can.
+
+133
+00:12:06.987 --> 00:12:07.950
+<v Tutor>Two traps.
+
+134
+00:12:07.950 --> 00:12:09.823
+<v Tutor>First, avoid suxamethonium.
+
+135
+00:12:09.823 --> 00:12:18.278
+<v Tutor>Denervated muscle grows extra acetylcholine receptors across its whole surface, and suxamethonium can then release enough potassium to stop the heart.
+
+136
+00:12:18.278 --> 00:12:19.509
+<v Tutor>Use rocuronium.
+
+137
+00:12:19.509 --> 00:12:27.269
+<v Tutor>Second, expect the autonomic nervous system to misbehave: induction can drop the pressure hard, and laryngoscopy can trigger bradycardia.
+
+138
+00:12:27.269 --> 00:12:30.480
+<v Tutor>Have a vasopressor drawn up and atropine on the bed.
+
+139
+00:12:30.880 --> 00:12:32.222
+<v Tutor>Now immunotherapy.
+
+140
+00:12:32.222 --> 00:12:43.318
+<v Tutor>The 2023 guideline is the European Academy of Neurology and Peripheral Nerve Society guideline on the diagnosis and treatment of Guillain-Barré syndrome, by van Doorn and colleagues, using GRADE methodology.
+
+141
+00:12:43.318 --> 00:12:46.725
+<v Tutor>Here are the recommendations you need, with their numbers.
+
+142
+00:12:46.725 --> 00:12:47.344
+<v Tutor>One.
+
+143
+00:12:47.344 --> 00:12:58.079
+<v Tutor>Intravenous immunoglobulin, 0.4 grams per kilogram per day for five days, that's two grams per kilogram in total, for patients who can't walk unaided and are within two weeks of the onset of weakness.
+
+144
+00:12:58.079 --> 00:13:02.827
+<v Tutor>Between two and four weeks, it's a good practice point rather than a recommendation.
+
+145
+00:13:02.827 --> 00:13:03.446
+<v Tutor>Two.
+
+146
+00:13:03.446 --> 00:13:12.220
+<v Tutor>Plasma exchange, twelve to fifteen litres in four to five exchanges over one to two weeks, for patients who can't walk unaided and are within four weeks of onset.
+
+147
+00:13:12.220 --> 00:13:20.788
+<v Tutor>In the trials that worked out to about fifty millilitres per kilogram per exchange, or two hundred to two hundred and fifty millilitres per kilogram in total.
+
+148
+00:13:20.788 --> 00:13:21.510
+<v Tutor>Three.
+
+149
+00:13:21.510 --> 00:13:24.504
+<v Tutor>They're equally effective, so you don't give both.
+
+150
+00:13:24.504 --> 00:13:29.458
+<v Tutor>The guideline does not recommend plasma exchange followed immediately by immunoglobulin.
+
+151
+00:13:29.458 --> 00:13:36.529
+<v Tutor>And think about why the reverse is worse: exchange straight after immunoglobulin washes out the immunoglobulin you just paid for.
+
+152
+00:13:36.529 --> 00:13:37.200
+<v Tutor>Four.
+
+153
+00:13:37.380 --> 00:13:41.908
+<v Tutor>No second course of immunoglobulin for patients with a poor prognosis.
+
+154
+00:13:41.908 --> 00:13:45.042
+<v Tutor>That's the SID-GBS trial we covered on Monday.
+
+155
+00:13:45.042 --> 00:13:45.797
+<v Tutor>Five.
+
+156
+00:13:45.797 --> 00:13:51.311
+<v Tutor>No oral corticosteroids, and a weak recommendation against intravenous corticosteroids.
+
+157
+00:13:51.311 --> 00:13:52.008
+<v Tutor>Six.
+
+158
+00:13:52.008 --> 00:13:56.478
+<v Tutor>For pain, gabapentinoids, tricyclic antidepressants or carbamazepine.
+
+159
+00:13:56.478 --> 00:14:01.354
+<v Tutor>And for prognosis, the guideline advises the modified Erasmus outcome score.
+
+160
+00:14:01.354 --> 00:14:03.617
+<v Tutor>How do the two treatments work?
+
+161
+00:14:03.617 --> 00:14:09.712
+<v Tutor>Plasma exchange removes the pathogenic antibodies, complement and cytokines from the circulation.
+
+162
+00:14:09.712 --> 00:14:27.417
+<v Tutor>Immunoglobulin works by several routes at once: it saturates the neonatal Fc receptor so the patient's own IgG, including the pathogenic antibody, is broken down faster; it neutralises antibodies through anti-idiotypes; it blocks Fc receptors on macrophages; and it inhibits complement deposition.
+
+163
+00:14:27.417 --> 00:14:31.712
+<v Tutor>That last one is why complement inhibitors are now being trialled.
+
+164
+00:14:31.712 --> 00:14:33.570
+<v Tutor>Two more things to know.
+
+165
+00:14:33.570 --> 00:14:41.639
+<v Tutor>About one in ten patients has a treatment-related fluctuation: they improve or stabilise, then worsen within the first eight weeks.
+
+166
+00:14:41.639 --> 00:14:43.380
+<v Tutor>Most experts re-treat.
+
+167
+00:14:43.560 --> 00:14:57.080
+<v Tutor>But if the patient keeps deteriorating beyond eight weeks from onset, which happens in around five percent, or has three or more fluctuations, think about acute-onset chronic inflammatory demyelinating polyneuropathy, because that disease does respond to steroids.
+
+168
+00:14:57.480 --> 00:14:58.612
+<v Tutor>Second pause.
+
+169
+00:14:58.612 --> 00:15:05.239
+<v Tutor>Give the European guideline regimen for immunoglobulin and for plasma exchange, including the time window for each.
+
+170
+00:15:05.239 --> 00:15:06.640
+<v Tutor>Pause, and answer.
+
+171
+00:15:12.040 --> 00:15:17.353
+<v Tutor>Immunoglobulin, 0.4 grams per kilogram daily for five days, within two weeks of onset.
+
+172
+00:15:17.353 --> 00:15:24.475
+<v Tutor>Plasma exchange, twelve to fifteen litres in four to five exchanges over one to two weeks, within four weeks of onset.
+
+173
+00:15:24.475 --> 00:15:27.244
+<v Tutor>Both for patients who can't walk unaided.
+
+174
+00:15:27.244 --> 00:15:28.770
+<v Tutor>The window matters.
+
+175
+00:15:28.770 --> 00:15:38.040
+<v Tutor>Plasma exchange was proven in patients treated within four weeks, and immunoglobulin in patients treated within two, because that's who the trials enrolled.
+
+176
+00:15:38.440 --> 00:15:42.911
+<v Tutor>Now the part that kills ventilated patients: the autonomic nervous system.
+
+177
+00:15:42.911 --> 00:15:44.765
+<v Tutor>This is the 2026 question.
+
+178
+00:15:44.765 --> 00:15:46.946
+<v Tutor>Autonomic dysfunction is common.
+
+179
+00:15:46.946 --> 00:15:54.525
+<v Tutor>Many series report it in up to two thirds of patients, and it's worst in those with severe weakness and those who need ventilation.
+
+180
+00:15:54.525 --> 00:15:59.378
+<v Tutor>Both the sympathetic and parasympathetic sides fail, and they fail unpredictably.
+
+181
+00:15:59.378 --> 00:16:16.554
+<v Tutor>On the cardiovascular side: sustained sinus tachycardia, which is the commonest finding; swings between hypertension and hypotension, sometimes within minutes; and bradyarrhythmias, including asystole, typically triggered by suctioning, turning or intubation, because the vagal reflex is no longer balanced.
+
+182
+00:16:16.554 --> 00:16:23.697
+<v Tutor>There are also reports of a Takotsubo-type cardiomyopathy and of posterior reversible encephalopathy from the hypertension.
+
+183
+00:16:23.697 --> 00:16:30.568
+<v Tutor>Beyond the heart: ileus and acute colonic pseudo-obstruction, urinary retention, abnormal sweating, and hyponatraemia.
+
+184
+00:16:30.568 --> 00:16:35.148
+<v Tutor>The hyponatraemia can be the syndrome of inappropriate antidiuretic hormone.
+
+185
+00:16:35.148 --> 00:16:43.000
+<v Tutor>But after immunoglobulin, measure the osmolality first, because the protein load can cause pseudohyponatraemia on an indirect electrode.
+
+186
+00:16:43.180 --> 00:16:48.501
+<v Tutor>How do you assess it in a paralysed, ventilated patient who can't stand for a tilt test?
+
+187
+00:16:48.501 --> 00:16:54.431
+<v Tutor>Continuous electrocardiogram monitoring and an arterial line, so you see the beat-to-beat pressure.
+
+188
+00:16:54.431 --> 00:17:00.528
+<v Tutor>Look at heart rate variability: a fixed heart rate in a patient on no rate-control drug is suspicious.
+
+189
+00:17:00.528 --> 00:17:03.465
+<v Tutor>Watch the response to suctioning and turning.
+
+190
+00:17:03.465 --> 00:17:10.338
+<v Tutor>Some units use the eyeball pressure test, or the heart rate response to a Valsalva-type manoeuvre on the ventilator.
+
+191
+00:17:10.338 --> 00:17:14.938
+<v Tutor>Check pupils, sweating, bowel sounds, gastric residuals, and bladder scans.
+
+192
+00:17:14.938 --> 00:17:22.420
+<v Tutor>And exclude the mimics of autonomic instability: pain, hypoxia, sepsis, pulmonary embolism, hypovolaemia, drugs and withdrawal.
+
+193
+00:17:22.420 --> 00:17:24.914
+<v Tutor>Management is mostly about restraint.
+
+194
+00:17:24.914 --> 00:17:31.676
+<v Tutor>The swings are often brief and self-correcting, so treat the patient, not the number, and use short-acting agents.
+
+195
+00:17:31.676 --> 00:17:39.768
+<v Tutor>For sustained, severe hypertension with end-organ risk, an esmolol or clevidipine or glyceryl trinitrate infusion that you can switch off.
+
+196
+00:17:39.768 --> 00:17:47.860
+<v Tutor>For hypotension, fluid first if the patient is dry, then a low dose of vasopressor; these patients can have exaggerated responses to both.
+
+197
+00:17:48.040 --> 00:17:58.802
+<v Tutor>For bradycardia, pre-oxygenate before suctioning, keep atropine at the bedside, and if there are recurrent episodes of high-grade block or asystole, place a temporary pacing wire.
+
+198
+00:17:58.802 --> 00:18:07.320
+<v Tutor>Avoid drugs that make it worse: be cautious with beta-blockers, with sedatives that cause hypotension, and with anything that slows the gut.
+
+199
+00:18:07.720 --> 00:18:08.713
+<v Tutor>Third pause.
+
+200
+00:18:08.713 --> 00:18:15.910
+<v Tutor>Why does a ventilated patient with Guillain-Barré syndrome become bradycardic or asystolic during suctioning, and what do you have ready?
+
+201
+00:18:15.910 --> 00:18:17.200
+<v Tutor>Pause, and answer.
+
+202
+00:18:22.600 --> 00:18:32.273
+<v Tutor>Because tracheal stimulation drives a vagal reflex that's no longer opposed by a working sympathetic system, and denervation hypersensitivity can exaggerate the response.
+
+203
+00:18:32.273 --> 00:18:39.393
+<v Tutor>So: pre-oxygenate, suction briefly, have atropine at the bedside, and if it keeps happening, place a temporary pacing wire.
+
+204
+00:18:39.393 --> 00:18:46.512
+<v Tutor>Now the rest of the supportive care, organised by system, because that's how the 2021 complications part should be written.
+
+205
+00:18:46.512 --> 00:18:50.914
+<v Tutor>Respiratory: ventilator-associated pneumonia, atelectasis and aspiration.
+
+206
+00:18:50.914 --> 00:18:59.500
+<v Tutor>Plan an early tracheostomy if weaning is unlikely within about two weeks, particularly in axonal disease or if there's no improvement after treatment.
+
+207
+00:18:59.500 --> 00:19:05.696
+<v Tutor>Haematological: venous thromboembolism, which is one of the classic causes of death in the recovery phase.
+
+208
+00:19:05.696 --> 00:19:09.554
+<v Tutor>Give low molecular weight heparin until the patient is walking.
+
+209
+00:19:09.554 --> 00:19:14.336
+<v Tutor>Gastrointestinal: ileus and pseudo-obstruction, stress ulceration, malnutrition.
+
+210
+00:19:14.336 --> 00:19:16.673
+<v Tutor>Feed enterally and watch the bowel.
+
+211
+00:19:16.673 --> 00:19:25.532
+<v Tutor>Renal and metabolic: urinary retention, hyponatraemia, and acute kidney injury after immunoglobulin, especially with the older sucrose-stabilised products.
+
+212
+00:19:25.532 --> 00:19:30.640
+<v Tutor>Skin and musculoskeletal: pressure injury, compression neuropathies, and contractures.
+
+213
+00:19:30.820 --> 00:19:33.375
+<v Tutor>Positioning and early physiotherapy.
+
+214
+00:19:33.375 --> 00:19:40.286
+<v Tutor>Infection: catheter-related bloodstream infection, urinary tract infection and VAP, which is the 2020 question.
+
+215
+00:19:40.286 --> 00:19:46.557
+<v Tutor>Bundles, hand hygiene, line and catheter removal as soon as possible, and antimicrobial stewardship.
+
+216
+00:19:46.557 --> 00:19:51.958
+<v Tutor>Pain: neuropathic, often severe, and often missed because the patient can't tell you.
+
+217
+00:19:51.958 --> 00:19:58.346
+<v Tutor>Use the gabapentinoids or carbamazepine the guideline names, and opioids with care because of the gut.
+
+218
+00:19:58.346 --> 00:20:04.211
+<v Tutor>And psychological: these patients are frequently fully conscious and unable to move or speak.
+
+219
+00:20:04.211 --> 00:20:10.889
+<v Tutor>Explain everything, establish a communication method, treat anxiety and depression, and involve the family.
+
+220
+00:20:10.889 --> 00:20:14.780
+<v Tutor>Many describe the experience afterwards as being locked in.
+
+221
+00:20:15.180 --> 00:20:18.214
+<v Tutor>Prognosis, the third part of the 2013 question.
+
+222
+00:20:18.214 --> 00:20:20.586
+<v Tutor>Most patients recover, but not all.
+
+223
+00:20:20.586 --> 00:20:31.344
+<v Tutor>The College answer gave mortality from medical complications of about five percent, up to twenty percent still significantly disabled at six months, and recurrence of about seven percent.
+
+224
+00:20:31.344 --> 00:20:39.288
+<v Tutor>Deaths cluster in ventilated, older patients, and often in the recovery phase, from autonomic arrhythmia, pulmonary embolism and sepsis.
+
+225
+00:20:39.288 --> 00:20:56.113
+<v Tutor>Factors associated with a worse outcome: older age, preceding diarrhoea or Campylobacter, rapid onset, severe weakness at presentation or at day seven, the need for mechanical ventilation, and on nerve conduction, a low distal compound muscle action potential amplitude, which signals axonal loss.
+
+226
+00:20:56.113 --> 00:21:05.491
+<v Tutor>In the North American plasma exchange cohort, a mean distal amplitude below twenty percent of normal was one of the four independent predictors of a poor outcome.
+
+227
+00:21:05.491 --> 00:21:14.980
+<v Tutor>Several of those factors make up the modified Erasmus outcome score: age, preceding diarrhoea, and the Medical Research Council sum score at admission or day seven.
+
+228
+00:21:15.380 --> 00:21:23.537
+<v Tutor>Now how to tell it from critical illness weakness, the 2013 question, and the heart of the generalised weakness questions in 2009 and 2012.
+
+229
+00:21:23.537 --> 00:21:24.758
+<v Tutor>Context first.
+
+230
+00:21:24.758 --> 00:21:27.976
+<v Tutor>Guillain-Barré syndrome brings the patient to ICU.
+
+231
+00:21:27.976 --> 00:21:41.183
+<v Tutor>Critical illness polyneuropathy and myopathy develop in ICU, after sepsis, multi-organ failure, prolonged ventilation, hyperglycaemia and immobility, and they're noticed when the sedation comes off and the patient can't be weaned.
+
+232
+00:21:41.183 --> 00:21:49.007
+<v Tutor>On examination, Guillain-Barré syndrome often involves the face and bulbar muscles, has sensory symptoms, and has autonomic features.
+
+233
+00:21:49.007 --> 00:21:53.890
+<v Tutor>Critical illness weakness is limb and respiratory, with the face largely spared.
+
+234
+00:21:53.890 --> 00:21:56.387
+<v Tutor>In the myopathy, sensation is intact.
+
+235
+00:21:56.387 --> 00:22:03.157
+<v Tutor>In the cerebrospinal fluid, Guillain-Barré syndrome gives a raised protein, and critical illness weakness doesn't.
+
+236
+00:22:03.157 --> 00:22:08.872
+<v Tutor>On nerve conduction, demyelinating Guillain-Barré syndrome gives slowing, block and dispersion.
+
+237
+00:22:08.872 --> 00:22:17.140
+<v Tutor>Critical illness polyneuropathy is an axonal sensorimotor neuropathy: reduced motor and sensory amplitudes with normal conduction velocities.
+
+238
+00:22:17.320 --> 00:22:26.780
+<v Tutor>Critical illness myopathy gives reduced motor amplitudes with prolonged duration, normal sensory responses, and reduced muscle excitability on direct muscle stimulation.
+
+239
+00:22:26.780 --> 00:22:29.987
+<v Tutor>The creatine kinase is normal or only mildly raised.
+
+240
+00:22:29.987 --> 00:22:33.942
+<v Tutor>Muscle biopsy, if you go that far, shows loss of myosin filaments.
+
+241
+00:22:33.942 --> 00:22:35.065
+<v Tutor>Fourth pause.
+
+242
+00:22:35.065 --> 00:22:39.127
+<v Tutor>A patient is weak after twelve days of ventilation for septic shock.
+
+243
+00:22:39.127 --> 00:22:42.280
+<v Tutor>Sensation is intact, and cranial nerves are normal.
+
+244
+00:22:42.280 --> 00:22:46.930
+<v Tutor>Name two tests that separate a critical illness myopathy from a polyneuropathy.
+
+245
+00:22:46.930 --> 00:22:48.320
+<v Tutor>Pause, and answer.
+
+246
+00:22:53.720 --> 00:22:59.505
+<v Tutor>Sensory nerve action potentials, which are preserved in myopathy and reduced in polyneuropathy.
+
+247
+00:22:59.505 --> 00:23:05.683
+<v Tutor>And direct muscle stimulation, where the muscle is inexcitable in myopathy but responds in neuropathy.
+
+248
+00:23:05.683 --> 00:23:09.446
+<v Tutor>Muscle biopsy and the creatine kinase are supporting tests.
+
+249
+00:23:09.446 --> 00:23:12.703
+<v Tutor>Now, where do candidates lose marks on this topic?
+
+250
+00:23:12.703 --> 00:23:16.916
+<v Tutor>From the examiner comments and the College answers, three patterns.
+
+251
+00:23:16.916 --> 00:23:19.275
+<v Tutor>First, lists instead of decisions.
+
+252
+00:23:19.275 --> 00:23:27.362
+<v Tutor>Writing every complication you know scores less than writing the respiratory thresholds, the timing of intubation and the drug to avoid.
+
+253
+00:23:27.362 --> 00:23:28.879
+<v Tutor>Second, no numbers.
+
+254
+00:23:28.879 --> 00:23:33.821
+<v Tutor>Immunoglobulin dose, plasma exchange volume, the windows, twenty, thirty, forty.
+
+255
+00:23:33.821 --> 00:23:37.528
+<v Tutor>An answer without numbers sounds like a medical student's.
+
+256
+00:23:37.528 --> 00:23:39.662
+<v Tutor>Third, not answering the verb.
+
+257
+00:23:39.662 --> 00:23:43.032
+<v Tutor>Compare and contrast means both columns, row by row.
+
+258
+00:23:43.032 --> 00:23:50.839
+<v Tutor>If you describe immunoglobulin in one paragraph and plasma exchange in another, you've made the examiner do the comparison for you.
+
+259
+00:23:50.839 --> 00:23:52.973
+<v Tutor>So, three numbers to remember.
+
+260
+00:23:52.973 --> 00:23:55.950
+<v Tutor>0.4 grams per kilogram per day for five days.
+
+261
+00:23:55.950 --> 00:24:00.330
+<v Tutor>Twelve to fifteen litres in four to five exchanges, within four weeks.
+
+262
+00:24:00.330 --> 00:24:02.240
+<v Tutor>And twenty, thirty, forty.
+
+263
+00:24:03.640 --> 00:24:09.887
+<v Tutor>In the 1970s, if you were ventilated with Guillain-Barré syndrome, the only treatment was supportive care and time.
+
+264
+00:24:09.887 --> 00:24:13.798
+<v Tutor>So how did we get from there to two treatments that are proven equal?
+
+265
+00:24:13.798 --> 00:24:15.880
+<v Tutor>Four trials, and one that failed.
+
+266
+00:24:16.280 --> 00:24:24.001
+<v Tutor>The first is the North American plasmapheresis trial, published by the Guillain-Barré Syndrome Study Group in Neurology in 1985.
+
+267
+00:24:24.001 --> 00:24:28.259
+<v Tutor>Population: 245 patients with recent-onset Guillain-Barré syndrome.
+
+268
+00:24:28.259 --> 00:24:34.164
+<v Tutor>Intervention: plasmapheresis against conventional supportive care, with single-blind assessment.
+
+269
+00:24:34.164 --> 00:24:41.828
+<v Tutor>Outcomes: improvement at four weeks, time to improve one clinical grade, time to walk independently, and outcome at six months.
+
+270
+00:24:41.828 --> 00:24:51.991
+<v Tutor>All four favoured plasmapheresis, and the benefit was greatest in patients treated within seven days of onset and in those who needed ventilation after entering the study.
+
+271
+00:24:51.991 --> 00:25:02.948
+<v Tutor>It was confirmed by the French Cooperative Group in 1987, in 220 patients, where the median time to walk with assistance was thirty days with plasma exchange against forty-four without.
+
+272
+00:25:02.948 --> 00:25:11.919
+<v Tutor>A later French trial worked out the dose: two exchanges for mild disease, four for moderate disease, and no gain from six over four in severe disease.
+
+273
+00:25:11.919 --> 00:25:20.548
+<v Tutor>The Cochrane review pooled five trials with 623 participants: a risk ratio of 1.64 for improving by at least one disability grade at four weeks.
+
+274
+00:25:20.548 --> 00:25:24.920
+<v Tutor>The criticism: open or single-blind, and supportive care has changed.
+
+275
+00:25:25.100 --> 00:25:30.145
+<v Tutor>But nobody will now run a sham-exchange trial, so these remain the evidence.
+
+276
+00:25:30.145 --> 00:25:45.220
+<v Tutor>How to quote it in an SAQ: Plasma exchange hastens recovery compared with supportive care, as shown by the North American trial of 245 patients in 1985 and the French trial of 220 patients in 1987, with the greatest benefit when started early.
+
+277
+00:25:45.620 --> 00:25:53.464
+<v Tutor>The second is the Dutch Guillain-Barré Study Group trial, van der Meché and Schmitz, in the New England Journal of Medicine in 1992.
+
+278
+00:25:53.464 --> 00:26:00.691
+<v Tutor>By then, high-dose immunoglobulin had been used in immune thrombocytopenia, and it was much simpler than plasma exchange.
+
+279
+00:26:00.691 --> 00:26:03.772
+<v Tutor>So the Dutch asked whether it could replace it.
+
+280
+00:26:03.772 --> 00:26:08.758
+<v Tutor>Population: 150 patients unable to walk independently, within two weeks of onset.
+
+281
+00:26:08.758 --> 00:26:15.145
+<v Tutor>Intervention: immunoglobulin, 0.4 grams per kilogram per day for five days, against five plasma exchanges.
+
+282
+00:26:15.145 --> 00:26:20.524
+<v Tutor>Primary outcome: improvement by one grade or more on the functional scale at four weeks.
+
+283
+00:26:20.524 --> 00:26:34.082
+<v Tutor>Result: thirty-four percent with plasma exchange against fifty-three percent with immunoglobulin, a difference of nineteen percent, with a ninety-five percent confidence interval of three to thirty-four percent and a p value of 0.024.
+
+284
+00:26:34.082 --> 00:26:40.301
+<v Tutor>Median time to improve one grade was forty-one days with exchange and twenty-seven with immunoglobulin.
+
+285
+00:26:40.301 --> 00:26:47.640
+<v Tutor>Complications were fewer with immunoglobulin, and in eleven patients plasma exchange had to be stopped for medical reasons.
+
+286
+00:26:47.640 --> 00:26:56.660
+<v Tutor>The criticism: it was open-label, and the plasma exchange arm did unusually badly, which raised the question of whether the exchange was being done well.
+
+287
+00:26:56.840 --> 00:26:59.891
+<v Tutor>That's exactly why the next trial was done.
+
+288
+00:26:59.891 --> 00:27:06.829
+<v Tutor>What it changed: it made immunoglobulin a credible, simpler first-line treatment, available in any hospital.
+
+289
+00:27:06.829 --> 00:27:16.280
+<v Tutor>How to quote it: The Dutch trial of 150 patients in 1992 showed immunoglobulin was at least as effective as plasma exchange, with fewer complications.
+
+290
+00:27:16.680 --> 00:27:25.257
+<v Tutor>The third is the definitive one: the Plasma Exchange Sandoglobulin Guillain-Barré Syndrome Trial, in The Lancet in 1997, led by Richard Hughes.
+
+291
+00:27:25.257 --> 00:27:32.585
+<v Tutor>Population: 383 adults with severe disease, needing aid to walk, within fourteen days of onset, across several countries.
+
+292
+00:27:32.585 --> 00:27:33.664
+<v Tutor>Three arms.
+
+293
+00:27:33.664 --> 00:27:39.458
+<v Tutor>Plasma exchange, five exchanges of fifty millilitres per kilogram over eight to thirteen days.
+
+294
+00:27:39.458 --> 00:27:43.378
+<v Tutor>Immunoglobulin, 0.4 grams per kilogram per day for five days.
+
+295
+00:27:43.378 --> 00:27:47.751
+<v Tutor>Or plasma exchange followed immediately by the immunoglobulin course.
+
+296
+00:27:47.751 --> 00:27:55.420
+<v Tutor>Primary outcome: the change in a seven-point disability grade at four weeks, assessed by an observer unaware of the allocation.
+
+297
+00:27:55.420 --> 00:28:01.839
+<v Tutor>The result: mean improvement 0.9 grades with plasma exchange, 0.8 with immunoglobulin, and 1.1 with both.
+
+298
+00:28:01.839 --> 00:28:04.565
+<v Tutor>None of the differences was significant.
+
+299
+00:28:04.565 --> 00:28:13.086
+<v Tutor>The difference between exchange and immunoglobulin was so small that a half-grade difference was excluded with ninety-five percent confidence.
+
+300
+00:28:13.086 --> 00:28:17.914
+<v Tutor>There was a non-significant trend favouring the combination on some outcomes.
+
+301
+00:28:17.914 --> 00:28:24.560
+<v Tutor>The criticism: an equivalence result in a heterogeneous disease, and no subgroup was powered to show benefit.
+
+302
+00:28:24.740 --> 00:28:32.908
+<v Tutor>What it changed: plasma exchange and immunoglobulin are equivalent, and combining them adds nothing worth the cost and the risk.
+
+303
+00:28:32.908 --> 00:28:36.091
+<v Tutor>That's still the basis of the 2023 guideline.
+
+304
+00:28:36.091 --> 00:28:46.180
+<v Tutor>How to quote it: The 1997 trial of 383 patients showed plasma exchange and immunoglobulin to be equally effective, with no significant benefit from giving both.
+
+305
+00:28:46.580 --> 00:28:49.369
+<v Tutor>And the one that failed: corticosteroids.
+
+306
+00:28:49.369 --> 00:28:52.613
+<v Tutor>This is a good story about why mechanism matters.
+
+307
+00:28:52.613 --> 00:29:00.639
+<v Tutor>Steroids work in chronic inflammatory demyelinating polyneuropathy, which looks so like Guillain-Barré syndrome under the microscope.
+
+308
+00:29:00.639 --> 00:29:02.916
+<v Tutor>So for decades people gave them.
+
+309
+00:29:02.916 --> 00:29:10.998
+<v Tutor>A small trial of oral prednisolone in 1978 found no benefit, and the Cochrane review later found oral steroids may even slow recovery.
+
+310
+00:29:10.998 --> 00:29:15.381
+<v Tutor>Then the Guillain-Barré Syndrome Steroid Trial Group did it properly.
+
+311
+00:29:15.381 --> 00:29:16.804
+<v Tutor>The Lancet, 1993.
+
+312
+00:29:16.804 --> 00:29:26.367
+<v Tutor>242 adults who were too weak to run, within fifteen days of onset, randomised double-blind to methylprednisolone 500 milligrams a day for five days, or placebo.
+
+313
+00:29:26.367 --> 00:29:27.448
+<v Tutor>No benefit.
+
+314
+00:29:27.448 --> 00:29:29.383
+<v Tutor>One last attempt followed.
+
+315
+00:29:29.383 --> 00:29:35.018
+<v Tutor>In 2004, the Dutch group added the same methylprednisolone dose to standard immunoglobulin.
+
+316
+00:29:35.018 --> 00:29:46.801
+<v Tutor>Sixty-eight percent improved by one grade at four weeks against fifty-six percent, but that wasn't statistically significant on the primary analysis, and there was no difference in long-term outcome.
+
+317
+00:29:46.801 --> 00:29:48.793
+<v Tutor>Remember the mimicry story.
+
+318
+00:29:48.793 --> 00:29:53.517
+<v Tutor>The damage is driven by antibody and complement at the node and the myelin.
+
+319
+00:29:53.517 --> 00:29:57.900
+<v Tutor>Steroids do little to the circulating antibody, so the trials failed.
+
+320
+00:29:58.080 --> 00:30:03.576
+<v Tutor>That's why the guideline recommends against oral steroids and weakly against intravenous ones.
+
+321
+00:30:03.576 --> 00:30:10.041
+<v Tutor>And if a steroid helps, the diagnosis is probably acute-onset chronic inflammatory demyelinating polyneuropathy.
+
+322
+00:30:10.041 --> 00:30:12.466
+<v Tutor>Final pause before the exam practice.
+
+323
+00:30:12.466 --> 00:30:19.039
+<v Tutor>Name the trial that compared plasma exchange, immunoglobulin and the combination; give its size and what it found.
+
+324
+00:30:19.039 --> 00:30:20.440
+<v Tutor>Pause, and answer.
+
+325
+00:30:25.840 --> 00:30:30.368
+<v Tutor>The Plasma Exchange Sandoglobulin trial, The Lancet 1997.
+
+326
+00:30:30.368 --> 00:30:31.692
+<v Tutor>383 adults.
+
+327
+00:30:31.692 --> 00:30:39.007
+<v Tutor>Mean improvement at four weeks: 0.9 grades with exchange, 0.8 with immunoglobulin, 1.1 with both.
+
+328
+00:30:39.007 --> 00:30:41.376
+<v Tutor>No significant difference.
+
+329
+00:30:41.376 --> 00:30:44.720
+<v Tutor>Equal, and the combination adds nothing.
+
+330
+00:30:46.120 --> 00:30:49.831
+<v Examiner>This is from the 2025 second sitting, question thirty.
+
+331
+00:30:49.831 --> 00:30:53.123
+<v Examiner>The pass rate was thirty-six point one percent.
+
+332
+00:30:53.123 --> 00:30:54.859
+<v Examiner>Here is the question.
+
+333
+00:30:54.859 --> 00:31:06.411
+<v Examiner>Compare and contrast immunoglobulin therapy and plasma exchange for treatment of Guillain-Barre syndrome under: a) Advantages; b) Disadvantages; c) Potential complications; d) Efficacy.
+
+334
+00:31:06.411 --> 00:31:08.147
+<v Examiner>You have ten minutes.
+
+335
+00:31:08.147 --> 00:31:10.960
+<v Examiner>Talk me through how you would write it.
+
+336
+00:31:11.460 --> 00:31:13.273
+<v Candidate>I'd write it as a table.
+
+337
+00:31:13.273 --> 00:31:21.149
+<v Candidate>Four rows, the four headings in the stem, and two columns, immunoglobulin and plasma exchange, so every row is a direct comparison.
+
+338
+00:31:21.149 --> 00:31:22.226
+<v Candidate>Advantages.
+
+339
+00:31:22.226 --> 00:31:31.121
+<v Candidate>Immunoglobulin: it's simple, available in any hospital, needs only a peripheral cannula, and doesn't need a specialised team or an apheresis machine.
+
+340
+00:31:31.121 --> 00:31:36.108
+<v Candidate>It's easy to give in children and in patients who are haemodynamically unstable.
+
+341
+00:31:36.108 --> 00:31:48.346
+<v Candidate>Plasma exchange: it's the oldest proven treatment, the evidence against supportive care is the strongest, it's cheaper per course in some settings, and it doesn't expose the patient to a pooled blood product.
+
+342
+00:31:48.346 --> 00:31:49.593
+<v Candidate>Disadvantages.
+
+343
+00:31:49.593 --> 00:31:56.902
+<v Candidate>Immunoglobulin: it's expensive, it's a pooled human blood product, so supply can be limited, and patients may decline it.
+
+344
+00:31:56.902 --> 00:31:59.452
+<v Candidate>It's a large protein and volume load.
+
+345
+00:31:59.452 --> 00:32:06.875
+<v Candidate>Plasma exchange: it needs large-bore central venous access, a trained team and a machine, so it isn't available everywhere.
+
+346
+00:32:06.875 --> 00:32:13.391
+<v Candidate>It's harder in the unstable or septic patient, and it takes longer: several sessions over one to two weeks.
+
+347
+00:32:13.391 --> 00:32:14.637
+<v Candidate>Complications.
+
+348
+00:32:14.637 --> 00:32:21.380
+<v Candidate>Immunoglobulin: headache, aseptic meningitis, infusion reactions, fluid overload, renal impairment, thrombosis.
+
+349
+00:32:21.560 --> 00:32:36.425
+<v Candidate>Plasma exchange: the complications of the central line, so pneumothorax, bleeding and line infection; hypotension during exchange; hypocalcaemia from the citrate; and coagulopathy, because when you replace with albumin you remove clotting factors.
+
+350
+00:32:36.425 --> 00:32:37.415
+<v Candidate>Efficacy.
+
+351
+00:32:37.415 --> 00:32:42.429
+<v Candidate>Both are better than supportive care, and the trials show they're about equal.
+
+352
+00:32:42.429 --> 00:32:49.599
+<v Candidate>The Dutch trial in 1992 suggested immunoglobulin was better, and the 1997 Lancet trial showed they were equivalent.
+
+353
+00:32:49.599 --> 00:32:52.280
+<v Candidate>Combining them gives no extra benefit.
+
+354
+00:32:52.780 --> 00:32:57.905
+<v Examiner>That's a reasonable start, and you used a table, which is more than most did.
+
+355
+00:32:57.905 --> 00:33:00.678
+<v Examiner>But you've given me no numbers at all.
+
+356
+00:33:00.678 --> 00:33:05.140
+<v Examiner>If I'm the patient's consultant, what do I prescribe, and by when?
+
+357
+00:33:05.640 --> 00:33:06.702
+<v Candidate>Sorry, yes.
+
+358
+00:33:06.702 --> 00:33:15.424
+<v Candidate>Immunoglobulin, 0.4 grams per kilogram per day for five days, so two grams per kilogram in total, ideally within two weeks of the onset of weakness.
+
+359
+00:33:15.424 --> 00:33:26.158
+<v Candidate>Plasma exchange, twelve to fifteen litres in total over four to five exchanges during one to two weeks, roughly fifty millilitres per kilogram per exchange, within four weeks of onset.
+
+360
+00:33:26.158 --> 00:33:29.121
+<v Candidate>Both are for patients who can't walk unaided.
+
+361
+00:33:29.121 --> 00:33:34.320
+<v Candidate>That's the 2023 European Academy of Neurology and Peripheral Nerve Society guideline.
+
+362
+00:33:34.820 --> 00:33:35.563
+<v Examiner>Better.
+
+363
+00:33:35.563 --> 00:33:36.902
+<v Examiner>Now, complications.
+
+364
+00:33:36.902 --> 00:33:38.686
+<v Examiner>You said infusion reactions.
+
+365
+00:33:38.686 --> 00:33:41.660
+<v Examiner>Which immunoglobulin reaction can kill, and in whom?
+
+366
+00:33:42.160 --> 00:33:46.662
+<v Candidate>Anaphylaxis in a patient with IgA deficiency who has anti-IgA antibodies.
+
+367
+00:33:46.662 --> 00:33:58.001
+<v Candidate>And I'd put the thrombotic complications more specifically: stroke, myocardial infarction and venous thrombosis, from increased blood viscosity, especially in older patients with vascular disease.
+
+368
+00:33:58.001 --> 00:34:02.059
+<v Candidate>Then haemolysis, because of the anti-A and anti-B in the product.
+
+369
+00:34:02.059 --> 00:34:05.783
+<v Candidate>And renal failure, mainly with sucrose-stabilised products.
+
+370
+00:34:05.783 --> 00:34:08.840
+<v Candidate>Also pseudohyponatraemia from the protein load.
+
+371
+00:34:09.340 --> 00:34:09.948
+<v Examiner>Good.
+
+372
+00:34:09.948 --> 00:34:11.257
+<v Examiner>And plasma exchange.
+
+373
+00:34:11.257 --> 00:34:13.220
+<v Examiner>Anything that affects other drugs?
+
+374
+00:34:13.720 --> 00:34:14.327
+<v Candidate>Yes.
+
+375
+00:34:14.327 --> 00:34:22.172
+<v Candidate>It removes protein-bound and small-volume-of-distribution drugs, so antibiotics and anticonvulsants should be given after the exchange, not before.
+
+376
+00:34:22.172 --> 00:34:29.004
+<v Candidate>And if the patient has just had immunoglobulin, an exchange will wash it out, so you don't follow immunoglobulin with exchange.
+
+377
+00:34:29.004 --> 00:34:35.280
+<v Candidate>The other way around, exchange then immunoglobulin, was the combination arm in the 1997 trial, and it added nothing.
+
+378
+00:34:35.780 --> 00:34:36.558
+<v Examiner>Efficacy.
+
+379
+00:34:36.558 --> 00:34:37.885
+<v Examiner>You said about equal.
+
+380
+00:34:37.885 --> 00:34:40.540
+<v Examiner>Give me the numbers from the trial that proved it.
+
+381
+00:34:41.040 --> 00:34:46.170
+<v Candidate>The Plasma Exchange Sandoglobulin trial, The Lancet 1997, 383 patients.
+
+382
+00:34:46.170 --> 00:34:57.145
+<v Candidate>Mean improvement in disability grade at four weeks was 0.9 with exchange, 0.8 with immunoglobulin and 1.1 with both, and none of the differences was significant.
+
+383
+00:34:57.145 --> 00:35:00.067
+<v Candidate>A half-grade difference was excluded.
+
+384
+00:35:00.067 --> 00:35:10.328
+<v Candidate>Before that, the Dutch trial in 1992, 150 patients, showed fifty-three percent improved with immunoglobulin against thirty-four percent with exchange.
+
+385
+00:35:10.328 --> 00:35:18.640
+<v Candidate>And both rest on the plasma exchange trials against supportive care, the North American trial in 1985 with 245 patients.
+
+386
+00:35:19.140 --> 00:35:20.708
+<v Examiner>Last thing on efficacy.
+
+387
+00:35:20.708 --> 00:35:24.753
+<v Examiner>A patient had immunoglobulin, improved, then deteriorated in week three.
+
+388
+00:35:24.753 --> 00:35:27.180
+<v Examiner>Does the comparison tell you what to do?
+
+389
+00:35:27.680 --> 00:35:32.039
+<v Candidate>That's a treatment-related fluctuation, in about ten percent of patients.
+
+390
+00:35:32.039 --> 00:35:37.473
+<v Candidate>Most people would give a second course of the same treatment, though the evidence is limited.
+
+391
+00:35:37.473 --> 00:35:43.554
+<v Candidate>A second course in a patient who simply isn't improving isn't recommended; that's from the SID-GBS trial.
+
+392
+00:35:43.554 --> 00:35:54.800
+<v Candidate>If they keep worsening after eight weeks, or have three or more fluctuations, I'd reconsider the diagnosis as acute-onset chronic inflammatory demyelinating polyneuropathy, which is steroid responsive.
+
+393
+00:35:55.300 --> 00:36:00.317
+<v Examiner>Now the 2026 second sitting asked about the same disease from a different angle.
+
+394
+00:36:00.317 --> 00:36:04.022
+<v Examiner>Day eight of ventilation, flaccid paralysis of all limbs.
+
+395
+00:36:04.022 --> 00:36:07.500
+<v Examiner>Quickly: how do you assess for autonomic dysfunction?
+
+396
+00:36:08.000 --> 00:36:19.124
+<v Candidate>Continuous electrocardiogram and invasive arterial monitoring to look for sustained tachycardia, labile pressures and bradyarrhythmias, especially with suctioning and turning.
+
+397
+00:36:19.124 --> 00:36:21.009
+<v Candidate>Heart rate variability.
+
+398
+00:36:21.009 --> 00:36:32.498
+<v Candidate>Then the other systems: ileus and gastric residuals, urinary retention on bladder scan, abnormal sweating, pupils, and sodium for the syndrome of inappropriate antidiuretic hormone.
+
+399
+00:36:32.498 --> 00:36:40.400
+<v Candidate>And I'd exclude other causes of the instability: pain, hypoxia, sepsis, pulmonary embolism, hypovolaemia and drug effects.
+
+400
+00:36:40.900 --> 00:36:42.460
+<v Examiner>And management of the bradycardia?
+
+401
+00:36:42.960 --> 00:36:51.260
+<v Candidate>Pre-oxygenate and keep suctioning brief, atropine at the bedside, and a temporary pacing wire if there's recurrent high-grade block or asystole.
+
+402
+00:36:51.260 --> 00:36:56.120
+<v Candidate>For blood pressure, short-acting agents only, because the swings reverse quickly.
+
+403
+00:36:56.620 --> 00:36:58.207
+<v Examiner>Let me make it real.
+
+404
+00:36:58.207 --> 00:37:00.419
+<v Examiner>Three patients, and you choose.
+
+405
+00:37:00.419 --> 00:37:06.655
+<v Examiner>First, a 72-year-old with a stent placed four months ago and a creatinine of 180 micromoles per litre.
+
+406
+00:37:06.655 --> 00:37:11.701
+<v Examiner>Second, a 30-year-old in septic shock on noradrenaline from aspiration pneumonia.
+
+407
+00:37:11.701 --> 00:37:16.180
+<v Examiner>Third, a patient known to have IgA deficiency with anti-IgA antibodies.
+
+408
+00:37:16.680 --> 00:37:26.301
+<v Candidate>The first patient has a high thrombotic risk and renal impairment, both of which push me away from immunoglobulin, so I'd lean to plasma exchange, accepting the central line.
+
+409
+00:37:26.301 --> 00:37:33.648
+<v Candidate>If I did use immunoglobulin, I'd choose a product without sucrose, infuse slowly, keep them well hydrated and watch the creatinine.
+
+410
+00:37:33.648 --> 00:37:37.296
+<v Candidate>The second patient is haemodynamically unstable and infected.
+
+411
+00:37:37.296 --> 00:37:45.753
+<v Candidate>Plasma exchange causes fluid shifts and hypotension, and a new central line in a septic patient adds risk, so immunoglobulin is the better choice there.
+
+412
+00:37:45.753 --> 00:37:50.881
+<v Candidate>The third patient shouldn't get standard immunoglobulin, because of the anaphylaxis risk.
+
+413
+00:37:50.881 --> 00:37:54.211
+<v Candidate>Plasma exchange with albumin replacement is the answer.
+
+414
+00:37:54.211 --> 00:37:59.920
+<v Candidate>If immunoglobulin were truly needed, it would have to be an IgA-depleted product with expert advice.
+
+415
+00:38:00.420 --> 00:38:01.124
+<v Examiner>Good.
+
+416
+00:38:01.124 --> 00:38:04.479
+<v Examiner>That's the reasoning the comparison was built to test.
+
+417
+00:38:04.479 --> 00:38:07.780
+<v Examiner>One more: the patient is twenty-eight weeks pregnant.
+
+418
+00:38:08.280 --> 00:38:10.394
+<v Candidate>Both have been used in pregnancy.
+
+419
+00:38:10.394 --> 00:38:18.180
+<v Candidate>Immunoglobulin is usually preferred because it's simpler and avoids the fluid shifts and hypotension that could compromise placental perfusion.
+
+420
+00:38:18.180 --> 00:38:26.120
+<v Candidate>If plasma exchange is used, keep the patient in left lateral tilt, replace volume carefully and involve the obstetric team, with fetal monitoring.
+
+421
+00:38:26.620 --> 00:38:30.591
+<v Examiner>Here's where the marks come from in the comparison question.
+
+422
+00:38:30.591 --> 00:38:38.416
+<v Examiner>Most of the marks are in the complications and efficacy rows, because those are where candidates have specific facts or don't.
+
+423
+00:38:38.416 --> 00:38:48.226
+<v Examiner>In the advantages and disadvantages rows, the marks go to practical points: access, availability, cost, blood product, haemodynamic tolerance, time to complete.
+
+424
+00:38:48.226 --> 00:38:50.328
+<v Examiner>Each row needs both columns.
+
+425
+00:38:50.328 --> 00:39:00.606
+<v Examiner>Your first pass had the right structure, and it was right on almost every point, but it had no doses, no time windows, no trial numbers, and only generic complications.
+
+426
+00:39:00.606 --> 00:39:06.737
+<v Examiner>That's about where the pass mark sat, and it's why two thirds of candidates failed this question.
+
+427
+00:39:06.737 --> 00:39:16.431
+<v Examiner>With the doses, the windows, IgA deficiency anaphylaxis, thrombosis, the citrate and coagulopathy detail, and the trial numbers, it's around seven out of ten.
+
+428
+00:39:16.431 --> 00:39:27.701
+<v Examiner>To push higher, add a sentence of comment at the end: they're equally effective, so the choice is about availability, access and contraindications, and you never give both back to back.
+
+429
+00:39:27.701 --> 00:39:34.300
+<v Examiner>The one fix: in a compare and contrast question, every row gets a number or a named fact in both columns.
+
+430
+00:39:35.200 --> 00:39:37.976
+<v Tutor>Let me add the angle the examiner hinted at.
+
+431
+00:39:37.976 --> 00:39:44.968
+<v Tutor>When a question says compare and contrast, the examiners are checking whether you can make a decision with the information.
+
+432
+00:39:44.968 --> 00:39:48.331
+<v Tutor>So the closing line of your table should be a decision.
+
+433
+00:39:48.331 --> 00:40:02.637
+<v Tutor>For example: immunoglobulin first line in most Australian ICUs because it's available and needs no central access; plasma exchange when immunoglobulin is contraindicated, as in IgA deficiency with antibodies or a high thrombotic risk, or when it's unavailable.
+
+434
+00:40:02.637 --> 00:40:06.320
+<v Tutor>That sentence is worth more than another row of side effects.
+
+435
+00:40:06.720 --> 00:40:08.454
+<v Tutor>Before Saturday, one thing.
+
+436
+00:40:08.454 --> 00:40:15.884
+<v Tutor>Take the 2026 second sitting question on autonomic dysfunction in Guillain-Barré syndrome, set a timer for ten minutes, and write it on paper.
+
+437
+00:40:15.884 --> 00:40:19.005
+<v Tutor>Part a as a systems table of what you look for and how.
+
+438
+00:40:19.005 --> 00:40:21.531
+<v Tutor>Part b as a plan with drug names and doses.
+
+439
+00:40:21.531 --> 00:40:25.544
+<v Tutor>Then check it against Oh's chapter sixty-seven and today's reading focus.
+
+440
+00:40:25.544 --> 00:40:26.832
+<v Tutor>That's it from me.
+
+441
+00:40:26.832 --> 00:40:29.160
+<v Tutor>Thanks for listening to Part Two Daily.
